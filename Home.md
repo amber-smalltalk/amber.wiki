@@ -1,5 +1,5 @@
 Welcome to the Jtalk wiki!
 --------------------------
 
-- [roadmap]
-- [todo]
+- [[roadmap]]
+- [[todo]]
