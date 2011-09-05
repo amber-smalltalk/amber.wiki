@@ -8,6 +8,10 @@
 - Class comments for core classes
 - ProfStef ported from Pharo
 
+- IDE
+  - Working debugger
+  - workspace in the inspector
+
 - Website
   - ProfStef lessons
   - new design & name
