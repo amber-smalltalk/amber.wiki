@@ -2,7 +2,7 @@
 -----------
 
 - More Unit tests for Kernel
-- Class comments for code classes
+- Class comments for core classes
 - ProfStef ported from Pharo
 
 - Website
