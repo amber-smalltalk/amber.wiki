@@ -4,6 +4,7 @@ Jtalk is different than regular Smalltalk in a few ways which makes porting code
 - Rewrite uses of "==" and other mechanisms associated with the concept of object identity. Jtalk does not support identity!
 - Rewrite uses of class variables. Jtalk does support class instance variables, but not class variables.
 - Remove any pragmas. We will add support in the parser to just ignore them.
+- Remove any "SystemOrganization addCategory:" chunks, Jtalk creates categories on the fly.
 
 The current way to get code into Jtalk from another Smalltalk goes like this:
 
