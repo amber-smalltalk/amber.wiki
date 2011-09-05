@@ -1,10 +1,11 @@
 Jtalk is different than regular Smalltalk in a few ways which makes porting code a non-trivial thing, but also quite manageable. Things you need to fix in MyCategory.st before it works:
 
-- Rewrite character literals as Strings and make changes accordingly. Jtalk does not have Character.
+- Rewrite character literals as single character Strings and make changes accordingly. Jtalk does not have Character, but String does implement some of Character behavior.
 - Rewrite uses of "==" and other mechanisms associated with the concept of object identity. Jtalk does not support identity!
 - Rewrite uses of class variables. Jtalk does support class instance variables, but not class variables.
 - Remove any pragmas. We will add support in the parser to just ignore them.
 - Remove any "SystemOrganization addCategory:" chunks, Jtalk creates categories on the fly.
+- Remove any uses of #==
 
 The current way to get code into Jtalk from another Smalltalk goes like this:
 
