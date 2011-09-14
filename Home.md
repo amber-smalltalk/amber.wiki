@@ -5,4 +5,4 @@ Welcome to the Amber wiki!
 - [[Buzz from the net]], links to various tutorials, articles, projects etc around Amber on the net.
 
 # Misc
-- [[Mindmap on Jtalk World Domination]], on how to make Amber a success :). Food for thoughts, created at ESUG 2011.
+- [[Mindmap on Amber World Domination]], on how to make Amber a success :). Food for thoughts, created at ESUG 2011.
