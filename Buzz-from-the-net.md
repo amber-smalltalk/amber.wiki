@@ -10,3 +10,9 @@
 * [Jtalk is now Amber](http://joachimtuchel.wordpress.com/2011/09/14/your-browser-on-steroids-jtalk-is-now-amber)
 * [Calling JS functions from Smalltalk](http://nicolas-petton.fr/2011/06/27/javascript-function-calls.html)
 * [Handling doesNotUnderstand in Jtalk](http://nicolas-petton.fr/2011/05/03/doesnnotunderstand-in-jtalk.html)
+* [JTalk Server now using Backends on Google App Engine](http://krecher.com/2011/06/jtalk-server-now-using-backends-on.html)
+* [RemoteRunner for JTalk Server](http://krecher.com/2011/05/remoterunner-for-jtalk-server.html)
+* [Smalltalk & Java: JTalk Server](http://krecher.com/2011/05/smalltalk-java-jtalk-server.html)
+
+# Projects
+* [Jtalk Server](http://jtalk-server.appspot.com/) and [the code for it](http://code.google.com/p/jtalk-server/) by [Stefan Krecher](http://krecher.com/)
