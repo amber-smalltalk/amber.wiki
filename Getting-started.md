@@ -20,12 +20,12 @@ At the moment this is just a **1.5Mb download**, so its very small. Unpack where
     - Put node.exe somewhere in your path. In Windows7 I can run a command prompt "As administrator" (right click the command prompt in Start menu) and then just "copy node.exe c:\windows\" or such.
 
 ## Starting Amber server
-Nicolas has written a minimal webDAV server that is the easiest way to get up and running Amber with the ability to save code. This little server is written in... Amber! And it runs on top of Node.js. So to start it up serving your brand new directory tree of Amber goodness you do:
+Nicolas has written a minimal webDAV server that is the easiest way to get up and running Amber with the ability to save code. This little server is written in... Amber! And it runs on top of Node. So to start it up serving your brand new directory tree of sweet Amber you do:
 
     cd amber      (or whatever you called the directory you unpackaged)
     ./bin/server  (in windows you type "bin\server" instead)
 
-It should say it is listening on port 4000. If it does, hooray! That means both Node and Amber is good. In Windows you might get a question about opening that port in the local firewall - yep, do it!
+It should say it is listening on port 4000. If it does, hooray! That means both Node and Amber are good. In Windows you might get a question about opening that port in the local firewall - yep, do it!
 
 ## Firing up Amber
 The Amber IDE is written in... Amber. It uses JQuery and runs right in your browser as a ... well, a web page. We could open it up just using a file url - but the reason we performed the previous steps is so that we can load the IDE web page from a server that can handle PUTs (webDAV) of source code. According to web security Amber can only do PUT back to the same server it was loaded from. Thus we instead want to open it through our little server now listening on port 4000:
