@@ -23,14 +23,17 @@ Nicolas has written a minimal webDAV server that is the easiest way to get up an
     cd amber      (or whatever you called the directory you unpackaged)
     ./bin/server  (in windows you type "bin\server" instead)
 
-
-It should say it is listening on port 4000. If it does, hooray! That means both Node and Amber is good.
+It should say it is listening on port 4000. If it does, hooray! That means both Node and Amber is good. In Windows you might get a question about opening that port in the local firewall - yep, do it!
 
 # Firing up Amber
-The Amber IDE is written in... Amber. It uses JQuery and runs right in your browser as a ... well, a web page! We could open it up just using a file url - but the reason we performed the previous steps is so that we can load the IDE web page from a server that can handle PUTs (webDAV) of source code. Thus we instead want to open it up through the little server now listening on port 4000:
+The Amber IDE is written in... Amber. It uses JQuery and runs right in your browser as a ... well, a web page. We could open it up just using a file url - but the reason we performed the previous steps is so that we can load the IDE web page from a server that can handle PUTs (webDAV) of source code. According to web security Amber can only do PUT back to the same server it was loaded from. Thus we instead want to open it through our little server now listening on port 4000:
 
 http://localhost:4000/index.html
 
-Clicking the above link should get your Amber running. To verify that you can indeed commit - just select a Package in the browser, like say "Examples" and press "Commit package" button. If all goes well nothing happens :). Hehe, so in order to really know if it worked we can check the modified date on the files **amber/st/Examples.st**, **amber/js/Examples.js** and **amber/js/Examples.deploy.js** - they should be brand new.
+Clicking the above link should get your Amber running.
 
-Now, you can proceed to [[Writing my first Amber app]]
+To verify that you can indeed commit - just select a Package in the browser, like say "Examples" and press "Commit package" button. **If all goes well nothing happens :)**. So in order to really know if it worked we can check the modified date on the files **amber/st/Examples.st**, **amber/js/Examples.js** and **amber/js/Examples.deploy.js** - they should be brand new.
+
+NOTE: We can use any webDAV server and Apache2 has been used earlier and works fine. But the Amber server is smaller and simpler to start.
+
+Now, finally, you can proceed to [[Writing my first Amber app]]
