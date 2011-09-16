@@ -4,6 +4,8 @@ To get started hacking in Amber you can basically take three routes, independent
 2. Download an Amber zip-ball, install Nodejs, fire up the Amber server and then open Amber from localhost - then you **can save code**. Detailed instructions are below!
 3. Same as above but install git first and get a proper clone from http://github.com/NicolasPetton/amber instead of a zip/tar-ball. If you want to **contribute to Amber itself** this is really what you want to do. It requires installing git first, but it is quite simple to do - although we leave this bit as an "exercise to the reader" :)
 
+**PLEASE NOTE:** Amber core developers use Linux. We do not want to introduce dependencies that aren't cross platform - but currently amberc (the command line compiler) is a bash script and we also use Makefiles (for building Amber itself and server side examples) written on Linux/Unix. So using Windows is currently a bit limited - you can't run "make" in the .st directory to rebuild whole of Amber for example. BUT... if you only want to use Amber to build web client apps and not really involved in hacking Amber itself - then you should be fine!
+
 ## Downloading Amber
 Currently you can download in zip or tar-ball format, either cutting edge or a release. [Downloads are available here](https://github.com/NicolasPetton/amber/archives/amber). At the moment of writing you have release [0.9 as zip](https://github.com/NicolasPetton/amber/zipball/0.9) or [tar](https://github.com/NicolasPetton/amber/tarball/0.9), or [cutting edge as zip](https://github.com/NicolasPetton/amber/zipball/amber) or [tar](https://github.com/NicolasPetton/amber/tarball/amber).
 
