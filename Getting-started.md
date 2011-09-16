@@ -23,7 +23,7 @@ At the moment this is just a **1.5Mb download**, so its very small. Unpack where
 Nicolas has written a minimal webDAV server that is the easiest way to get up and running Amber with the ability to save code. This little server is written in... Amber! And it runs on top of Node. So to start it up serving your brand new directory tree of sweet Amber you do:
 
     cd amber      (or whatever you called the directory you unpackaged)
-    ./bin/server  (in windows you type "bin\server" instead)
+    ./bin/server  (in windows you type "node server\server.js" instead)
 
 It should say it is listening on port 4000. If it does, hooray! That means both Node and Amber are good. In Windows you might get a question about opening that port in the local firewall - yep, do it!
 
