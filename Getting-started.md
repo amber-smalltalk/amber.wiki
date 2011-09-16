@@ -1,7 +1,7 @@
 To get started hacking in Amber you can basically take three routes, independent of your platform:
-# Just try it out at http://www.amber-lang.net (click the "Open browser" button) - but you will **not be able to save code** you write!
-# Download an Amber zip-ball, install Nodejs, fire up the Amber server and then open Amber from localhost - then you **save code**.
-# Same as above but install git first and get a proper clone from github.com.
+1. Just try it out at http://www.amber-lang.net (click the "Open browser" button) - but you will **not be able to save code** you write!
+2. Download an Amber zip-ball, install Nodejs, fire up the Amber server and then open Amber from localhost - then you **save code**.
+3. Same as above but install git first and get a proper clone from github.com.
 
 ## Downloading Amber
 Currently you can download in zip or tar-ball format, either cutting edge or a release. All downloads are available here. At the moment of writing you have release 0.9 as zip or tar, or cutting edge as zip or tar.
@@ -9,9 +9,9 @@ Currently you can download in zip or tar-ball format, either cutting edge or a r
 ## Installing Node.js
 Node (for short) is simply the V8 Javascript VM from Google (used in Chrome) hooked together with some hard core C-libraries for doing "evented I/O". Basically it's Javascript for the server - on asynch steroids.
 
-# Installing Node on Linux can be done using your package tool of choice ("apt-get install node" for example) or any other way described at [http://nodejs.org/#download](the download page).
-# Installing Node on MacOS seems to be easiest by getting it from [https://sites.google.com/site/nodejsmacosx/](here).
-# Installing Node on Windows is probably done best by using the [http://nodejs.org/#download](download from Nodejs.org).
+- Installing Node on Linux can be done using your package tool of choice ("apt-get install node" for example) or any other way described at [http://nodejs.org/#download](the download page).
+- Installing Node on MacOS seems to be easiest by getting it from [https://sites.google.com/site/nodejsmacosx/](here).
+- Installing Node on Windows is probably done best by using the [http://nodejs.org/#download](download from Nodejs.org).
 
 ## Starting Amber server
 Nicolas has written a minimal webDAV server that is the easiest way to get up and running Amber with the ability to save code. This little server is written in... Amber! And it runs on top of Node.js. So to start it up serving your brand new directory tree of Amber goodness you do:
