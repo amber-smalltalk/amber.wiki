@@ -14,13 +14,14 @@ At the moment this is just a **1.5Mb download**, so its very small. Unpack where
 
 - Installing Node on Linux can be done using your package tool of choice ("apt-get install node" for example) or any other way described at [the download page](http://nodejs.org/#download).
 - Installing Node on MacOS seems to be easiest by getting it from [here](https://sites.google.com/site/nodejsmacosx/).
-- Installing Node on Windows is probably done best by using the [download from Nodejs.org](http://nodejs.org/#download). This is not an installer, it is instead the node executable - **node.exe**.
+- Installing Node on Windows is probably done best by using the [download from Nodejs.org](http://nodejs.org/#download). This is not an installer, it is instead simply the node executable - **node.exe**.
     - Put node.exe somewhere in your path. In Windows7 I can run a command prompt "As administrator" (right click the command prompt in Start menu) and then just "copy node.exe c:\windows\" or such.
 
 ## Starting Amber server
 Nicolas has written a minimal webDAV server that is the easiest way to get up and running Amber with the ability to save code. This little server is written in... Amber! And it runs on top of Node.js. So to start it up serving your brand new directory tree of Amber goodness you do:
+
     cd amber      (or whatever you called the directory you unpackaged)
-    ./bin/server  (in windows you type **bin\server** instead)
+    ./bin/server  (in windows you type "bin\server" instead)
 
 
 It should say it is listening on port 4000. If it does, hooray! That means both Node and Amber is good.
