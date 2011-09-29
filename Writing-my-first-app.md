@@ -27,6 +27,7 @@ Your index.html can be really basic. The most important thing it does is include
         <article>
           <h1>My First Amber Project</h1>
           <button onclick="smalltalk.Browser._open()">class browser</button>
+          <button id="sayHello">say hello</button>
         </article>
       </body>
     </html>
