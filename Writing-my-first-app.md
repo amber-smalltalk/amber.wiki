@@ -54,7 +54,13 @@ Save and refresh again. Now your class is loaded and shows up in the class brows
 
 Now, let's make this class do something. Create a new message in the class browser by navigating to your class, then clicking 'not yet classified' and fill in a simple message. Try this for example:
 
- todo
+ begin
+	"Makes me say hello to the user."
+
+	| msg button |
+	msg := 'Hello world!'.
+	button := '#sayHello' asJQuery.
+	button click: [button after: '<p>' , msg , '</p>'].
 
 Your message isn't too helpful if it doesn't get called. Save it, commit the package, then edit index.html again. You can write JavaScript code that sends a message to Smalltalk:
 
@@ -62,7 +68,9 @@ Your message isn't too helpful if it doesn't get called. Save it, commit the pac
         files: ['HelloApp.js'],
         prefix: 'projects/hello/js', // path for js files i think
         ready: function() {
-          smalltalk.Hello._new()._begin();
+          $(function() {
+            smalltalk.Hello._new()._begin();
+          });
     }}); 
 
 From there, you can create new Smalltalk classes and messages to build up your app. Enjoy!
