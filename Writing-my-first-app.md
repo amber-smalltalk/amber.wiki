@@ -54,7 +54,7 @@ Save and refresh again. Now your class is loaded and shows up in the class brows
 
 Now, let's make this class do something. Create a new message in the class browser by navigating to your class, then clicking 'not yet classified' and fill in a simple message. Try this for example:
 
- begin
+    begin
 	"Makes me say hello to the user."
 
 	| msg button |
