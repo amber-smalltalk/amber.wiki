@@ -40,7 +40,7 @@ It's boring so far, so lets write some code. Click the button to open the class 
         instanceVariableNames: ''
         package: 'HelloApp'
 
-Now click save and navigate to your new class in its new package. Then click 'commit package'. You just created a new class and saved your work. On your file system check out your js and st folders. Your new class is now saved in both JavaScript and Smalltalk. If it isn't, something is set up wrong, go back to [Getting-started] to figure it out.
+Now click save and navigate to your new class in its new package. Then click 'commit package'. You just created a new class and saved your work. On your file system check out your js and st folders. Your new class is now saved in both JavaScript and Smalltalk. If it isn't, something is set up wrong, go back to [[Getting-started]] to figure it out.
 
 Now, refresh your browser page and reopen the class browser. Oh no, your new class is gone! To load your new class automatically, you have to add it in index.html. Make your JavaScript look like this:
 
