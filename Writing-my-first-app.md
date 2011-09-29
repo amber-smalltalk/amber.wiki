@@ -32,7 +32,7 @@ Your index.html can be really basic. The most important thing it does is include
       </body>
     </html>
 
-Now start up amber (if you don't know how read [Getting-started] first) and navigate to  http://localhost:4000/projects/hello/index.html
+Now start up amber (if you don't know how read [[Getting-started]] first) and navigate to  http://localhost:4000/projects/hello/index.html
 
 It's boring so far, so lets write some code. Click the button to open the class browser. Find an existing class and change its name to Hello and its package to HelloApp. Then click save. This creates a new class and leaves the old one intact, it doesn't overwrite it. Your class will look like this:
 
