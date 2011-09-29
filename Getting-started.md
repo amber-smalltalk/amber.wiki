@@ -38,4 +38,4 @@ To verify that you can indeed commit - just select a Package in the browser, lik
 
 NOTE: We can use any webDAV server and Apache2 has been used earlier and works fine. But the Amber server is smaller and simpler to start.
 
-Now, finally, you can proceed to [[Writing my first Amber app]]
+Now, finally, you can proceed to [[Writing my first app]]
