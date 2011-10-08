@@ -47,7 +47,7 @@ Now, refresh your browser page and reopen the class browser. Oh no, your new cla
 
     loadAmber({
         files: ['HelloApp.js'],
-        prefix: 'projects/test/js',
+        prefix: 'projects/hello/js',
         ready: function() {      
     }}); 
 
