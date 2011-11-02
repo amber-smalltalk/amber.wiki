@@ -17,7 +17,7 @@ Your index.html can be really basic. The most important thing it does is include
         <script type="text/javascript">
           loadAmber({
             files: [],
-            prefix: 'projects/test/js',
+            prefix: 'projects/hello/js',
             ready: function() {
               
             }}); 
