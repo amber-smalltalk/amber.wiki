@@ -14,7 +14,7 @@ Amber makes it easy to send messages to Smalltalk objects from JavaScript:
 
 1. Unary messages begin with an underscore: `yourself` becomes `_yourself()`
 2. Binary messages are prefixed with 2 underscores: `3@4` becomes `(3).__at(4)`
-3. Keyword message follow the same rules as unary messages but with single underscores and a final underscore: `aDictionary at: 3 put: 4` becomes `aDictionary._at_put_(3, 4)`
+3. Keyword messages follow the same rules as unary messages but with single underscores and a final underscore: `aDictionary at: 3 put: 4` becomes `aDictionary._at_put_(3, 4)`
 
 Smalltalk classes are added to the global `smalltalk` JavaScript object: `Object new` becomes `smalltalk.Object._new();`.
 
