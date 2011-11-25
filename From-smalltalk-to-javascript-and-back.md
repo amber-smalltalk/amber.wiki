@@ -24,6 +24,7 @@ For keyword selectors, only the first keyword matters, all the other keywords wi
 
 
 **Note that you can inspect, print, etc javaScript objects from Amber.**
+For example, you can inspect the following expression: `window`
 
 
 ##Smalltalk ⇒ JavaScript
