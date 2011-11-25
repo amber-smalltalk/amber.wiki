@@ -4,6 +4,7 @@ Welcome to the Amber wiki!
 - [[Writing my first app]], tutorial describing the steps from A-Z for "Hello Amber".
 - [[Buzz from the net]], links to various tutorials, articles, projects etc around Amber on the net.
 - [[Porting code from other Smalltalk dialects]], how to port code from other Smalltalks to Amber.
+- [[From Smalltalk to JavaScript and back]], how to make amber and JavaScript worlds work together.
 - [[Roadmap]], the larger picture of our direction. The concrete "todo"-bullets are instead added as issues in the issue tracker.
 
 # Misc
