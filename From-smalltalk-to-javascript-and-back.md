@@ -1,7 +1,6 @@
-
 # Smalltalk ♥ JavaScript
 
-Jtalk maps one to one with the JavaScript equivalent:
+Amber maps one to one with the JavaScript equivalent:
 
 - String ⇔ String
 - Number ⇔ Number
