@@ -23,6 +23,8 @@ You can easily access JavaScript objects directly from Amber and access their pr
 For keyword selectors, only the first keyword matters, all the other keywords will be ignored. That means our previous example could have been: `(window jQuery: 'foo') css: 'background' set: 'red'`
 
 
+**Note that you can inspect, print, etc javaScript objects from Amber.**
+
 
 ##Smalltalk ⇒ JavaScript
 Amber also makes it easy to send messages to Smalltalk objects from JavaScript:
