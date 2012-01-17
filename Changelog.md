@@ -1,3 +1,6 @@
+Changelog
+=========
+
 ##16th January 2012 - Release 0.9.1
 
 Here's a summary of changes since the 0.9 release:
