@@ -1,6 +1,4 @@
-
-16th January 2012 - Release 0.9.1
-=================================
+##16th January 2012 - Release 0.9.1
 
 Here's a summary of changes since the 0.9 release:
 
@@ -21,8 +19,8 @@ Here's a summary of changes since the 0.9 release:
 - Improved JSObjectProxy for seemless JavaScript objects access from Amber
 - No more jQuery binding. Amber is fully capable of sending messages to JavaScript objects
 
-13th September 2011 - Release 0.9
-=================================
+##13th September 2011 - Release 0.9
+
 Amber has been evolving furiously since the presentation at ESUG 2011 in Edinburgh less than 3 weeks ago.
 
 This is a summary:
