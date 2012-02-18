@@ -1,4 +1,4 @@
-Let's make Hello World in Amber
+Let's make Hello World in Amber.
 
 First, you need a place for your new project. I made a new directory under amber:
 
