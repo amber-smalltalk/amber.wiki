@@ -9,8 +9,9 @@ Currently these are a set of hints designed for an experienced Android developer
 Create an application with only one Activity that contains only one fullscreen widget, the WebView.
 
 Copy the smalltalk code to the application:
-* I put js directory into assets dir of the application.
-* I also put examples/myproject
+
+* Put js directory into assets dir of the application.
+* Also put examples/myproject
 
 On index.html of myproject, I set deploy:true to load only minimum Amber code.
 
