@@ -12,3 +12,9 @@ Welcome to the Amber wiki!
 - [[Mindmap on Amber World Domination]], on how to make Amber a success :). Food for thoughts, created at ESUG 2011.
 - [[Contributions]] ideas for practical improvements to Amber, for example to improve the IDE and Debugger, which can be done by (beginning) contributors
 
+# Packaging Amber applications for non-web use
+
+- [[Packaging an Amber Smalltalk application as an Android application]]
+- IOS?
+- Chrome Extension?
+- Windows 8 Metro?
