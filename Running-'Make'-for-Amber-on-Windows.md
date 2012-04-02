@@ -30,5 +30,9 @@ Done.
 Andrew@Andrew-THINK /cygdrive/c/AmberOneClick-0.9.1.5.app/AmberOneClick-0.9.1.5.app/Contents/Resources/amber/examples/nodejs/hello
 $ dir
 hello  Hello.js  Hello.st  Makefile  Program.js  README
+
+Andrew@Andrew-THINK /cygdrive/c/AmberOneClick-0.9.1.5.app/AmberOneClick-0.9.1.5.app/Contents/Resources/amber/examples/nodejs/hello
+$ node program.js
+Hello world from Amber in Node.js
 ```
 (Captured from the news post: [My Windows 'Make' issue resolved](http://groups.google.com/group/amber-lang/browse_thread/thread/d517b25dca0b2a92/ee27001dc3258690?lnk=gst&q=cygwin#ee27001dc3258690))
