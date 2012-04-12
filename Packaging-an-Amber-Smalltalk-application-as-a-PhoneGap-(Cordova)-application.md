@@ -4,7 +4,7 @@ This is a PhoneGap/Cordova adaptation of the Amber Hello World in [Writing my Fi
 
 1. Prepare PhoneGap according to the [set-up instructions for your device](http://phonegap.com/start)
 2. Copy the Amber _js_ directory under the PhoneGap app's _assets_ directory
-3. In this example, copy your HelloApp.deploy.js and HelloApp.js files into the copy of the _js_ directory now under PhoneGap app's _assets_ directory
+3. In this example, copy your HelloApp.deploy.js and HelloApp.js files into the copy of the _js_ directory now under PhoneGap app's _assets_ directory from step 2
 4. Copy the files in the Amber _css_ directory into the PhoneGap app's _www_ directory
 5. Update the Index.html file in _assets/www_ as below:
 
