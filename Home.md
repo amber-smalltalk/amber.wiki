@@ -15,6 +15,7 @@ Welcome to the Amber wiki!
 # Packaging Amber applications for non-web use
 
 - [[Packaging an Amber Smalltalk application as an Android application]]
+- [[Packaging Amber code in a PhoneGap (Cordova) app]]
 - IOS?
 - Chrome Extension?
 - Windows 8 Metro?
