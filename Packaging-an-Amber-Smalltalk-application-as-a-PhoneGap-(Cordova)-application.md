@@ -1,7 +1,12 @@
-This is an PhoneGap/Cordova adaptation of the Amber Hello World in [Writing my First App](https://github.com/NicolasPetton/amber/wiki/Writing-my-first-app), with a couple of additions to show Cordova accessing information about the mobile device.
+This is a PhoneGap/Cordova adaptation of the Amber Hello World in [Writing my First App](https://github.com/NicolasPetton/amber/wiki/Writing-my-first-app), with a couple of additions to show Cordova accessing information about the mobile device.
+
+**N.B.** These are the steps for an Android device with development under Eclipse, and are likely to vary for other combinations
 
 1. Prepare PhoneGap according to the [set-up instructions for your device](http://phonegap.com/start)
-2. Update the Index.html file in _assets/www_ as below:
+2. Copy the Amber _js_ directory under the PhoneGap app's _assets_ directory
+3. In this example, copy your HelloApp.deploy.js and HelloApp.js files into the copy of the _js_ directory now under PhoneGap app's _assets_ directory
+4. Copy the files in the Amber _css_ directory into the PhoneGap app's _www_ directory
+5. Update the Index.html file in _assets/www_ as below:
 
         <!DOCTYPE html>
         <html>
@@ -79,5 +84,5 @@ This is an PhoneGap/Cordova adaptation of the Amber Hello World in [Writing my F
             <p id="deviceProperties">Loading device properties...</p>
           </body>
         </html>
-3. Copy the Amber _js_ directory under the PhoneGap app's _assets_ directory
-4. In this example, copy your HelloApp.deploy.js and HelloApp.js files into the copy of the _js_ directory now under PhoneGap app's _assets_ directory
+
+6. Connect your device and, from the development environment, select the option to install and run the app.
