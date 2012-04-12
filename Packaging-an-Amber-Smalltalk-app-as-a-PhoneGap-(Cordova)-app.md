@@ -1,4 +1,4 @@
-This is a PhoneGap/Cordova adaptation of the Amber Hello World in [Writing my First App](https://github.com/NicolasPetton/amber/wiki/Writing-my-first-app), with a couple of additions to show Cordova accessing information about the mobile device.
+This is a basic PhoneGap/Cordova adaptation of the Amber Hello World in [Writing my First App](https://github.com/NicolasPetton/amber/wiki/Writing-my-first-app), with a couple of additions to show Cordova accessing information about the mobile device.
 
 **N.B.** These are the steps for an Android device from Eclipse on Windows, and are likely to vary for other combinations
 
