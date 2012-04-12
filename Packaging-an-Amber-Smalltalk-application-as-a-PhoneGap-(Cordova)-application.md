@@ -92,3 +92,6 @@ Here are some screen shots from the Android device (HTC Sensation) showing the a
 ![Initial view (device in airplane mode to show app running locally)](http://img571.imageshack.us/img571/8163/20120406165756.jpg)
 ![Invoked 'say hello'](http://img842.imageshack.us/img842/7553/20120406165810.jpg)
 ![Show a dialog](http://img221.imageshack.us/img221/647/20120406165816.jpg)
+![Open class browser](http://img189.imageshack.us/img189/1600/20120406165828.jpg)
+![Select sUnit](http://img269.imageshack.us/img269/6516/20120406165844.jpg)
+![95 tests run successfully!](http://img846.imageshack.us/img846/3315/20120406170821.jpg)
