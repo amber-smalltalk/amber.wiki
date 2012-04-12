@@ -86,3 +86,9 @@ This is a PhoneGap/Cordova adaptation of the Amber Hello World in [Writing my Fi
         </html>
 
 6. Connect your device and, from the development environment, select the option to install and run the app.
+
+Here are some screen shots from the Android device (HTC Sensation) showing the app running:
+
+![Initial view (device in airplane mode to show app running locally)](http://img571.imageshack.us/img571/8163/20120406165756.jpg)
+![Invoked 'say hello'](http://img842.imageshack.us/img842/7553/20120406165810.jpg)
+![Show a dialog](http://img221.imageshack.us/img221/647/20120406165816.jpg)
