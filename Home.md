@@ -14,7 +14,7 @@ Welcome to the Amber wiki!
 
 # Packaging Amber applications for non-web use
 
-- [[Packaging an Amber Smalltalk application as an Android application]]
+- [Packaging an Amber Smalltalk application as an Android application](https://github.com/NicolasPetton/amber/tree/master/examples/android/helloamber)
 - [[Packaging Amber code in a PhoneGap (Cordova) app]]
 - IOS?
 - Chrome Extension?
