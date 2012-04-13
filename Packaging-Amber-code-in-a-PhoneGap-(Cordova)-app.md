@@ -75,11 +75,7 @@ This is a basic PhoneGap/Cordova adaptation of the Amber Hello World in [Writing
               <h1>My First Amber Project with PhoneGap</h1>
               <button onclick="smalltalk.Browser._open()">class browser</button>
               <button id="sayHello">say hello</button>
-              <!--<button id="sayDeviceName">say device name</button>-->
              </article>
-            <!--<script>document.write('Test Write')</script>-->
-            <!--<script>document.write(device.name)</script>-->
-            <!--<p><a href="#" onclick="device.name">Show Device Name</a></p>-->
             <p><a href="#" onclick="showAlert(); return false;">Show alert with text from Amber</a></p>
             <p id="deviceProperties">Loading device properties...</p>
           </body>
