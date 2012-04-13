@@ -7,6 +7,8 @@ Amber is different than other Smalltalk dialects in a few ways which makes porti
 - Remove any pragmas. We will add support in the parser to just ignore them.
 - Remove any "SystemOrganization addCategory:" chunks, Amber creates categories on the fly.
 
+See: [Slime Rules For Amber](http://www.squeaksource.com/AmberSlime.html) to automatically check these conflicts in Pharo/Squeak
+
 The current way to get code into Amber from another Smalltalk goes like this:
 
 1. After fixing the above things in your "other Smalltalk", export the code as a "fileout" in the chunk format with a .st filename extension. Make one file per class category and give it the same name as the class category - otherwise it breaks.
