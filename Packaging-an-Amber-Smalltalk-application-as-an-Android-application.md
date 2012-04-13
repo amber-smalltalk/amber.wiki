@@ -1,4 +1,3 @@
-# Introduction
 
 There is now a sample showing how to package an Amber Smalltalk application as an Android application:
 
