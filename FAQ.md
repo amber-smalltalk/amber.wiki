@@ -11,9 +11,8 @@ You have to use JQuery for doing that:
 `html p asJQuery html: '<p>hello world</p>'`
 
 ### How can I insert link in the produced html?
-
-`renderOn: html
-	html p with: [
+Following the Seaside convention:
+`html p with: [
 		html a
 			href: 'http://www.google.fr';
 			with: 'Google']`
