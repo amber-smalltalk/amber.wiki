@@ -7,4 +7,4 @@ If you wish to extend core Amber classes with extra methods, and commit those ch
 ### How to insert raw html?
 
 You have to use JQuery for doing that:
-html p asJQuery html: '<p>hello world</p>'
+``html p asJQuery html: '<p>hello world</p>'
