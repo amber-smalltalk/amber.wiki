@@ -15,7 +15,7 @@ Amber maps one to one with the JavaScript equivalent:
 You can easily access JavaScript objects directly from Amber and access their properties or call functions:
 
 1. `someUser.name` becomes `someUser name`
-2. `someUser name = "John"` becomes `someUser name: 'John'`
+2. `someUser.name = "John"` becomes `someUser name: 'John'`
 `console.log('hello world')` becomes `console log: 'hello world'`
 3. `window.jQuery('foo').css('background', 'red')` becomes 
 `(window jQuery: 'foo') css: 'background' color: 'red'` 
