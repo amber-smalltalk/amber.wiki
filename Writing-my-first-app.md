@@ -1,10 +1,12 @@
 Let's make Hello World in Amber.
 
-First, you need a place for your new project. I made a new directory under amber:
+First, you need a place for your new project. I made the following directories under amber to store the project files:
 
     amber/projects/hello
+    amber/projects/hello/st
+    amber/projects/hello/js
 
-This will store your project files. To get started, add a new index.html file to this folder, as well as empty js and st folders.
+To get started, add a new index.html file to the folder `amber/projects/hello`.
 
 Your index.html can be really basic. The most important thing it does is include amber.js and run loadAmber. Here is a basic index.html you can use:
 
