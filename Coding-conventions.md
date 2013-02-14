@@ -27,5 +27,7 @@
 
 ## Initialization
 - #initialize should always send `super initialize`
+- When using initialization methods other than `#initialize`, do *not* send `self initialize`. 
+- Constructors must send `#new` and not `#basicNew` to ensure object initialization
 
 (This page is freely adapted from [Seaside coding conventions](http://code.google.com/p/seaside/wiki/CodingConventions)
