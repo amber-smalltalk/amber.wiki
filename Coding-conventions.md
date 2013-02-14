@@ -9,7 +9,7 @@
 - Add a space at the beginning and end of a temporary variable declarations and blocks.
 - Avoid unnecessary statement separators.
 - Close multiple blocks on one line, exception can be made for #ensure: and #on:do: blocks
-- Keep methods as short as possible
+- Keep methods as short as possible (up to ~5 lines is ok).
 
 ## Method protocols
 
