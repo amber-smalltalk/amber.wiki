@@ -2,8 +2,10 @@ Welcome to the Amber wiki!
 --------------------------
 
 ## Contributors
-- Please read the [[Coding Conventions]].
+- Please read the [[Coding Conventions]] and the [[Contributions]] page.
 
+
+## Getting started
 - [[Getting Started]], quick info on how to get up and running.
 - [[FAQ]], collection of frequently asked questions and useful tidbits of information.
 - [[Writing my first app]], tutorial describing the steps from A-Z for "Hello Amber".
@@ -13,11 +15,11 @@ Welcome to the Amber wiki!
 - [[From Smalltalk to JavaScript and back]], how to make amber and JavaScript worlds work together.
 - [[Roadmap]], the larger picture of our direction. The concrete "todo"-bullets are instead added as issues in the issue tracker.
 
-# Misc
+## Misc
 - [[Mindmap on Amber World Domination]], on how to make Amber a success :). Food for thoughts, created at ESUG 2011.
 - [[Contributions]] ideas for practical improvements to Amber, for example to improve the IDE and Debugger, which can be done by (beginning) contributors
 
-# Packaging Amber applications for non-web use
+## Packaging Amber applications for non-web use
 
 - [Packaging an Amber Smalltalk application as an Android application](https://github.com/NicolasPetton/amber/tree/master/examples/android/helloamber)
 - [[Packaging Amber code in a PhoneGap (Cordova) app]]
