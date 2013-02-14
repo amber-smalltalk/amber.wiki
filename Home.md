@@ -2,7 +2,7 @@ Welcome to the Amber wiki!
 --------------------------
 
 ## Contributors
-- Please read the [coding conventions](Coding-conventions)
+- Please read the [[Coding Conventions]].
 
 - [[Getting Started]], quick info on how to get up and running.
 - [[FAQ]], collection of frequently asked questions and useful tidbits of information.
