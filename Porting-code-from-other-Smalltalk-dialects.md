@@ -6,7 +6,6 @@ Amber is different than other Smalltalk dialects in a few ways which makes porti
 - Rewrite uses of pool dictionaries. Amber does not support them.
 - Remove any pragmas. We will add support in the parser to just ignore them.
 - Remove any "SystemOrganization addCategory:" chunks, Amber creates categories on the fly.
-- Rewrite use of *class* as method temp. *class* is a reserved variable in javascript (I believe). 
 
 See: [Slime Rules For Amber](http://www.squeaksource.com/AmberSlime.html) to automatically check these conflicts in Pharo/Squeak
 
