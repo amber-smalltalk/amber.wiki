@@ -34,4 +34,4 @@ Sending announcements is as easy as:
 
 For receiving announcements you have to register a callback for the desired announcement class like the following:
 
-  announcerInstance on: AnnouncementClass do: [:announcement | "do something when announcement occurs"].
+    announcerInstance on: AnnouncementClass do: [:announcement | "do something when announcement occurs"].
