@@ -16,3 +16,22 @@ Following the Seaside convention:
 		html a
 			href: 'http://www.google.fr';
 			with: 'Google']`
+
+### How can I fire and receive events?
+
+Events are fired and consumed in Amber via the "Announcements" system. To use announcements, first you need an instance of Announcer. There is already a `SystemAnnouncer` for example, which  can be obtained through:
+
+    announcerInstance := SystemAnnouncer current.
+
+You can also create your own single instance of `Announcer` or a subclass of it.
+
+Then you need a class for each announcement (see `SystemAnnouncement` and subclasses).
+Announcement classes don't necessarily need any methods.
+
+Sending announcements is as easy as:
+
+    announcerInstance announce: AnnouncementClass new.
+
+For receiving announcements you have to register a callback for the desired announcement class like the following:
+
+  announcerInstance on: AnnouncementClass do: [:announcement | "do something when announcement occurs"].
