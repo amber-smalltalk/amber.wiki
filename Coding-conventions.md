@@ -31,4 +31,7 @@
 - When using initialization methods other than `#initialize`, do *not* send `self initialize`. 
 - Constructors must send `#new` and not `#basicNew` to ensure object initialization
 
+## Unittests
+- Use `self assert: expected equals: actual` instead of `self assert: expected = actual` where possible
+
 (This page is freely adapted from [Seaside coding conventions](http://code.google.com/p/seaside/wiki/CodingConventions)
