@@ -3,9 +3,9 @@
 - Always put a space before and after a binary selector, as well as inside blocks.
 - Properly indent your code using tabs, not spaces (the current IDE makes it difficult, we're not picky there).
 - No unnecessary parenthesis.
-- No unnecessary blank lines, expect after the method comment, temps declaration, long methods (>= 5 lines) or 'guard' statements, such as `shouldReturn ifTrue: [ ^ self ].`.
-- Always use yourself in cascades.
-- Use each as an argument name of iteration blocks.
+- No unnecessary blank lines, except after the method comment, temps declaration, long methods (>= 5 lines) or 'guard' statements, such as `shouldReturn ifTrue: [ ^ self ].`.
+- Always use `yourself` in cascades.
+- Use `each` as an argument name of iteration blocks.
 - Add a space at the beginning and end of a temporary variable declarations and blocks.
 - Avoid unnecessary statement separators.
 - Close multiple blocks on one line, exception can be made for #ensure: and #on:do: blocks
