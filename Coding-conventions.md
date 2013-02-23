@@ -17,6 +17,7 @@
 - Initialization methods go to the 'initialization' protocol
 - Accessing methods go to the 'accessing' protocol
 - Error methods go to the 'error handling' protocol
+- Unit test methods go to the 'tests' protocol
 
 ## Comments
 
