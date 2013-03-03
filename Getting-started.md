@@ -7,9 +7,16 @@ To get started hacking on Amber you can basically take three routes, independent
 **PLEASE NOTE:** Amber core developers use Linux. We do not want to introduce dependencies that aren't cross platform - but currently `amberc` (the command line compiler) is a bash script and we also use Makefiles (for building Amber itself and server side examples) written on Linux/Unix. So using Windows is initially a bit limited - you can't just run `make` in the .st directory to rebuild whole of Amber for example ([unless you do this first](https://github.com/NicolasPetton/amber/wiki/Running-'Make'-for-Amber-on-Windows)). BUT... if you only want to use Amber to build web client apps and not really get involved in hacking Amber itself - then you should be fine!
 
 ## Downloading Amber
-Currently you can download in zip or tarball format, either cutting edge or a release. [Downloads are available here](https://github.com/NicolasPetton/amber/archives/amber). At the moment of writing you have release [0.9.1 as zip](https://github.com/NicolasPetton/amber/zipball/0.9.1) or [tar](https://github.com/NicolasPetton/amber/tarball/0.9.1), or [cutting edge as zip](https://github.com/NicolasPetton/amber/zipball/amber) or [tar](https://github.com/NicolasPetton/amber/tarball/amber).
+Releases
+* 0.9.1, 2012-01-16 ([zip](https://github.com/NicolasPetton/amber/zipball/0.9.1), [tar](https://github.com/NicolasPetton/amber/tarball/0.9.1), [Changelog](https://github.com/NicolasPetton/amber/blob/0.9.1/CHANGELOG))
+* 0.9, 2011-09-13 ([zip](https://github.com/NicolasPetton/amber/zipball/0.9), [tar](https://github.com/NicolasPetton/amber/tarball/0.9), [Changelog](https://github.com/NicolasPetton/amber/blob/0.9/CHANGELOG))
 
-Unpack wherever you like, but I would rename the directory that is unpacked to something slightly shorter - like just "amber". And yes, at this point you can double click the index.html file in the amber directory to get the IDE up, but again, **you will not be able to save code**. So please continue below :)
+* Cutting edge ([zip](https://github.com/NicolasPetton/amber/zipball/amber),[tar](https://github.com/NicolasPetton/amber/tarball/amber), [Changelog](https://github.com/NicolasPetton/amber/blob/master/CHANGELOG))
+
+Unpack wherever you like, but we would advise you to rename the directory that is unpacked to something slightly shorter, e.g. "amber".
+
+At this point you can double click the index.html file in the amber directory to get the IDE up.
+However, **you will not be able to save code**. So please continue below :)
 
 ## Installing Node.js
 [Node](http://www.nodejs.org) (for short) is simply the V8 Javascript VM from Google Chrome hooked together with some hardcore C++ libraries for doing "evented I/O". Basically, it's Javascript for the server - on async steroids. Amber runs fine in Node and we use it for several Amber tools, like amberc or the Amber server (see below). There are also several Amber-Node example to look at if you want to play with running Amber programs server-side. **In short - you really want to install Nodejs. :)**
