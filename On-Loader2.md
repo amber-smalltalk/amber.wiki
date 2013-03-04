@@ -7,7 +7,8 @@ loadAmber({
   deploy: true || false, // default: false
   packageHome: 'path/to/my-js-packages/', // default: ''
     // if packageHome is non-empty, it points to base location for JS packages
-    // id packageHome is empty, packages are search relative to amber core itself
+    // id packageHome is empty, there should be some default (it can be 'use amber core path',
+    //   'use html base (as if it was `./`) or 'use html base machine root' (IIRC actual loader does this))
   packages: [ 'Foo', 'bar/Bar', '/quux/Quux', '//baz.com/Baz' ] // default: []
 });
 ```
