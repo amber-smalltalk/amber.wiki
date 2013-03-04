@@ -15,7 +15,7 @@ This page lists suggestions about improvements to Amber and its tools which cont
 ## Run-time
 * rpc layer to seamlessly integrate "backend Smalltalk" (Amber in Node.js, Squeak/Pharo) with client (complexity: high). This would allow "live" eidting 
 * option to have all Smalltalk packages in directory "st" loaded (when deploy = false). After a commit and later page reload, any newly created package would automatically be loaded and shown in the Browser. Would need an interface with server-end (complexity: intermediate)
-* rework the loader to be able to loader from multiple places: [[Loader rework]]
+* > DONE(simplified) rework the loader to be able to loader from multiple places: [[Loader rework]]
 
 ## Debugger
 * AST interpreter / debugger (work in progress)
