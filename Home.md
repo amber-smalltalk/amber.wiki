@@ -1,10 +1,6 @@
 Welcome to the Amber wiki!
 --------------------------
 
-## Contributors
-- Please read the [[Coding Conventions]] and the [[Contributions]] page.
-
-
 ## Getting started
 - [[Getting Started]], quick info on how to get up and running.
 - [[FAQ]], collection of frequently asked questions and useful tidbits of information.
@@ -15,6 +11,9 @@ Welcome to the Amber wiki!
 - [[Porting code from other Smalltalk dialects]], how to port code from other Smalltalks to Amber.
 - [[From Smalltalk to JavaScript and back]], how to make amber and JavaScript worlds work together.
 - [[Roadmap]], the larger picture of our direction. The concrete "todo"-bullets are instead added as issues in the issue tracker.
+
+## Contributors
+- Please read the [[Coding Conventions]] and the [[Contributions]] page.
 
 ## Misc
 - [[Mindmap on Amber World Domination]], on how to make Amber a success :). Food for thoughts, created at ESUG 2011.
