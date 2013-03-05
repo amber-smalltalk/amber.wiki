@@ -4,7 +4,7 @@ To get started hacking on Amber you can basically take three routes, independent
 2. Download an Amber zipball, install Nodejs, fire up the Amber server and then open Amber from localhost - then you **can save code**. Detailed instructions are below!
 3. Same as above but install git first and get a proper clone from http://github.com/NicolasPetton/amber instead of a zip/tarball. If you want to **contribute to Amber itself** this is really what you want to do. It requires installing git first, but it is quite simple - although we leave this bit as an "exercise to the reader" :)
 
-**PLEASE NOTE:** Amber core developers use Linux. We do not want to introduce dependencies that aren't cross platform - but currently `amberc` (the command line compiler) is a bash script and we also use Makefiles (for building Amber itself and server side examples) written on Linux/Unix. So using Windows is initially a bit limited - you can't just run `make` in the .st directory to rebuild whole of Amber for example ([unless you do this first](https://github.com/NicolasPetton/amber/wiki/Running-'Make'-for-Amber-on-Windows)). BUT... if you only want to use Amber to build web client apps and not really get involved in hacking Amber itself - then you should be fine!
+**PLEASE NOTE:** Amber core developers use Linux. We do not want to introduce dependencies that aren't cross platform - we are currently migrating `amberc` (the command line compiler) and the build system to be based on Node.js instead of Bash scripts. BUT... if you only want to use Amber to build web client apps and not really get involved in hacking Amber itself - then you should be fine!
 
 ## Downloading Amber
 Releases
@@ -22,7 +22,7 @@ However, **you will not be able to save code**. So please continue below :)
 [Node](http://www.nodejs.org) (for short) is simply the V8 Javascript VM from Google Chrome hooked together with some hardcore C++ libraries for doing "evented I/O". Basically, it's Javascript for the server - on async steroids. Amber runs fine in Node and we use it for several Amber tools, like amberc or the Amber server (see below). There are also several Amber-Node example to look at if you want to play with running Amber programs server-side. **In short - you really want to install Nodejs. :)**
 
 - Installing Node on Linux can be done using your package tool of choice (`apt-get install nodejs` for example) or any other way described at [the download page](http://nodejs.org/#download).
-- Installing Node on MacOS or Windows is probably done best by using the installers at [download from Nodejs.org](http://nodejs.org/#download).
+- Installing Node on Mac OS X or Windows is probably done best by using the installers at [download from Nodejs.org](http://nodejs.org/#download).
 
 ## Starting Amber server
 Nicolas has written a minimal webDAV server that is the easiest way to get up and running Amber with the ability to save code. This little server is written in... Amber! And it runs on top of Node. So to start it up serving your brand new directory tree of sweet Amber you do:
@@ -30,7 +30,7 @@ Nicolas has written a minimal webDAV server that is the easiest way to get up an
     cd amber      (or whatever you called the directory you unpackaged)
     ./bin/server  (in windows you type `node server\server.js` instead)
 
-It should say it is listening on port 4000. If it does, hooray! That means both Node and Amber are good. In Windows you might get a question about opening that port in the local firewall - yep, do it!
+It should say it is listening on port 4000. If it does, hooray! That means both Node and Amber are good. On Windows you might get a question about opening that port in the local firewall - yep, do it!
 
 ## Firing up Amber
 The Amber IDE is written in... Amber. It uses JQuery and runs right in your browser as a ... well, a web page. We could open it up just using a file url - but the reason we performed the previous steps is so that we can load the IDE web page from a server that can handle PUTs (webDAV) of source code. According to web security Amber can only do PUT back to the same server it was loaded from. Thus we instead want to open it through our little server now listening on port 4000:
