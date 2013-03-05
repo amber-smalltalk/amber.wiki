@@ -7,6 +7,7 @@
 - New package framework and commit strategies
 - ObjectSpaces
 - SPEC?
+- Remote debugger and IDE? (for example working on top of nodejs)
 
 0.10 release
 ------------
