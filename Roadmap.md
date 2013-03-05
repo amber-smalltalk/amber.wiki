@@ -1,3 +1,24 @@
+1.0 release
+-----------
+
+- New IDE (Helios)
+- Stepping debugger
+- Fully commented classes across all Amber codebase
+- New package framework and commit strategies
+- ObjectSpaces
+- SPEC?
+
+0.10 release
+------------
+
+- New compiler toolchain
+  - Modular
+  - Semantic analysis
+  - IR representation
+  - Better inlining
+- More class comments in Kernel
+- Async unit tests
+
 0.9 release
 -----------
 
