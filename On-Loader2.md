@@ -1,38 +1,49 @@
-Inspired by #370, the ideas for new loader are summarized here.
+One of the proposals for revised loading/committing infrastructure API:
 
-## Usage
-
+For the simplest case, it should work more or less backward-compatible:
 ```javascript
 loadAmber({
-  deploy: true || false, // default: false
-  packageHome: 'path/to/my-js-packages/', // default: ''
-    // if packageHome is non-empty, it points to base location for JS packages
-    // id packageHome is empty, there should be some default (it can be 'use amber core path',
-    //   'use html base (as if it was `./`) or 'use html base machine root' (IIRC actual loader does this))
-  packages: [ 'Foo', 'bar/Bar', '/quux/Quux', '//baz.com/Baz' ] // default: []
+  packages: ['MyProject-Model', 'MyProject-View'],
+  ready: function () { /* ... */ }
 });
 ```
+This loads `js/MyProject-Model.js` and `js/MyProject-View.js`, in that order; relative to the page.
+When committing, it saves `.js` files to previous paths and `.st` files to `st/MyProject-Model.st` etc.
 
-This loads relative `path/to/my-js-packages/Foo.js`, another relative `path/to/my-js-packages/bar/Bar.js`, absolute `/quux/Quux.js` and (nearly) full url `//baz.com/Baz.js` packages, in that order.
+The previous statement is equivalent to:
+```javascript
+loadAmber({
+  deploy: false, // default
+  localRepo: { path: 'js/', sourcePath: 'st/' }, // default
+  packages: ['MyProject-Model', 'MyProject-View'],
+  ready: function () { /* ... */ }
+});
+```
+But now you can see the defaults that are involved in the process.
 
-(there is a possibility to not have packageHome at all and always give full (relative to html base, absolute or url) paths to all packages)
+*Note*: The `.st` saving path may be different in the default `localRepo`; the point is, it is in par with "the default way", that is, the way how amber core lays out their `.js` and `.st` files. Now it is `js/` for JavaScript files and `st/` for Smalltalk files.
 
-## Working with `.st` files
+The idea of "repo"s is to be able to define some locations that hold one or more packages, knowing where to find/store JavaScript files and where to find/store Smalltalk files (eventually also whether not to bother to store, since the repo is read-only).
 
-The idea of #370 is that placement of source Smalltalk `.st` file should be derived from the load path of the `.js` package. In essence:
- - if you don't know, the default is '../st',
- - if you can, look for `manifest.json` in js package directory, and learn the path for `.st` from there.
+To show loader statement with explicit use of repos:
+```javascript
+loadAmber({
+  repos: {
+    foo: 'http://cdn.foo.com/amber/',
+    bar: { path: '//www.myproject.com/js/barmodule/', sourcePath: '//www.myproject.com/src/barmodule/' }
+  },
+  packages: ['bar#Boot', 'MyProject-Model', 'foo#MyHelper', 'MyProject-View', 'bar#Worker', '#Canvas-Extras'],
+  ready: function () { /* ... */ }
+});
+```
+The `#` character delimites the repo: if you don't include any repo in the package name, `localRepo` is used; if you include the repo, one of the `repos` is used; and if you include empty one (as in `'#Canvas-Extras'` in the above example), you ask for the package from the amber core itself.
 
-There is one main use of `.st` files now - they are saved when you commit a package. At the moment, the source is embedded to `.js` files as well, so `.st` files are not used to load the sources; just to be able to read Smalltalk sources / diffs in VCSs and as an standard Smalltalk interchange format. Loader2 is trying to increase `.st` files availability so that in the future, it may be possible to leave source out of `.js` and load it from accompanying `.st`.
+You define repo as `{ path: '...some path.../', sourcePath: '...possibly another path.../' }`. Compiled JavaScript packages are loaded from `path`, Smalltalk files are committed to `sourcePath`. The idea is, source code that is now embedded in (non-deploy) JavaScript files could be removed, and IDE will load the Smalltalk files. In the second step, this can remove distinct `.deploy.js` and `.js` files - JavaScript files will contain enough to run, and metainformation for working in IDE could be derived from Smalltalk source.
 
-## Some deeper issues
+You can omit `sourcePath`, in which case it is assumed to be same as `path`. In this case, you can shortcut repo definition to the `path` string itself, which is the case of `foo` repo from the example above.
 
-For above to work, it is crucial that we know the load path for each of the packages. Therefore, in Loader2:
- - package `Foo-Bar` must, by default, be located in a file named `Foo-Bar.js`
- - packages _must_ be loaded only using `<script>` tags (old loader may have used jQuery's `getScript`; in modern browsers `<script>` tags aren't loaded any slower, because load itself is parallelized, only execution is serialized)
- - `Package >> filename` returns the file from where the package was loaded; from the above it is clear that by default it returns package name with '.js' appended. There are cases when package resides in differently named file (for example, concatting); in that case, appropriate command should be added to that file that overrides the default and `Package >> filename` can return correct filename.
- - Loading path of the package can be found by looking over all the `<script>` tags' `src` attributes on the page; primarily in loader interval (between `amber-path/boot.js` and `amber-path/init.js`).
+You can, of course, explicitly define`localRepo` in the loader options as well, if the default one does not suit your needs.
 
-## Misc
+That's basically it.
 
-As this system govern loading as well as saving, maybe it could be called differently than Loader2. Like CodeLocator. Or VirtualImage :-)
+*Backward compatibility note*: For compatibility, the new loader can hohour packageHome/prefix as well, modifiying default `localRepo` according to it.
