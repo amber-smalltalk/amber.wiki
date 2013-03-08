@@ -3,6 +3,7 @@ Welcome to the Amber wiki!
 
 ## Getting started
 - [[Getting Started]], quick info on how to get up and running.
+- [[Tutorials]]
 - [Amber Documentation](http://amber-lang.net/documentation.html)
 - [[FAQ]], collection of frequently asked questions and useful tidbits of information.
 - [[Writing my first app]], tutorial describing the steps from A-Z for "Hello Amber".
