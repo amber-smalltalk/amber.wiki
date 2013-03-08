@@ -22,3 +22,6 @@ This page lists suggestions about improvements to Amber and its tools which cont
 * AST interpreter / debugger (work in progress)
 
 * > CANCELED support for "SourceMaps" in Amber (canceled in favor of the AST interpreter)
+
+## Code Quality
+* Test for `Collection` hierarchy should be reviewed and reshaped to better test existing code.
