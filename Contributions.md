@@ -26,3 +26,4 @@ This page lists suggestions about improvements to Amber and its tools which cont
 ## Code Quality
 * Tests for `Collection` hierarchy should be reviewed and reshaped to better test
 existing API and structure.
+* Change `(window jQuery: foo)` to `foo asJQuery`, in core as well as in example (there primarily!).
