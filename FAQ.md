@@ -35,3 +35,10 @@ Sending announcements is as easy as:
 For receiving announcements you have to register a callback for the desired announcement class like the following:
 
     announcerInstance on: AnnouncementClass do: [:announcement | "do something when announcement occurs"].
+
+### How can I access Smalltalk members in inline JavaScript?
+
+All Smalltalk instance variables can be accessed as JavaScript properties by adding an `@` sign in front of their name. For example, to access the `counter` variable of class `Counter` you would do the following:
+
+    Counter>>assignTwo
+        < self[ "@counter" ] = 2; >
