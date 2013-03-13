@@ -8,8 +8,9 @@ To get started hacking on Amber you can basically take three routes, independent
 
 ## Downloading Amber
 Releases
-* 0.9.1, 2012-01-16 ([zip](https://github.com/amber-smalltalk/amber/zipball/0.9.1), [tar](https://github.com/amber-smalltalk/amber/tarball/0.9.1), [Changelog](https://github.com/amber-smalltalk/amber/blob/0.9.1/CHANGELOG))
-* 0.9, 2011-09-13 ([zip](https://github.com/amber-smalltalk/amber/zipball/0.9), [tar](https://github.com/amber-smalltalk/amber/tarball/0.9), [Changelog](https://github.com/amber-smalltalk/amber/blob/0.9/CHANGELOG))
+* 0.10.0, 2013-03-13 ([zip](https://github.com/amber-smalltalk/amber/archive/0.10.0.zip), [tar](https://github.com/amber-smalltalk/amber/archive/0.10.0.tar.gz), [Changelog](https://github.com/amber-smalltalk/amber/blob/0.10.0/CHANGELOG))
+* 0.9.1, 2012-01-16 ([zip](https://github.com/amber-smalltalk/amber/archive/0.9.1.zip), [tar](https://github.com/amber-smalltalk/amber/archive/0.9.1.tar.gz), [Changelog](https://github.com/amber-smalltalk/amber/blob/0.9.1/CHANGELOG))
+* 0.9, 2011-09-13 ([zip](https://github.com/amber-smalltalk/amber/archive/0.9.zip), [tar](https://github.com/amber-smalltalk/amber/archive/0.9.tar.gz), [Changelog](https://github.com/amber-smalltalk/amber/blob/0.9/CHANGELOG))
 
 * Cutting edge ([zip](https://github.com/amber-smalltalk/amber/zipball/amber),[tar](https://github.com/amber-smalltalk/amber/tarball/amber), [Changelog](https://github.com/amber-smalltalk/amber/blob/master/CHANGELOG))
 
