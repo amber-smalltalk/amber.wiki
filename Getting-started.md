@@ -12,7 +12,7 @@ Releases
 * 0.9.1, 2012-01-16 ([zip](https://github.com/amber-smalltalk/amber/archive/0.9.1.zip), [tar](https://github.com/amber-smalltalk/amber/archive/0.9.1.tar.gz), [Changelog](https://github.com/amber-smalltalk/amber/blob/0.9.1/CHANGELOG))
 * 0.9, 2011-09-13 ([zip](https://github.com/amber-smalltalk/amber/archive/0.9.zip), [tar](https://github.com/amber-smalltalk/amber/archive/0.9.tar.gz), [Changelog](https://github.com/amber-smalltalk/amber/blob/0.9/CHANGELOG))
 
-* Cutting edge ([zip](https://github.com/amber-smalltalk/amber/zipball/amber),[tar](https://github.com/amber-smalltalk/amber/tarball/amber), [Changelog](https://github.com/amber-smalltalk/amber/blob/master/CHANGELOG))
+* Cutting edge ([zip](https://github.com/amber-smalltalk/amber/zipball/master),[tar](https://github.com/amber-smalltalk/amber/tarball/master), [Changelog](https://github.com/amber-smalltalk/amber/blob/master/CHANGELOG))
 
 Unpack wherever you like, but we would advise you to rename the directory that is unpacked to something slightly shorter, e.g. "amber".
 
