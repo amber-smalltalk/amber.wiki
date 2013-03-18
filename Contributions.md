@@ -4,6 +4,10 @@
 
 This page lists suggestions about improvements to Amber and its tools which contributors might "adopt" and realize. After implementation they can initiate a pull request to have their changes merged with upstream.
 
+## Documentation
+* Create an interactive Amber application out of [[Getting Started]] and [[Writing my first app]] Wiki pages
+* Interactive editing of (Documentation)[amber-lang.net/documentation.html] where you can click on an `Edit` button, change and save the text, and commit the results back to disk (would update the class/package comments)
+
 ## IDE
 * "auto-complete" aka Shout in the Browser (complexity: intermediate).
 * extension of search to more elements incl source (like Pharo's Finder) (complexity: intermediate)
