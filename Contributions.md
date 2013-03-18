@@ -13,6 +13,7 @@ This page lists suggestions about improvements to Amber and its tools which cont
 * extension of search to more elements incl source (like Pharo's Finder) (complexity: intermediate)
 * More views in the Browser like those offered by other Smalltalk (i.e. inheritance, hierarchy, variables) (complexity: intermediate)
 * switch between "Local" and "Remote" modes for IDE. A local mode would be equivalent to the current IDE, i.e. work with the Javascript engine in the browser. A remote mode would offer a view of the remote system, including the option to modify code, evaluate expressions (complexity: high).
+* Save code to localStorage/IndexDB if available and only to remote DAV server on commit (don't loose code anymore by reloading the page). Has to integrate with Amber package loader. Think about rollback/versioning of the code?
 
 * > DONE tool to generate getters/setters (complexity: intermediate)
 
@@ -25,7 +26,7 @@ This page lists suggestions about improvements to Amber and its tools which cont
 ## Debugger
 * AST interpreter / debugger (work in progress)
 
-* > CANCELED support for "SourceMaps" in Amber (canceled in favor of the AST interpreter)
+* > CANCELLED support for "SourceMaps" in Amber (canceled in favor of the AST interpreter)
 
 ## Code Quality
 * Tests for `Collection` hierarchy should be reviewed and reshaped to better test
