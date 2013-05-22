@@ -11,6 +11,9 @@
 # Presentations
 * Presentation at [Esug 2011](http://nicolas-petton.fr/2011/08/29/Jtalk-presentation-at-ESUG.html). NOTE: This one can be run locally from your github clone!
 
+# Audio
+* [Interview of Nicolas Petton on Amber - May 2013][https://soundcloud.com/philippeback/nicolas_petton_on_amber_smalltalk].
+
 # Articles
 * [Jtalk is now Amber](http://joachimtuchel.wordpress.com/2011/09/14/your-browser-on-steroids-jtalk-is-now-amber)
 * [Calling JS functions from Smalltalk](http://nicolas-petton.fr/2011/06/27/javascript-function-calls.html)
