@@ -5,7 +5,9 @@ It depends if one is using the (current/soon to be old)IDE or Helios.
 
 _note_: in the following, cmd refers to `ctrl` on windows/linux and `cmd` on mac.
 
-- global shortcut for all actions `ctrl-SPACE`
+- global shortcut for all actions `ctrl-SPACE`. Examples: 
+  - save a package: `ctrl-SPACE k`
+  - open a new workspace: `ctrl-SPACE o w`
 - code completion `shift-SPACE`
 
 ### Code editor
