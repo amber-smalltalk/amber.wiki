@@ -1,36 +1,40 @@
-It depends if one is using the IDE or Helios.
+It depends if one is using the (current/soon to be old)IDE or Helios.
 
-## In the IDE
+
+## In Helios (the new IDE)
+
+_note_: in the following, cmd refers to `ctrl` on windows/linux and `cmd` on mac.
+
+- global shortcut for all actions `ctrl-SPACE`
+- code completion `shift-SPACE`
 
 ### Code editor
-- Save a method contents: Ctrl-S
+- Save a method contents: `cmd-S`
 
 ### Packages list
-- Commit a package: Ctrl-K (not sure)
 
 ### Workspace
-- DoIt: Ctrl-D
-- Print It: Ctrl-P
-- Inspect It: ?
+- DoIt: `cmd-D`
+- Print It: `cmd-P`
+- Inspect It: `cmd-I`
+
+### Inspector
+
+### Debugger
+
+
+## In the (old) IDE
+
+### Code editor
+- Save a method contents: `Ctrl-S`
+
+### Workspace
+- DoIt: `Ctrl-D`
+- Print It: `Ctrl-P`
+- Inspect It: `Ctrl-I`
 
 ### Inspector
 
 ### Debugger
 
 ### SUnit
-
-## In Helios
-
-### Code editor
-- Save a method contents: Ctrl-S
-
-### Packages list
-
-### Workspace
-- DoIt: Ctrl-D
-- Print It: Ctrl-P
-- Inspect It: ?
-
-### Inspector
-
-### Debugger
