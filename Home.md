@@ -7,7 +7,8 @@ Welcome to the Amber wiki!
 - [Amber Documentation](http://amber-lang.net/documentation.html)
 - [[FAQ]], collection of frequently asked questions and useful tidbits of information.
 - [[Writing my first app]], tutorial describing the steps from A-Z for "Hello Amber".
-- [[Writing my first app, separate layout]], the previous tutorial with new loader semanatic and different directory layout.
+- [[Writing my first app, separate layout]], the previous tutorial with new loader semantic and different directory layout.
+- [[Amber Cookbook]], a set of recipes for achieving typical results with Amber
 - [Amber Tutorials](http://amber-lang.net/documentation.html#Tutorials)
 - [[Writing my first app with AmberOneClick]], tutorial describing the steps from A-Z for "Hello Amber" with AmberOneClick package.
 - [[Buzz from the net]], links to various tutorials, articles, projects etc around Amber on the net.
