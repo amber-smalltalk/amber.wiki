@@ -2,3 +2,4 @@
 - [[Filing in Code Recipe]], how to import the chunk format in Amber
 - [[Getting the event details on event methods Recipe]], how to access events
 - [[Making the most out of the keyboard shortcuts Recipe]], how to streamline your workflow
+- [[Accessing Amber from elsewhere than localhost]], how to escape the cage
