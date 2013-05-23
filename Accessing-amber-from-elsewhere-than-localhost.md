@@ -1,6 +1,6 @@
 You have to start the server with the --host  argument like in 
   
-  ./bin/server --host 0.0.0.0 
+    ./bin/server --host 0.0.0.0 
 
 if you want to listen on any IP address.
 
