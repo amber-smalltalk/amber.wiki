@@ -28,6 +28,9 @@
 - Class comments are mandatory
 - Referring to Github issues is OK in method comments, but not in class comments.
 
+## Patterns
+- Do not create classes with methods on the class-side only, instead think of another approach oe use the singleton pattern instead.
+
 ## Initialization
 - #initialize should always send `super initialize`
 - When using initialization methods other than `#initialize`, do *not* send `self initialize`. 
