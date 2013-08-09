@@ -1,7 +1,9 @@
 ## Formatting
 
 - Always put a space before and after a binary selector, as well as inside blocks.
-- Properly indent your code using tabs, not spaces (the current IDE makes it difficult, we're not picky there).
+- Name method arguments like `aFoo` and not `foo`.
+- Name temporary variables and instance variables like `foo` and not `aFoo`.
+- Properly indent your code using tabs, not spaces.
 - No unnecessary parenthesis.
 - No unnecessary blank lines, except after the method comment, temps declaration, long methods (>= 5 lines) or 'guard' statements, such as `shouldReturn ifTrue: [ ^ self ].`.
 - Always use `yourself` in cascades.
