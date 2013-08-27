@@ -1,28 +1,38 @@
 Let's make Hello World in Amber.
 
-First, you need a place for your new project. I made the following directories under amber to store the project files:
+First, you need a place for your new project. I made the following directories to store the project files:
 
-    amber/projects/hello
-    amber/projects/hello/st
-    amber/projects/hello/js
+    amber/
+    projects/hello
+    projects/hello/st
+    projects/hello/js
 
-To get started, add a new index.html file to the folder `amber/projects/hello`.
+The amber directory contains amber as obtained using git or unzipping the zip from github.
 
-Your index.html can be really basic. The most important thing it does is include amber.js and run loadAmber. Here is a basic index.html you can use:
+To get started, add a new index.html file to the folder `projects/hello` and select a namespace (prefix that all your packages will have).
+
+Easy way to select a namespace is revert an email or web of your organization (`johndoe@gmail.com` becomes `com_gmail_johndoe` or `company.com` becomes `com_company`) and append name of the project. I will use `com_example_hello` for this example (do not use dots in namespace, it confuses require.js used in the loader).
+
+Namespaces beginning with 'amber' are reserved for internal use of amber.
+
+Your index.html can be really basic. The most important thing it does is include amber.js, require.js, configure namespace-to-path mapping and run require. Here is a basic index.html you can use:
 
 
     <!DOCTYPE html>
     <html>
       <head>
         <title>My First Amber Project</title>
-        <script src="../../js/amber.js" type="text/javascript"></script>
+        <script src="../amber/support/amber.js"></script>
+        <script src="../amber/support/requirejs/require.min.js"></script>
         <script type="text/javascript">
-          loadAmber({
-            files: [],
-            prefix: 'projects/hello/js',
-            ready: function() {
-              
-            }}); 
+          require.config({ paths: {
+            'com_example_hello': 'js', //mapping compiled .js files
+            'com_example_hello/_source': 'st' //mapping smalltalk source files
+          }});
+          require(['amber/devel'], function (smalltalk) {
+            smalltalk.defaultAMDNamespace = "com_example_hello"; //used for all new packages in IDE
+            smalltalk.initialize();
+          });
         </script>
       </head>
       <body>
@@ -34,7 +44,7 @@ Your index.html can be really basic. The most important thing it does is include
       </body>
     </html>
 
-Now start up amber (if you don't know how read [[Getting-started]] first) and navigate to  http://localhost:4000/projects/hello/index.html
+Now start up amber with `--base-path` set to `projects` directory (if you don't know how read [[Getting-started]] first) and navigate to http://localhost:4000/hello/index.html
 
 It's boring so far, so lets write some code. Click the button to open the class browser. Find an existing class and change its name to Hello and its package to HelloApp. Then click save. This creates a new class and leaves the old one intact, it doesn't overwrite it. Your class will look like this:
 
@@ -44,14 +54,13 @@ It's boring so far, so lets write some code. Click the button to open the class 
 
 Now click save and navigate to your new class in its new package. Then click 'commit package'. You just created a new class and saved your work. On your file system check out your js and st folders. Your new class is now saved in both JavaScript and Smalltalk. If it isn't, something is set up wrong, go back to [[Getting-started]] to figure it out.
 
-Now, refresh your browser page and reopen the class browser. Oh no, your new class is gone! To load your new class automatically, you have to add it in index.html. Make your JavaScript look like this:
+Now, refresh your browser page and reopen the class browser. Oh no, your new class is gone! To load your new class automatically, you have to add it in index.html. Make your require call look like this:
 
 
-    loadAmber({
-        files: ['HelloApp.js'],
-        prefix: 'projects/hello/js',
-        ready: function() {      
-    }}); 
+    require(['amber/devel', 'com_example_hello/HelloApp'], function (smalltalk) {
+      smalltalk.defaultAMDNamespace = "com_example_hello";
+      smalltalk.initialize();
+    });
 
 Save and refresh again. Now your class is loaded and shows up in the class browser.
 
@@ -67,13 +76,13 @@ Now, let's make this class do something. Create a new message in the class brows
 
 Your message isn't too helpful if it doesn't get called. Save it, commit the package, then edit index.html again. You can write JavaScript code that sends a message to Smalltalk:
 
-    loadAmber({
-        files: ['HelloApp.js'],
-        prefix: 'projects/hello/js', // path for js files i think
-        ready: function() {
-          $(function() {
-            smalltalk.Hello._new()._begin();
-          });
-    }}); 
+    require(['amber/devel', 'com_example_hello/HelloApp'], function (smalltalk) {
+      smalltalk.defaultAMDNamespace = "com_example_hello";
+      smalltalk.initialize();
+
+      $(function() {
+        smalltalk.Hello._new()._begin();
+      });
+    });
 
 From there, you can create new Smalltalk classes and messages to build up your app. Enjoy!
