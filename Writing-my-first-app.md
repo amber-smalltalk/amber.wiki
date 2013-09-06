@@ -2,12 +2,12 @@ Let's make Hello World in Amber.
 
 First, you need a place for your new project. I made the following directories to store the project files:
 
-    amber/
+    projects/vendor/amber/
     projects/hello
     projects/hello/st
     projects/hello/js
 
-The amber directory contains amber as obtained using git or unzipping the zip from github.
+The `projects/vendor/amber` directory contains amber as obtained using git or unzipping the zip from github (other subdirectories of `vendor` can hold other common libraries used by projects).
 
 To get started, add a new index.html file to the folder `projects/hello` and select a namespace (prefix that all your packages will have).
 
@@ -22,8 +22,8 @@ Your index.html can be really basic. The most important thing it does is include
     <html>
       <head>
         <title>My First Amber Project</title>
-        <script src="../../amber/support/amber.js"></script>
-        <script src="../../amber/support/requirejs/require.min.js"></script>
+        <script src="../vendor/amber/support/amber.js"></script>
+        <script src="../vendor/amber/support/requirejs/require.min.js"></script>
         <script type="text/javascript">
           require.config({ paths: {
             'com_example_hello': 'js', //mapping compiled .js files
