@@ -37,3 +37,15 @@ To load Amber, you should add these `<script>` tags into your page (placement to
         });
     </script>
 ```
+
+Notes:
+
+1. _Loading AMD loader_
+  * `path_to_amber` can be anything - relative path, absolute path or full URL.
+  * You need not to load `require.js` AMD loader from amber, you can load it from any other place you want.
+  * Not tested, but amber should play just fine with any conforming AMD loader.
+2. _Loading amber.js script that configures AMD loader_
+  * `path_to_amber` can be anything - relative path, absolute path or full URL, it depends how you deploy / decide to load amber from.
+  * `amber.js` is built so that it can appear after `require.js` but also before it - it the former case it properly configures `require.js`, it the latter case it prepares the configuration into `require` global, using the feature of `require.js` that uses contents of `require` global, if it exists, as the configuration upon loading itself.
+3. _Hand-written script that actually loads Amber including your packages_
+  * it is only required that things described later happen, in that order, sometimes after (1) and (2), but you can structure them as you wish; using `<script>` tag with presented structure is just a convention.
