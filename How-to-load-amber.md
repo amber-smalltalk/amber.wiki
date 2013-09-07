@@ -42,7 +42,7 @@ Notes:
 
 1. _Loading AMD loader_
   * `path_to_amber` can be anything - relative path, absolute path or full URL.
-  * You need not to load `require.js` AMD loader from amber, you can load it from any other place you want.
+  * You don't need to load `require.js` AMD loader from amber location, you can load it from any other place you want.
   * Not tested, but amber should play just fine with any conforming AMD loader.
 2. _Loading amber.js script that configures AMD loader_
   * `path_to_amber` can be anything - relative path, absolute path or full URL, it depends how you deploy / decide to load amber from.
