@@ -67,3 +67,15 @@ Notes:
 7. _Listing other packages to load_
   * Besides the amber subset from (6), you also want to load your / third-party packages as well, so that you app actually loads. You just list them here. Of course, to load them, namespaces must be correctly mapped to paths in (4).
   * If you happen to create new package and successfully save it, you must add it into this list in your `.html` page by hand. Amber does not touch your .html in any way - you write the loading scripts, you manage them; Amber only saves `.st` file with source and``.js` file with compiled JavaScript into designated locations.
+8. _Specifying default namespace_
+  * Amber itself does not have the concept of package namespace in the language itself. Namespace is the matter of external structure of the project (where are groups of packages located / loaded from / saved to). An existing package knows its namespace and uses it when saving. Newly created packages have no explicit namespace set, as they are created as a side effect of adding a class to a package name.
+  * This sets the 'default namespace'. Its sole purpose is to be added as a namespace to all newly created packages.
+  * If you are sure no new packages will ever be created (you are only using the packages to run some page, used `amber/deploy` subset to load amber; IOW you are not developing), you can omit this line altogether.
+  * If you want to have a new package in different namespace than the default, just issue `(Package named: 'NewPackageName') amdNamespace: 'new_namespace'` in Workspace after the package is created but before it is saved.
+9. _Initializing smalltalk_
+  * Sets up all the loaded packages and the amber runtime.
+  * Required before running any amber code.
+10. _Launching some startup code_
+  * You should start your app / etc. by issuing some code here.
+  * In this example, you run the equivalent of `Browser open` and `AppLogic start`. The first just opens the IDE - while you are developing the app, it is convenient to have IDE opened automatically. The second line is just the stereotypical 'start the app' line, expecting you have `AppLogic` class somewhere in the code (probably in `CorpApp-Client` package).
+  * Alternatively, you can open Browser by slightly longer `smalltalk.Browaer._openOn_(smalltalk.AppLogic)` which is compiled version of `Browser openOn: AppLogic`. As it suggests, it opens the Browser on the specific class (as opposed to empty one from the example).
