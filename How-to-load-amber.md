@@ -27,7 +27,7 @@ To load Amber, you should add these `<script>` tags into your page (placement to
             "biz_corp_app/CorpApp-Client"
         ], function (smalltalk) {
             <!-- 8 -->
-            smalltalk.defaultAMDNamespace = 'biz_corp_app';
+            smalltalk.defaultAmdNamespace = 'biz_corp_app';
             <!-- 9 -->
             smalltalk.initialize();
 
