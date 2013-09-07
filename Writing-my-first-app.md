@@ -30,7 +30,7 @@ Your index.html can be really basic. The most important thing it does is include
             'com_example_hello/_source': 'st' //mapping smalltalk source files
           }});
           require(['amber/devel'], function (smalltalk) {
-            smalltalk.defaultAMDNamespace = "com_example_hello"; //used for all new packages in IDE
+            smalltalk.defaultAmdNamespace = "com_example_hello"; //used for all new packages in IDE
             smalltalk.initialize();
           });
         </script>
@@ -58,7 +58,7 @@ Now, refresh your browser page and reopen the class browser. Oh no, your new cla
 
 
     require(['amber/devel', 'com_example_hello/HelloApp'], function (smalltalk) {
-      smalltalk.defaultAMDNamespace = "com_example_hello";
+      smalltalk.defaultAmdNamespace = "com_example_hello";
       smalltalk.initialize();
     });
 
@@ -77,7 +77,7 @@ Now, let's make this class do something. Create a new message in the class brows
 Your message isn't too helpful if it doesn't get called. Save it, commit the package, then edit index.html again. You can write JavaScript code that sends a message to Smalltalk:
 
     require(['amber/devel', 'com_example_hello/HelloApp'], function (smalltalk) {
-      smalltalk.defaultAMDNamespace = "com_example_hello";
+      smalltalk.defaultAmdNamespace = "com_example_hello";
       smalltalk.initialize();
 
       $(function() {
