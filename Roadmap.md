@@ -12,8 +12,10 @@
 
 0.12 release
 ------------
-- ??
+- Use of require [1] to load amber packages in the browser
+- Restructuring of boot.js
 
+[1] http://requirejs.org/
 
 0.11 release, July 2013
 ------------
