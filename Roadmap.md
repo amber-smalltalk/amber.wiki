@@ -12,6 +12,7 @@
 
 0.12 release
 ------------
+- Helios IDE, release candidate
 - Use of require [1] to load amber packages in the browser
 - Restructuring of boot.js
 
