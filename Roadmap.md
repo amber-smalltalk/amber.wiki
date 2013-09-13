@@ -14,10 +14,11 @@
 ------------
 - Helios IDE, release candidate
 - Use of require [1] to load amber packages in the browser
-- Restructuring of boot.js
+- Restructuring of boot.js, use of the brickz[2] reconfigurable micro composition system
 - Enhanced REPL
 
 [1] http://requirejs.org/
+[2] https://github.com/amber-smalltalk/brikz
 
 0.11 release, July 2013
 ------------
