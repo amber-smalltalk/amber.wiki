@@ -1,5 +1,6 @@
 1.0 release
 -----------
+not released yet.
 
 - New IDE (Helios)
 - Stepping debugger
@@ -12,6 +13,8 @@
 
 0.12 release
 ------------
+not released yet.
+
 - Helios IDE, release candidate
 - Use of require [1] to load amber packages in the browser
 - Restructuring of boot.js, use of the brickz[2] reconfigurable micro composition system
