@@ -9,6 +9,19 @@
 - SPEC?
 - Remote debugger and IDE? (for example working on top of nodejs)
 
+
+0.12 release
+------------
+- ??
+
+
+0.11 release, July 2013
+------------
+- bug fixes
+- improvements to the CLI, 
+- preview of the next IDE, named Helios. 
+- Amber now also uses a CI server https://travis-ci.org/amber-smalltalk/amber
+
 0.10 release
 ------------
 
