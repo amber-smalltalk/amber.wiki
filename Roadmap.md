@@ -15,6 +15,7 @@
 - Helios IDE, release candidate
 - Use of require [1] to load amber packages in the browser
 - Restructuring of boot.js
+- Enhanced REPL
 
 [1] http://requirejs.org/
 
