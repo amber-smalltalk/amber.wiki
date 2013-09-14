@@ -10,6 +10,17 @@ not released yet.
 - SPEC?
 - Remote debugger and IDE? (for example working on top of nodejs)
 
+0.13.0 release
+------------ 
+not released yet.
+
+- amber-base (npm package for node.js and amber-lib for browser)
+- amber-sdk : IDEs and development tools (grunt, cli)
+- create template project feature
+- Use bower to load browser libraries
+- compiler enhancements
+    - get libraries from different locations
+    - recompile the whole package command
 
 0.12.0 release
 ------------
