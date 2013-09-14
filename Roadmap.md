@@ -30,7 +30,7 @@ not released yet.
 - compiler improvements regarding message send optimisations and super sends
 - preview of the next IDE, named Helios
 - Amber now also uses a CI server https://travis-ci.org/amber-smalltalk/amber
-- Grunt.js based build system for core developers and CI
+- Grunt.js based build system updated to version 0.4.x
 
 0.10.0 release
 ------------
@@ -42,6 +42,7 @@ not released yet.
   - Better inlining
 - More class comments in Kernel
 - Async unit tests
+- Grunt.js base build system instead of Makefiles
 
 0.9 release
 -----------
