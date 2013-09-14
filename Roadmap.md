@@ -11,7 +11,7 @@ not released yet.
 - Remote debugger and IDE? (for example working on top of nodejs)
 
 
-0.12 release
+0.12.0 release
 ------------
 not released yet.
 
@@ -23,14 +23,16 @@ not released yet.
 [1] http://requirejs.org/
 [2] https://github.com/amber-smalltalk/brikz
 
-0.11 release, July 2013
+0.11.0 release, July 2013
 ------------
 - bug fixes
-- improvements to the CLI, 
-- preview of the next IDE, named Helios. 
+- CLI improvements
+- compiler improvements regarding message send optimisations and super sends
+- preview of the next IDE, named Helios
 - Amber now also uses a CI server https://travis-ci.org/amber-smalltalk/amber
+- Grunt.js based build system for core developers and CI
 
-0.10 release
+0.10.0 release
 ------------
 
 - New compiler toolchain
