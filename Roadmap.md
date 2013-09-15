@@ -15,7 +15,7 @@ not released yet.
 not released yet.
 
 - Helios IDE, release candidate
-- amber-base (npm packages for node.js and for browser, bower package for browser)
+- amber-base (npm packages for node.js (and for browser?), bower package for browser)
 - amber-sdk : IDEs and development tools (grunt, cli)
 - create template project feature
 - Use bower for browser-side dependencies
