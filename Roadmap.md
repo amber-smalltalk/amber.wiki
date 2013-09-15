@@ -14,10 +14,11 @@ not released yet.
 ------------ 
 not released yet.
 
-- amber-base (npm package for node.js and amber-lib for browser)
+- Helios IDE, release candidate
+- amber-base (npm packages for node.js and for browser)
 - amber-sdk : IDEs and development tools (grunt, cli)
 - create template project feature
-- Use bower to load browser libraries
+- Use bower for browser-side dependencies
 - compiler enhancements
     - get libraries from different locations
     - recompile the whole package command
@@ -26,7 +27,7 @@ not released yet.
 ------------
 not released yet.
 
-- Helios IDE, release candidate
+- Helios IDE, beta version
 - Use of require [1] to load amber packages in the browser
 - Restructuring of boot.js, use of the brickz[2] reconfigurable micro composition system
 - Enhanced REPL
