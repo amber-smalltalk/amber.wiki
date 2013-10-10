@@ -16,8 +16,8 @@ You can easily access JavaScript objects directly from Amber and access their pr
 
 1. `someUser.name` becomes `someUser name`
 2. `someUser.name = "John"` becomes `someUser name: 'John'`
-`console.log('hello world')` becomes `console log: 'hello world'`
-3. `window.jQuery('foo').css('background', 'red')` becomes 
+3. `console.log('hello world')` becomes `console log: 'hello world'`
+4. `window.jQuery('foo').css('background', 'red')` becomes 
 `(window jQuery: 'foo') css: 'background' color: 'red'` 
 
 For keyword selectors, only the first keyword matters, all the other keywords will be ignored. That means our previous example could have been: `(window jQuery: 'foo') css: 'background' set: 'red'`
