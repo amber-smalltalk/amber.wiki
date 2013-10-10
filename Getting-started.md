@@ -4,7 +4,7 @@ To get started hacking on Amber you can basically take more routes, independent 
 2. Download an Amber zipball, install Nodejs, fire up the Amber server and then open Amber from localhost - then you **can save code**. Detailed instructions are below!
 3. Same as above but install git first and get a proper clone from http://github.com/amber-smalltalk/amber instead of a zip/tarball. If you want to **contribute to Amber itself** this is really what you want to do. It requires installing git first, but it is quite simple - although we leave this bit as an "exercise to the reader" :)
 4. Set up your project with `npm`, then `npm install amber --save`. You will have amber installed as a dependency in `node_modules` and a few amber scripts added to `node_modules/.bin/`.
-4. Set up you project with `bower`, then `bower install amber --save`. You will have amber installed as a dependency in `bower_dependencies` (no scripts etc. installed as in npm case, bower is good for deployment, but not so for development).
+4. Set up your project with `bower`, then `bower install amber --save`. You will have amber installed as a dependency in `bower_dependencies` (no scripts etc. installed as in npm case, bower is good for deployment, but not so for development).
 
 **PLEASE NOTE:** Amber core developers use Linux. We do not want to introduce dependencies that aren't cross platform - we are currently migrating `amberc` (the command line compiler) and the build system to be based on Node.js instead of Bash scripts. BUT... if you only want to use Amber to build web client apps and not really get involved in hacking Amber itself - then you should be fine!
 
