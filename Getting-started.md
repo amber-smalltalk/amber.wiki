@@ -35,12 +35,12 @@ Depending on your platform, `npm` can be installed alongside with `node` (ie Win
 
 Amber depends on a few of web libraries to work. These depndencies are managed using `bower`, a package manager for web libraries. If you do not have bower installed, install it with `npm install -g bower`.
 
-If you got amber itself from bower, bower dependencies are already installed with it. IF not, you should run `bower install` in amber directory.
+If you got amber itself from bower, bower dependencies are already installed with it. If not, you should run `bower install` in amber directory.
 
 At this point you can double click the index.html file in the amber directory to get the IDE up.
 However, **you will not be able to save code**. So please continue below :)
 
-To be able to use amber development tools (run grunt tasks and/or amberc compiler), you must also install development dependencies. If you got amber itself from npm, development dependencies are already installed. Otherwise, run `npm install` in amber directory.
+To be able to use amber development tools (run grunt tasks, amberc compiler and/or included simple amber server), you must also install development dependencies. If you got amber itself from npm, development dependencies are already installed. Otherwise, run `npm install` in amber directory.
 
 ## Starting Amber server
 Nicolas has written a minimal webDAV server that is the easiest way to get up and running Amber with the ability to save code. This little server is written in... Amber! And it runs on top of Node. So to start it up serving your brand new directory tree of sweet Amber you do:
