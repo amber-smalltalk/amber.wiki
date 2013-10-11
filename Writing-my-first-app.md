@@ -1,3 +1,5 @@
+Note: This page applies to version 0.12 (not yet released as of Oct. 2013)
+
 Let's make Hello World in Amber.
 
 First, you need a place for your new project. I made the following directories to store the project files:
