@@ -7,4 +7,4 @@ MyClass class >> initialize
     self javascriptConstructor: aJavaScriptFunction
 ```
 
-More details can be found in `Behavior >> javascriptConstructor:' and `smalltalk.setClassConstructor' in the file `boot.js`.
+More details can be found in `Behavior >> javascriptConstructor:` and `smalltalk.setClassConstructor` in the file `boot.js`.
