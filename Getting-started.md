@@ -18,7 +18,7 @@ Releases
 * Cutting edge ([zip](https://github.com/amber-smalltalk/amber/zipball/master),[tar](https://github.com/amber-smalltalk/amber/tarball/master), [Changelog](https://github.com/amber-smalltalk/amber/blob/master/CHANGELOG))
 
 Unpack wherever you like, but we would advise you to rename the directory that is unpacked to something slightly shorter, e.g. "amber".
-With Amber 0.12.0 we refrained from managing the dependencies ourselves and use `bower instead.
+With Amber 0.12.0 we refrained from managing the dependencies ourselves and use `bower` instead.
 So please continue below with [Getting dependencies](#getting-dependencies) :)
 
 ## Installing Node.js
