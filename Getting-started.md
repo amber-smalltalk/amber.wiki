@@ -18,9 +18,8 @@ Releases
 * Cutting edge ([zip](https://github.com/amber-smalltalk/amber/zipball/master),[tar](https://github.com/amber-smalltalk/amber/tarball/master), [Changelog](https://github.com/amber-smalltalk/amber/blob/master/CHANGELOG))
 
 Unpack wherever you like, but we would advise you to rename the directory that is unpacked to something slightly shorter, e.g. "amber".
-
-~~At this point you can double click the index.html file in the Amber directory to get the IDE up.
-However, **you will not be able to save code**. So please continue below :)~~(needs dependencies)
+With Amber 0.12.0 we refrained from managing the dependencies ourselves and use `bower instead.
+So please continue below with [Getting dependencies](#getting-dependencies) :)
 
 ## Installing Node.js
 [Node](http://www.nodejs.org) (for short) is simply the V8 Javascript VM from Google Chrome hooked together with some hardcore C++ libraries for doing "evented I/O". Basically, it's Javascript for the server - on async steroids. Amber runs fine in Node and we use it for several Amber tools, like `amberc` or the Amber server (see below). There are also several Amber-Node example to look at if you want to play with running Amber programs server-side. **In short - you really want to install Nodejs. :)**
