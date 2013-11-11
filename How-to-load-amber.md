@@ -1,4 +1,5 @@
 Note: This page applies to version 0.12
+
 To load Amber, you should add these `<script>` tags into your page (placement to `head` or at the end of `body` at your own discretion):
 
 ```
