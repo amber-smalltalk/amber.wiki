@@ -1,4 +1,4 @@
-Note: This page applies to version 0.12 (not yet released as of Oct. 2013)
+Note: This page applies to version 0.12
 
 Let's make Hello World in Amber.
 
