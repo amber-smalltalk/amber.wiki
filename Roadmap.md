@@ -23,14 +23,14 @@ not released yet.
     - get libraries from different locations
     - recompile the whole package command
 
-0.12.0 release
+0.12.0 release, 12. November 2013
 ------------
-not released yet.
 
 - Helios IDE, beta version
 - Use of require [1] to load amber packages in the browser
 - Restructuring of boot.js, use of the brickz[2] reconfigurable micro composition system
 - Enhanced REPL
+- Enhanced comandline compiler
 
 [1] http://requirejs.org/
 [2] https://github.com/amber-smalltalk/brikz
