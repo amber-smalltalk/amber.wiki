@@ -19,7 +19,6 @@ not released yet.
 - amber-sdk : IDEs and development tools (grunt, cli)
 - create template project feature
 - compiler enhancements
-    - get libraries from different locations
     - recompile the whole package command
 
 0.12.1 release, 14. November 2013
