@@ -36,5 +36,4 @@ Amber also makes it easy to send messages to Smalltalk objects from JavaScript:
 
 Smalltalk classes are added to the global `smalltalk` JavaScript object: `Object new` becomes `smalltalk.Object._new();`.
 
-Smalltalk instance variables are accessed like this:
-    self['@name']
+A Smalltalk instance variable is accessed from within JavaScript as `self['@name']`.
