@@ -35,3 +35,6 @@ Amber also makes it easy to send messages to Smalltalk objects from JavaScript:
 3. Keyword messages follow the same rules as unary messages but with single underscores and a final underscore: `aDictionary at: 3 put: 4` becomes `aDictionary._at_put_(3, 4)`
 
 Smalltalk classes are added to the global `smalltalk` JavaScript object: `Object new` becomes `smalltalk.Object._new();`.
+
+Smalltalk instance variables are accessed like this:
+    self['@name']
