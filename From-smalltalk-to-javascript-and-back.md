@@ -10,7 +10,7 @@ Amber maps one to one with the JavaScript equivalent:
 - etc.
 
 
-##JavaScript ⇒ Smalltalk
+## Referencing JavaScript Objects from Smalltalk
 
 You can easily access JavaScript objects directly from Amber and access their properties or call functions:
 
@@ -27,7 +27,7 @@ For keyword selectors, only the first keyword matters, all the other keywords wi
 For example, you can inspect the `window` object.
 
 
-##Smalltalk ⇒ JavaScript
+## Referencing Smalltalk Objects from JavaScript
 Amber also makes it easy to send messages to Smalltalk objects from JavaScript:
 
 1. Unary messages begin with an underscore: `yourself` becomes `_yourself()`
