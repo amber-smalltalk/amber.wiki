@@ -1,5 +1,4 @@
 ## Formatting
-
 - Always put a space before and after a binary selector, as well as inside blocks.
 - Name method arguments like `aFoo` and not `foo`.
 - Name temporary variables and instance variables like `foo` and not `aFoo`.
@@ -14,7 +13,6 @@
 - Keep methods as short as possible (up to ~5 lines is ok).
 
 ## Method protocols
-
 - Private methods go to the 'private' protocol
 - Initialization methods go to the 'initialization' protocol
 - Accessing methods go to the 'accessing' protocol
@@ -22,7 +20,6 @@
 - Unit test methods go to the 'tests' protocol
 
 ## Comments
-
 - The first comment of a method should state the use of the method. Keep it short, but ensure that these are valid sentences starting with an uppercase letter and end with a full stop.
 - Avoid comments within the method body when not needed or intention revealing.
 - Class comments are mandatory
@@ -32,11 +29,14 @@
 - Do not create classes with methods on the class-side only, instead think of another approach or use the singleton pattern instead.
 
 ## Initialization
-- #initialize should always send `super initialize`
+- `#initialize` should always send `super initialize`
 - When using initialization methods other than `#initialize`, do *not* send `self initialize`. 
 - Constructors must send `#new` and not `#basicNew` to ensure object initialization
 
-## Unittests
+## Unit tests
 - Use `self assert: actual equals: expected` instead of `self assert: actual = expected` where possible
+
+# Cross-platform dependencies
+Amber core developers use a variety of operating systems. Therefore, we do not want to introduce dependencies that are not cross platform compatible. The `amberc` command line compiler and the build system have been rewritten based on Node.js instead of Bash scripts to support this.
 
 (This page is freely adapted from [Seaside coding conventions](http://code.google.com/p/seaside/wiki/CodingConventions)
