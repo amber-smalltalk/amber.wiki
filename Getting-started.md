@@ -1,15 +1,11 @@
-To get started hacking on Amber you can basically take several routes, independent of your platform.
+To get started hacking on Amber you can take several routes:
 
 
-1. Just try it out at http://www.amber-lang.net (click the "Class browser" button) - but you will **not be able to save any code you write**! Still, it works fine for looking at the IDE and playing around. Just don't press F5/reload - it will bring you back to zero.
-2. Set up your browser application with `bower init`, then `bower install amber --save`. You will have Amber installed as a dependency in `bower_components`. The Amber development server is accessible via `./bower_components/amber/bin/amber serve`.
-3. Set up your project with `npm`, then `npm install amber --save`. You will have amber installed as a dependency in `node_modules`. A few Amber scripts will be added to `node_modules/.bin/`.
-4. Download an Amber zipball, install Node.js, fire up the Amber server and then open Amber from localhost - then you **can save code**. Detailed instructions are below!
-5. Amber Core Developer Mode (do this if you want to **contribute to Amber itself**): install Git first and get a proper clone from http://github.com/amber-smalltalk/amber instead of a zip/tarball. It requires installing Git first, which is left as an "exercise to the reader" (although being quite simple) :) Do not forget to get the dependencies: see below.
-
-**PLEASE NOTE:** Amber core developers use a variety of operating systems.
-Therefore, we do not want to introduce dependencies that are not cross platform compatible.
-The `amberc` command line compiler and the build system have been rewritten based on Node.js instead of Bash scripts to support this.
+* Try it out in the browser, without installing anything by visiting http://www.amber-lang.net and clicking on  the "Class browser" button to play around with the IDE. Note that **you will not be able to save any code you write** and refreshing the page will also revert any changes you have made.
+* Set up your browser application with `bower init`, then `bower install amber --save`. You will have Amber installed as a dependency in `bower_components`. The Amber development server is accessible via `./bower_components/amber/bin/amber serve`.
+* Set up your project with `npm`, then `npm install amber --save`. You will have amber installed as a dependency in `node_modules`. A few Amber scripts will be added to `node_modules/.bin/`.
+* Download an Amber zipball, install Node.js, fire up the Amber server and then open Amber from localhost - then you **can save code**. Detailed instructions are below!
+* Amber Core Developer Mode (do this if you want to **contribute to Amber itself**): install Git first and get a proper clone from http://github.com/amber-smalltalk/amber instead of a zip/tarball. It requires installing Git first, which is left as an "exercise to the reader" (although being quite simple) :) Do not forget to get the dependencies: see below.
 
 ## Downloading Amber
 Releases
