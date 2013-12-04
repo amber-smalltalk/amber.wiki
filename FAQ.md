@@ -19,7 +19,7 @@ In the above case you are using the namespace 'com_example_hello' which define p
 
 #### Always ensure you tell amber smalltalk to load
 
-Always keep `'amber/devel'` as the first element of the require array because this loads amber smalltalk which bind the `smalltalk` parameter in the `function (smalltalk) { ... }` and your would not have amber.
+Always keep `'amber/devel'` as the first element of the require array because this loads amber smalltalk which binds the `smalltalk` parameter in the `function (smalltalk) { ... }` or you would not have access to amber.
 
 #### Change the above pattern to your case
 
