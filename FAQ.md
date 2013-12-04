@@ -15,7 +15,7 @@ The quick answer is you have to edit your index.html so that the script section 
 
 #### Use your namespace to tell amber where to find your code.
 
-In the above case you are using the namespace 'com_example_hello' which define paths to st/ and js/ to store your source and compiled class files. You are using 'HelloApp' package as the name to store your classes. Until you place com_example_hello/HelloApp in the line `  require(['amber/devel','com_example_hello/HelloApp'], function (smalltalk) {` of your index.html file, amber will not where and what to load into your browser.
+In the above case you are using the namespace 'com_example_hello' which define paths to st/ and js/ to store your source and compiled class files. You are using 'HelloApp' package as the name to store your classes. Until you place com_example_hello/HelloApp in the line `  require(['amber/devel','com_example_hello/HelloApp'], function (smalltalk) {` of your index.html file, amber will not know where and what to load into your browser.
 
 #### Always ensure you tell amber smalltalk to load
 
