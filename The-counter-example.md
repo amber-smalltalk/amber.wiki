@@ -18,7 +18,7 @@ The first method is used to initialize the component with the default state, in 
         count := 0
 
 The method used for rendering a widget is `#renderOn:`. It takes an instance of HTMLCanvas as parameter. 
-The `header` h1 kept as an instance variable, so when the count value change, we can update it's contents accordingly.
+The `header` h1 is kept as an instance variable, so when the count value change, we can update its contents accordingly.
 
     renderOn: html
         header := html h1 
