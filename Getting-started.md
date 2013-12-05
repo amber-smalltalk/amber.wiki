@@ -54,14 +54,14 @@ Nicolas has written a minimal webDAV server that is the easiest way to get up an
     cd amber      (or whatever you called the directory you unpackaged)
     ./bin/amber serve  (in windows you type `bin\amber serve` instead)
 
-It should say it is listening on port 4000. If it does, hooray! That means both Node and Amber are good. On Windows you might get a question about opening that port in the local firewall - yep, do it!
+It should say it _Starting file server on http://127.0.0.1:4000_. If it does, hooray! That means both Node and Amber are good. On Windows you might get a question about opening that port in the local firewall - yep, do it!
 
 ## Firing up Amber
 The Amber IDE is written in... Amber. It uses JQuery and runs right in your browser as a ... well, a web page. We could open it up just using a file url - but the reason we performed the previous steps is so that we can load the IDE web page from a server that can handle PUTs (webDAV) of source code. According to web security Amber can only do PUT back to the same server it was loaded from. Thus we instead want to open it through our little server now listening on port 4000:
 
 [http://localhost:4000/index.html](http://localhost:4000/index.html)
 
-Clicking the above link should get your Amber running.
+Clicking the above link should get your Amber running. (If it isn't, check your network setting to make sure that requests to localhost aren't being forwarded to your proxy server.)
 
 To verify that you can indeed commit - just select a Package in the browser, like say "Examples" and press "Commit package" button. **If all goes well nothing happens :)**. So in order to really know if it worked we can check the modified date on the files **amber/st/Examples.st** and **amber/js/Examples.js** - they should be brand new.
 
