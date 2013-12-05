@@ -10,7 +10,7 @@ In order to use JSON data for use by a library, you can do the following:
                      '#treecontainer' asJQuery jstree: jsonData 
              ] ].
 
-The code snippet above demonstrates two imbricated jQuery calls.
+The code snippet above demonstrates two nested jQuery calls.
 
 The first one loads an external javascript library, and once loaded, it proceeds to load a JSON document and pass the parameters loaded to the external library that has been loaded.
 
