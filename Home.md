@@ -14,6 +14,9 @@ Welcome to the Amber wiki!
 - [[From Smalltalk to JavaScript and back]], how to make amber and JavaScript worlds work together.
 - [[Roadmap]], the larger picture of our direction. The concrete "todo"-bullets are instead added as issues in the issue tracker.
 
+## Migration
+- Migration from [Amber 0.11 to 0.12](Migration-from-0.11-to-0.12)
+
 ## Contributors
 - Please read the [[Coding Conventions]] and the [[Contributions]] page.
 
