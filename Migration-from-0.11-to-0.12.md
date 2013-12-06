@@ -1,6 +1,6 @@
 First, the loading of JavaScript files must be adapted. The custom loader has been replaced with
 requirejs for loading files in the browser. New loader code is thouroughly
-explained (here)[https://github.com/amber-smalltalk/amber/wiki/How-to-load-amber].
+explained [here](How-to-load-amber).
 
 After updating the loader part, `.st` files need to be recompiled
 into new AMD `.js` files. During loader changes, a namespace was choosen and will be needed for recompilation.
