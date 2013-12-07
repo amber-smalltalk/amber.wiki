@@ -4,7 +4,7 @@ This page lists suggestions about improvements to Amber and its tools which cont
 
 ## Documentation
 * Create an interactive Amber application out of [[Getting Started]] and [[Writing my first app]] Wiki pages
-* Interactive editing of (Documentation)[amber-lang.net/documentation.html] where you can click on an `Edit` button, change and save the text, and commit the results back to disk (would update the class/package comments)
+* Interactive editing of (Documentation)[https://github.com/amber-smalltalk/amber/wiki] where you can click on an `Edit` button, change and save the text, and commit the results back to disk (would update the class/package comments)
 
 ## IDE
 * "auto-complete" aka Shout in the Browser (complexity: intermediate; work in progress: see Helios IDE).
