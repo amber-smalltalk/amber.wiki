@@ -1,7 +1,5 @@
 # Contributions to Amber
 
-`Page created at the behest of Göran Krampe`
-
 This page lists suggestions about improvements to Amber and its tools which contributors might "adopt" and realize. After implementation they can initiate a pull request to have their changes merged with upstream.
 
 ## Documentation
