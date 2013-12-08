@@ -15,7 +15,7 @@ To make things a little easier, add a symbolic link to the vendor directory from
 
     $ ln -s projects/vendor projects/hello/vendor
 
-To get started, add a new `index.html` file to the folder `projects/hello` and select a prefix that all your packages will have. This prefix is better known as a **namespace**.
+To get started, add a new `index.html` file to the folder `projects/hello` and select a prefix that all your packages will have. This prefix is better known as a *namespace*.
 
 One way to select a namespace is revert an email or web of your organization (`johndoe@gmail.com` becomes `com_gmail_johndoe` or `company.com` becomes `com_company`) and append name of the project. I will use `com_example_hello` for this example. Do not use dots in namespace; it confuses `require.js` used in the loader.
 
