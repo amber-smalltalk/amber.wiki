@@ -51,6 +51,8 @@ Change directories to be inside the `hello` project: `cd hello`
 
 Now start up amber with `../vendor/amber/bin/amber serve` and navigate to [http://localhost:4000/hello/index.html](http://localhost:4000/hello/index.html)
 
+The terminal should say: `Starting file server on http://127.0.0.1:4000`
+
 If this doesn’t work, try re-reading [[Getting-started]] to see if you can get a basic amber server going.
 
 It's boring so far, so let’s write some code:
