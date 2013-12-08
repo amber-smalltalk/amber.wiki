@@ -11,15 +11,15 @@ First, you need a place for your new project. I made the following directories t
 
 The `projects/vendor/amber` directory contains amber as obtained using git or unzipping the zip from github (other subdirectories of `vendor` can hold other common libraries used by projects).
 
-To get started, add a new index.html file to the folder `projects/hello` and select a namespace (prefix that all your packages will have).
+To get started, add a new `index.html` file to the folder `projects/hello` and select a namespace (prefix that all your packages will have).
 
-Easy way to select a namespace is revert an email or web of your organization (`johndoe@gmail.com` becomes `com_gmail_johndoe` or `company.com` becomes `com_company`) and append name of the project. I will use `com_example_hello` for this example (do not use dots in namespace, it confuses require.js used in the loader).
+Easy way to select a namespace is revert an email or web of your organization (`johndoe@gmail.com` becomes `com_gmail_johndoe` or `company.com` becomes `com_company`) and append name of the project. I will use `com_example_hello` for this example (do not use dots in namespace, it confuses `require.js` used in the loader).
 
 Namespaces beginning with 'amber' are reserved for internal use of amber.
 
-Your index.html can be really basic. The most important thing it does is include amber.js, require.js, configure namespace-to-path mapping and run require. Here is a basic index.html you can use:
+Your `index.html` can be really basic. The most important thing it does is include `amber.js`, `require.js`, configure namespace-to-path mapping and run `require`. Here is a basic `index.html` you can use:
 
-
+```html
     <!DOCTYPE html>
     <html>
       <head>
@@ -45,46 +45,50 @@ Your index.html can be really basic. The most important thing it does is include
         </article>
       </body>
     </html>
+```
 
-Now start up amber with `--base-path` set to `projects` directory (if you don't know how read [[Getting-started]] first) and navigate to http://localhost:4000/hello/index.html
+Now start up amber with `--base-path` set to `projects` directory (if you don't know how read [[Getting-started]] first) and navigate to [http://localhost:4000/hello/index.html](http://localhost:4000/hello/index.html)
 
-It's boring so far, so lets write some code. Click the button to open the class browser. Find an existing class and change its name to Hello and its package to HelloApp. Then click save. This creates a new class and leaves the old one intact, it doesn't overwrite it. Your class will look like this:
+It's boring so far, so let’s write some code:
 
-    Object subclass: #Hello
-        instanceVariableNames: ''
-        package: 'HelloApp'
+1. Click the button to open the class browser. 
+2. Find an existing class and change its name to Hello and its package to HelloApp. 
+3. Click save. This creates a new class and leaves the old one intact; it doesn't overwrite it. Your class will look like this:
+```smalltalk
+Object subclass: #Hello
+  instanceVariableNames: ''
+  package: 'HelloApp'
+```
+4. Now click save and navigate to your new class in its new package. 
+5. Click 'commit package'. You just created a new class and saved your work. On your file system check out your js and st folders. Your new class is now saved in both JavaScript and Smalltalk. If it isn't, something is set up wrong, go back to [[Getting-started]] to figure it out.
+6. Refresh your browser page and reopen the class browser. Oh no, your new class is gone! To load your new class automatically, you have to add it in `index.html`. Make your `require` call look like this:
+```javascript
+require(['amber/devel', 'com_example_hello/HelloApp'], function (smalltalk) {
+  smalltalk.defaultAmdNamespace = "com_example_hello";
+  smalltalk.initialize();
+});
+```
+7. Save and refresh again. Now your class is loaded and shows up in the class browser.
+8. Let's make this class do something. Create a new message in the class browser by navigating to your class, then click on 'not yet classified' and fill in a simple message. Try this for example:
+```smalltalk
+begin
+  "Makes me say hello to the user."
 
-Now click save and navigate to your new class in its new package. Then click 'commit package'. You just created a new class and saved your work. On your file system check out your js and st folders. Your new class is now saved in both JavaScript and Smalltalk. If it isn't, something is set up wrong, go back to [[Getting-started]] to figure it out.
+  | msg button |
+  msg := 'Hello world!'.
+  button := '#sayHello' asJQuery.
+  button click: [button after: '<p>' , msg , '</p>'].
+```
+9. Your message isn't too helpful if it doesn't get called. Save it, commit the package, then edit index.html again. You can write JavaScript code that sends a message to Smalltalk:
+```javascript
+require(['amber/devel', 'com_example_hello/HelloApp'], function (smalltalk) {
+  smalltalk.defaultAmdNamespace = "com_example_hello";
+  smalltalk.initialize();
 
-Now, refresh your browser page and reopen the class browser. Oh no, your new class is gone! To load your new class automatically, you have to add it in index.html. Make your require call look like this:
-
-
-    require(['amber/devel', 'com_example_hello/HelloApp'], function (smalltalk) {
-      smalltalk.defaultAmdNamespace = "com_example_hello";
-      smalltalk.initialize();
-    });
-
-Save and refresh again. Now your class is loaded and shows up in the class browser.
-
-Now, let's make this class do something. Create a new message in the class browser by navigating to your class, then clicking 'not yet classified' and fill in a simple message. Try this for example:
-
-    begin
-	"Makes me say hello to the user."
-
-	| msg button |
-	msg := 'Hello world!'.
-	button := '#sayHello' asJQuery.
-	button click: [button after: '<p>' , msg , '</p>'].
-
-Your message isn't too helpful if it doesn't get called. Save it, commit the package, then edit index.html again. You can write JavaScript code that sends a message to Smalltalk:
-
-    require(['amber/devel', 'com_example_hello/HelloApp'], function (smalltalk) {
-      smalltalk.defaultAmdNamespace = "com_example_hello";
-      smalltalk.initialize();
-
-      $(function() {
-        smalltalk.Hello._new()._begin();
-      });
-    });
+  $(function() {
+    smalltalk.Hello._new()._begin();
+  });
+});
+```
 
 From there, you can create new Smalltalk classes and messages to build up your app. Enjoy!
