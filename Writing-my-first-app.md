@@ -62,7 +62,10 @@ If this doesn’t work, try re-reading [[Getting-started]] to see if you can get
 Let’s get to writing some Amber Smalltalk code:
 
 1. Click the button to open the class browser. 
-2. Find an existing class and change its name to `Hello` and its package to `HelloApp`. 
+2. Take a look at the class browser’s code source section. It should look something like this:<br />
+![screen shot 2013-12-08 at 1 49 07 am](https://f.cloud.github.com/assets/325/1699915/5ed80914-5fd5-11e3-8718-d4ca8bb5435f.png)
+2. Change its name to `Hello` and its package to `HelloApp`. It should now look like this:<br />
+![screen shot 2013-12-08 at 1 49 31 am](https://f.cloud.github.com/assets/325/1699917/c2c60a34-5fd5-11e3-8844-e702351543b0.png)
 3. Click **Save**. This creates a new class and leaves the old one intact; it doesn't overwrite it. Your class will look like this:
 ```smalltalk
 Object subclass: #Hello
