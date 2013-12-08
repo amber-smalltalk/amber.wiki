@@ -62,15 +62,15 @@ If this doesn’t work, try re-reading [[Getting-started]] to see if you can get
 Let’s get to writing some Amber Smalltalk code:
 
 1. Click the button to open the class browser. 
-2. Find an existing class and change its name to Hello and its package to HelloApp. 
-3. Click save. This creates a new class and leaves the old one intact; it doesn't overwrite it. Your class will look like this:
+2. Find an existing class and change its name to `Hello` and its package to `HelloApp`. 
+3. Click **Save**. This creates a new class and leaves the old one intact; it doesn't overwrite it. Your class will look like this:
 ```smalltalk
 Object subclass: #Hello
   instanceVariableNames: ''
   package: 'HelloApp'
 ```
-4. Now click save and navigate to your new class in its new package. 
-5. Click 'commit package'. You just created a new class and saved your work. On your file system check out your js and st folders. Your new class is now saved in both JavaScript and Smalltalk. If it isn't, something is set up wrong, go back to [[Getting-started]] to figure it out.
+4. Now click **Save** and navigate to your new class in its new package. 
+5. Click **Commit package**. You just created a new class and saved your work. On your file system, check out your `hello/js` and `hello/st` folders. Your new class is now saved in both JavaScript and Smalltalk. If it isn't, something is set up wrong; go back to [[Getting-started]] to figure it out.
 6. Refresh your browser page and reopen the class browser. Oh no, your new class is gone! To load your new class automatically, you have to add it in `index.html`. Make your `require` call look like this:
 ```javascript
 require(['amber/devel', 'com_example_hello/HelloApp'], function (smalltalk) {
@@ -79,7 +79,7 @@ require(['amber/devel', 'com_example_hello/HelloApp'], function (smalltalk) {
 });
 ```
 7. Save and refresh again. Now your class is loaded and shows up in the class browser.
-8. Let's make this class do something. Create a new message in the class browser by navigating to your class, then click on 'not yet classified' and fill in a simple message. Try this for example:
+8. Let’s make this class do something. Create a new message in the class browser by navigating to your class, then click on 'not yet classified' and fill in a simple message. Try this for example:
 ```smalltalk
 begin
   "Makes me say hello to the user."
@@ -89,7 +89,7 @@ begin
   button := '#sayHello' asJQuery.
   button click: [button after: '<p>' , msg , '</p>'].
 ```
-9. Your message isn't too helpful if it doesn't get called. Save it, commit the package, then edit index.html again. You can write JavaScript code that sends a message to Smalltalk:
+9. Your message isn't too helpful if it doesn't get called. Save it, commit the package, then edit `index.html ` again. You can write JavaScript code that sends a message to Smalltalk:
 ```javascript
 require(['amber/devel', 'com_example_hello/HelloApp'], function (smalltalk) {
   smalltalk.defaultAmdNamespace = "com_example_hello";
