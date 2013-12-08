@@ -59,7 +59,7 @@ The terminal should say: `Starting file server on http://127.0.0.1:4000`
 
 If this doesn’t work, try re-reading [[Getting-started]] to see if you can get a basic amber server going.
 
-It's boring so far, so let’s write some code:
+Let’s get to writing some Amber Smalltalk code:
 
 1. Click the button to open the class browser. 
 2. Find an existing class and change its name to Hello and its package to HelloApp. 
