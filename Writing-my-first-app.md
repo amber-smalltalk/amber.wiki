@@ -86,7 +86,10 @@ require(['amber/devel', 'com_example_hello/HelloApp'], function (smalltalk) {
 });
 ```
 7. Save and refresh again. Now your class Hello is loaded and shows up in the class browser.
-8. Let’s make this class do something. Create a new message in the class browser by navigating to the Hello class, then click on **Not yet classified** and fill in a simple message. Try this for example:
+8. Let’s make this class do something. Create a new message in the class browser by navigating to the Hello class, then click on **not yet classified**, which should look like this:<br />
+![screen shot 2013-12-08 at 2 11 08 am](https://f.cloud.github.com/assets/325/1699930/f7748916-5fd7-11e3-9fba-bff44678a205.png)
+<br />
+Try filling in a simple message, like this for example:
 ```smalltalk
 begin
   "Makes me say hello to the user."
