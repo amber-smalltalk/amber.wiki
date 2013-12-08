@@ -2,7 +2,7 @@ Note: This page applies to version 0.12
 
 Let's make Hello World in Amber.
 
-First, you need a place for your new project. I made the following directories to store the project files:
+First, you need a place for your new project. Create the following directory structure to store the project files:
 
     projects/vendor/amber/
     projects/hello
