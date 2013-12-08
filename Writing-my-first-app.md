@@ -66,7 +66,7 @@ Let’s get to writing some Amber Smalltalk code:
 ![screen shot 2013-12-08 at 1 49 07 am](https://f.cloud.github.com/assets/325/1699915/5ed80914-5fd5-11e3-8718-d4ca8bb5435f.png)
 2. Change its name to `Hello` and its package to `HelloApp`. It should now look like this:<br />
 ![screen shot 2013-12-08 at 1 49 31 am](https://f.cloud.github.com/assets/325/1699917/c2c60a34-5fd5-11e3-8844-e702351543b0.png)
-3. Click **Save**. This creates a new class and leaves the old one intact; it doesn't overwrite it. Your class will look like this:
+3. Click **Save**. This creates a new class and leaves the old one intact; it doesn't overwrite it. The Hello class will look like this:
 ```smalltalk
 Object subclass: #Hello
   instanceVariableNames: ''
@@ -85,8 +85,8 @@ require(['amber/devel', 'com_example_hello/HelloApp'], function (smalltalk) {
   smalltalk.initialize();
 });
 ```
-7. Save and refresh again. Now your class is loaded and shows up in the class browser.
-8. Let’s make this class do something. Create a new message in the class browser by navigating to your class, then click on 'not yet classified' and fill in a simple message. Try this for example:
+7. Save and refresh again. Now your class Hello is loaded and shows up in the class browser.
+8. Let’s make this class do something. Create a new message in the class browser by navigating to the Hello class, then click on **Not yet classified** and fill in a simple message. Try this for example:
 ```smalltalk
 begin
   "Makes me say hello to the user."
