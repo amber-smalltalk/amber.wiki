@@ -99,7 +99,7 @@ begin
   button := '#sayHello' asJQuery.
   button click: [button after: '<p>' , msg , '</p>'].
 ```
-9. Your message isn't too helpful if it doesn't get called. Save it, commit the package, then edit `index.html ` again. You can write JavaScript code that sends a message to Smalltalk:
+9. Your message isn't too helpful if it doesn't get called, which is what’s happening due to the Hello class needing to be manually instantiated and its `#begin` instance method called. Save it, commit the package, then edit `index.html ` again. You can write JavaScript code that sends a message to Smalltalk:
 ```javascript
 require(['amber/devel', 'com_example_hello/HelloApp'], function (smalltalk) {
   smalltalk.defaultAmdNamespace = "com_example_hello";
