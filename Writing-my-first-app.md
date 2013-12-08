@@ -13,7 +13,7 @@ The `projects/vendor/amber` directory contains amber as obtained using git or un
 
 To get started, add a new `index.html` file to the folder `projects/hello` and select a namespace (prefix that all your packages will have).
 
-Easy way to select a namespace is revert an email or web of your organization (`johndoe@gmail.com` becomes `com_gmail_johndoe` or `company.com` becomes `com_company`) and append name of the project. I will use `com_example_hello` for this example (do not use dots in namespace, it confuses `require.js` used in the loader).
+One way to select a namespace is revert an email or web of your organization (`johndoe@gmail.com` becomes `com_gmail_johndoe` or `company.com` becomes `com_company`) and append name of the project. I will use `com_example_hello` for this example. Do not use dots in namespace; it confuses `require.js` used in the loader.
 
 Namespaces beginning with 'amber' are reserved for internal use of amber.
 
