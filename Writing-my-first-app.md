@@ -53,7 +53,7 @@ Your `index.html` can be really basic. The most important thing it does is inclu
 
 Change directories to be inside the `hello` project: `cd hello`
 
-Now start up amber with `../vendor/amber/bin/amber serve` and navigate to [http://localhost:4000/hello/index.html](http://localhost:4000/hello/index.html)
+Now start up amber with `vendor/amber/bin/amber serve` and navigate to [http://localhost:4000/hello/index.html](http://localhost:4000/hello/index.html)
 
 The terminal should say: `Starting file server on http://127.0.0.1:4000`
 
