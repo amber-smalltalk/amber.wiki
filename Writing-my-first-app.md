@@ -11,7 +11,7 @@ First, you need a place for your new project. I made the following directories t
 
 The `projects/vendor/amber` directory contains amber as obtained using git or unzipping the zip from github (other subdirectories of `vendor` can hold other common libraries used by projects).
 
-To make things a little easier, I add a symbolic link to the vendor directory from within the `hello` project:
+To make things a little easier, add a symbolic link to the vendor directory from within the `hello` project:
 
     $ ln -s projects/vendor projects/hello/vendor
 
