@@ -11,6 +11,10 @@ First, you need a place for your new project. I made the following directories t
 
 The `projects/vendor/amber` directory contains amber as obtained using git or unzipping the zip from github (other subdirectories of `vendor` can hold other common libraries used by projects).
 
+To make things a little easier, I add a symbolic link to the vendor directory from within the `hello` project:
+
+    $ ln -s projects/vendor projects/hello/vendor
+
 To get started, add a new `index.html` file to the folder `projects/hello` and select a namespace (prefix that all your packages will have).
 
 One way to select a namespace is revert an email or web of your organization (`johndoe@gmail.com` becomes `com_gmail_johndoe` or `company.com` becomes `com_company`) and append name of the project. I will use `com_example_hello` for this example. Do not use dots in namespace; it confuses `require.js` used in the loader.
