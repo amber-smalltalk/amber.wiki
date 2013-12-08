@@ -28,8 +28,8 @@ Your `index.html` can be really basic. The most important thing it does is inclu
     <html>
       <head>
         <title>My First Amber Project</title>
-        <script src="../vendor/amber/support/amber.js"></script>
-        <script src="../vendor/amber/support/requirejs/require.min.js"></script>
+        <script src="vendor/amber/support/amber.js"></script>
+        <script src="vendor/amber/support/requirejs/require.min.js"></script>
         <script type="text/javascript">
           require.config({ paths: {
             'com_example_hello': 'js', //mapping compiled .js files
