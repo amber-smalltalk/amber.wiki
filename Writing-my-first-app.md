@@ -47,7 +47,7 @@ Your `index.html` can be really basic. The most important thing it does is inclu
     </html>
 ```
 
-Now start up amber with `--base-path` set to `projects` directory. If you don't know how, read [[Getting-started]] first) and navigate to [http://localhost:4000/hello/index.html](http://localhost:4000/hello/index.html)
+Now start up amber with `--base-path` set to `projects` directory and navigate to [http://localhost:4000/hello/index.html](http://localhost:4000/hello/index.html) If you don't know how, read [[Getting-started]] first.
 
 It's boring so far, so let’s write some code:
 
