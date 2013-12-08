@@ -17,9 +17,9 @@ To make things a little easier, add a symbolic link to the vendor directory from
 
 To get started, add a new `index.html` file to the folder `projects/hello` and select a prefix that all your packages will have. This prefix is better known as a *namespace*.
 
-One way to select a namespace is revert an email or web of your organization (`johndoe@gmail.com` becomes `com_gmail_johndoe` or `company.com` becomes `com_company`) and append name of the project. I will use `com_example_hello` for this example. Do not use dots in namespace; it confuses `require.js` used in the loader.
+One way to select a namespace is revert an email or web of your organization (`johndoe@gmail.com` becomes `com_gmail_johndoe` or `company.com` becomes `com_company`) and append the name of the project. This example uses the namespace `com_example_hello`. Do not use periods in namespaces as it confuses `require.js` used in the loader.
 
-Namespaces beginning with 'amber' are reserved for internal use of amber.
+Namespaces beginning with `amber` are reserved for internal use of amber.
 
 Your `index.html` can be really basic. The most important thing it does is include `amber.js`, `require.js`, configure namespace-to-path mapping and run `require`. Here is a basic `index.html` you can use:
 
