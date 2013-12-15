@@ -1,6 +1,14 @@
 Note: This page applies to version 0.12
 
-Let's make Hello World in Amber.
+Let's make a _Hello World_ program in Amber.
+
+The instructions are divided into two parts
+ 1. Setup of directories and _index.html_ file
+ 2. Writing the Amber Smalltalk code
+
+In the second part it is also shown how a Smalltalk method is called from JavaScript in the _index.html_ file.
+
+###Setup of directories and _index.html_ file
 
 First, you need a place for your new project. Create the following directory structure to store the project files:
 
@@ -58,6 +66,9 @@ Now start up amber with `vendor/amber/bin/amber serve` and navigate to [http://l
 The terminal should say: `Starting file server on http://127.0.0.1:4000`
 
 If this doesn’t work, try re-reading [[Getting-started]] to see if you can get a basic amber server going.
+
+
+###Writing the Amber Smalltalk code
 
 Let’s get to writing some Amber Smalltalk code:
 
