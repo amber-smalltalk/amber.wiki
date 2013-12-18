@@ -40,8 +40,8 @@ Your `index.html` can be really basic. The most important thing it does is inclu
         <script src="vendor/amber/support/requirejs/require.min.js"></script>
         <script type="text/javascript">
           require.config({ paths: {
-            'com_example_hello': 'js', //mapping compiled .js files
-            'com_example_hello/_source': 'st' //mapping smalltalk source files
+            'com_example_hello': 'js', // mapping for compiled .js files
+            'com_example_hello/_source': 'st' // mapping for smalltalk source files
           }});
           require(['amber/devel'], function (smalltalk) {
             smalltalk.defaultAmdNamespace = "com_example_hello"; //used for all new packages in IDE
