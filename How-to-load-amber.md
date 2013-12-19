@@ -1,6 +1,6 @@
 Note: This page applies to version 0.12
 
-To load Amber, you should add these `<script>` tags into your page (placement to `head` or at the end of `body` at your own discretion):
+To load Amber, you should add these `<script>` tags into your page (placement to `head` or at the end of `body` at your own discretion; if you want/need to load the first two scripts asynchronously, see Note 2):
 
 ```
     <!-- 1 -->
@@ -49,6 +49,7 @@ Notes:
 2. _Loading amber.js script that configures AMD loader_
   * `path_to_amber` can be anything - relative path, absolute path or full URL, it depends how you deploy / decide to load amber from.
   * `amber.js` is built so that it can appear after `require.js` but also before it - it the former case it properly configures `require.js`, it the latter case it prepares the configuration into `require` global, using the feature of `require.js` that uses contents of `require` global, if it exists, as the configuration upon loading itself.
+  * If you want to load and execute this script asynchronously, you must give it `id='amber-path-mapper'`, otherwise it cannot find its parameters (path and attributes).
 3. _Hand-written script that actually loads Amber including your packages_
   * it is only required that things described later happen, in that order, sometimes after (1) and (2), but you can structure them as you wish; using `<script>` tag with presented structure is just a convention.
 4. _Configuring namespace-to-path mappings for loading packages_
