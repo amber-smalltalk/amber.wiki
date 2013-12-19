@@ -1,6 +1,6 @@
 Note: This page applies to version 0.12
 
-To load Amber, you should add these `<script>` tags into your page (placement to `head` or at the end of `body` at your own discretion; if you want/need to load the first two scripts asynchronously, see Note 2):
+To load Amber, you should add these `<script>` tags into your page (placement to `head` or at the end of `body` at your own discretion; if you want/need to load `amber.js` or both the first two scripts asynchronously, see Note 2):
 
 ```
     <!-- 1 -->
