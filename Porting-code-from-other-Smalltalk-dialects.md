@@ -2,7 +2,8 @@ Amber is different than other Smalltalk dialects in a few ways which makes porti
 
 - Rewrite character literals as single character Strings and make changes accordingly. Amber does not have Character, but String does implement some of Character behavior.
 - Rewrite uses of class variables. Amber does support class _instance_ variables, but not class variables.
-- Rewrite uses of global variables. Amber only has global classes and packages, but not arbitrary objects. Use classes like `Smalltalk current` instead of `Smalltalk` etc.
+- (<= 0.12.2) Rewrite uses of global variables. Amber only has global classes and packages, but not arbitrary objects. Use classes like `Smalltalk current` instead of `Smalltalk` etc.
+- (>= master, >= 0.12.3) Rewrite uses of global variables. Amber cannot assign to globals for the moment, use `Smalltalk globals at: 'Foo' put: ...`.
 - Rewrite uses of pool dictionaries. Amber does not support them.
 - Remove any pragmas. We will add support in the parser to just ignore them.
 - Remove any `SystemOrganization addCategory:` chunks, Amber creates categories on the fly.
