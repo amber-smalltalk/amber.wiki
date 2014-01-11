@@ -4,5 +4,6 @@
 - [[Making the most out of the keyboard shortcuts Recipe]], how to streamline your workflow
 - [[Accessing this Recipe]], how to access `this` when transforming JavaScript code
 - [[Wrapping JavaScript constructors Recipe]], how to wrap a JavaScript constructor in Amber
+- [[Call JavaScript constructors with arguments]], how to call a JavaScript constructor with arguments in Amber
 - [[Require'ing modules in Amber Recipe]], how to use `require` to load modules in Amber
 - [[Accessing Amber from elsewhere than localhost]], how to escape the cage
