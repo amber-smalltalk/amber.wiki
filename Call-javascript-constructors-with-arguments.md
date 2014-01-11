@@ -1,6 +1,6 @@
 Amber has the following methods which can be used to call JS constructors that take arguments:
 
-* `BlockClosure>>newValue:`
+* `BlockClosure>>#newValue:`
 * `BlockClosure>>#newValue:value:`
 * `BlockClosure>>#newValue:value:value:`
 
