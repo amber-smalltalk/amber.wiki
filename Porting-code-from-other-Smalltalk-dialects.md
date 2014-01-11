@@ -7,13 +7,17 @@ Amber is different than other Smalltalk dialects in a few ways which makes porti
 - Remove any pragmas. We will add support in the parser to just ignore them.
 - Remove any "SystemOrganization addCategory:" chunks, Amber creates categories on the fly.
 
-See: [Slime Rules For Amber](http://www.squeaksource.com/AmberSlime.html) to automatically check these conflicts in Pharo/Squeak
+See: [Slime Rules For Amber](http://www.squeaksource.com/AmberSlime.html) to automatically check these conflicts in Pharo/Squeak.
 
 The current way to get code into Amber from another Smalltalk goes like this:
 
 1. After fixing the above things in your "other Smalltalk", export the code as a "fileout" in the chunk format with a .st filename extension. Make one file per class category and give it the same name as the class category - otherwise it breaks.
-2. Monticello style class extensions (loose methods) using "*yaddayadda" method category names is allowed.
+2. Monticello style class extensions (loose methods) using "*yaddayadda" method category names are allowed.
 3. Run "amberc MyCategory.st" to compile it into MyCategory.js. Put this file into the $AMBER/js directory.
 4. Edit the index.html file to load your code, and then open that file using for example [http://localhost:4000/index.html) and you should see the package called "MyCategory" in Amber. In Amber we call "class categories" _packages_.
 
-After this, pressing "Commit package" should store any changes made (of selected package) back. It also stores a corresponding MyCategory.st-file in the st directory and a special MyCategory.deploy.js file which is a stripped down version for deployment purposes.
+After this, pressing "Commit package" should store any changes made (of selected package) back.
+It also stores a corresponding MyCategory.st-file in the st directory.
+
+Oscar Nierstrasz started writing a tool for exporting Pharo packages to Amber.
+It can be found on [SmalltalkHub](http://smalltalkhub.com/#!/~onierstrasz/PackageSort) and was announced on the [Amber mailinglist](https://groups.google.com/d/msg/amber-lang/eOuETGw8cIE/uGLvhH29_8EJ).
