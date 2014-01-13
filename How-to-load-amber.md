@@ -85,7 +85,7 @@ Notes:
   * Amber itself does not have the concept of package namespace in the language itself. Namespace is the matter of external structure of the project (where are groups of packages located / loaded from / saved to). An existing package knows its namespace and uses it when saving. Newly created packages have no explicit namespace set, as they are created as a side effect of adding a class to a package name.
   * This sets the 'default namespace'. Its sole purpose is to be added as a namespace to all newly created packages.
   * If you are sure no new packages will ever be created (you are only using the packages to run some page, used `amber/deploy` subset to load amber; IOW you are not developing), you can omit this line altogether.
-  * If you want to have a new package in different namespace than the default, just issue `(Package named: 'NewPackageName') amdNamespace: 'new_namespace'` in Workspace after the package is created but before it is saved.
+  * If you want to have a new package in different namespace than the default, just issue `(Package named: 'NewPackageName') transport namespace: 'new_namespace'` in Workspace after the package is created but before it is saved.
 10. _Launching some startup code_
   * You should start your app / etc. by issuing some code here.
   * In this example, you run the equivalent of `Browser open` and `AppLogic start`. The first just opens the IDE - while you are developing the app, it is convenient to have IDE opened automatically. The second line is just the stereotypical 'start the app' line, expecting you have `AppLogic` class somewhere in the code (probably in `CorpApp-Client` package).
