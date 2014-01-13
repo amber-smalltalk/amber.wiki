@@ -44,8 +44,13 @@ Your `index.html` can be really basic. The most important thing it does is inclu
             'com_example_hello/_source': 'st' // mapping for smalltalk source files
           }});
           require(['amber/devel'], function (smalltalk) {
+            // up to 0.12.2
             smalltalk.defaultAmdNamespace = "com_example_hello"; //used for all new packages in IDE
             smalltalk.initialize();
+            // since 0.12.3
+            smalltalk.initialize({
+              "transport.defaultAmdNamespace": "com_example_hello"  //used for all new packages in IDE
+            });
           });
         </script>
       </head>
@@ -92,8 +97,13 @@ You just created a new class and saved your work. On your file system, check out
 6. Refresh your browser page and reopen the class browser. Oh no, your new class is gone! To load your new class automatically, you have to add it in `index.html`. Make your `require` call look like this:
 ```javascript
 require(['amber/devel', 'com_example_hello/HelloApp'], function (smalltalk) {
-  smalltalk.defaultAmdNamespace = "com_example_hello";
+  // up to 0.12.2
+  smalltalk.defaultAmdNamespace = "com_example_hello"; //used for all new packages in IDE
   smalltalk.initialize();
+  // since 0.12.3
+  smalltalk.initialize({
+    "transport.defaultAmdNamespace": "com_example_hello"  //used for all new packages in IDE
+  });
 });
 ```
 7. Save and refresh again. Now your class Hello is loaded and shows up in the class browser.
@@ -113,8 +123,14 @@ begin
 9. Your message isn't too helpful if it doesn't get called, which is what’s happening due to the Hello class needing to be manually instantiated and its `#begin` instance method called. Save it, commit the package, then edit `index.html ` again. You can write JavaScript code that sends a message to Smalltalk:
 ```javascript
 require(['amber/devel', 'com_example_hello/HelloApp'], function (smalltalk) {
-  smalltalk.defaultAmdNamespace = "com_example_hello";
+  // ---- up to 0.12.2
+  smalltalk.defaultAmdNamespace = "com_example_hello"; //used for all new packages in IDE
   smalltalk.initialize();
+  // ---- since 0.12.3
+  smalltalk.initialize({
+    "transport.defaultAmdNamespace": "com_example_hello"  //used for all new packages in IDE
+  });
+  // ----
 
   $(function() {
     smalltalk.Hello._new()._begin();
