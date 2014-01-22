@@ -88,7 +88,7 @@ Object subclass: #Hello
   instanceVariableNames: ''
   package: 'HelloApp'
 ```
-4. Now click **Save** and navigate to your new class in its new package. It should look like this:<br />
+4. Now navigate to your new class in its new package. It should look like this:<br />
 ![screen shot 2013-12-08 at 1 59 59 am](https://f.cloud.github.com/assets/325/1699924/96c5833c-5fd6-11e3-98da-2fa3b954e6d8.png)
 5. Click **Commit** to commit the packages present in the class browser to disk. That button looks like this:<br />
 ![screen shot 2013-12-08 at 2 00 08 am](https://f.cloud.github.com/assets/325/1699926/c39d831e-5fd6-11e3-95fb-4870a1f2290c.png)
