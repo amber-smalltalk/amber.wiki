@@ -113,12 +113,12 @@ require(['amber/devel', 'com_example_hello/HelloApp'], function (smalltalk) {
 You see the message template in code source section. Try filling in a simple message , like this for example:
 ```smalltalk
 begin
-  "Makes me say hello to the user."
+  "Makes me say hello."
 
-  | msg button |
-  msg := 'Hello world!'.
+  | sentence button |
+  sentence := 'Hello world!'.
   button := '#sayHello' asJQuery.
-  button click: [button after: '<p>' , msg , '</p>'].
+  button click: [button after: '<p>' , sentence , '</p>'].
 ```
 9. Your message isn't too helpful if it doesn't get called, which is what’s happening due to the Hello class needing to be manually instantiated and its `#begin` instance method called. Save it, commit the package, then edit `index.html ` again. You can write JavaScript code that sends a message to Smalltalk:
 ```javascript
