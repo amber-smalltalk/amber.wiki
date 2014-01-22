@@ -77,12 +77,12 @@ If this doesn’t work, try re-reading [[Getting-started]] to see if you can get
 
 Let’s get to writing some Amber Smalltalk code:
 
-1. Click the button to open the class browser. 
-2. Take a look at the class browser’s code source section. It should look something like this:<br />
+1. Click the button to open the _class browser_. 
+2. Take a look at the class browser’s _code source_ section. It should contain a _class manifest_ that looks something like this:<br />
 ![screen shot 2013-12-08 at 1 49 07 am](https://f.cloud.github.com/assets/325/1699915/5ed80914-5fd5-11e3-8718-d4ca8bb5435f.png)
-2. Change its name to `Hello` and its package to `HelloApp`. It should now look like this:<br />
+2. Change the _name_ of the class to `Hello` and its _package_ to `HelloApp`. It should now look like this:<br />
 ![screen shot 2013-12-08 at 1 49 31 am](https://f.cloud.github.com/assets/325/1699917/c2c60a34-5fd5-11e3-8844-e702351543b0.png)
-3. Click **Save**. This creates a new class and leaves the old one intact; it doesn't overwrite it. The Hello class will look like this:
+3. Click **Save**. This creates new class according to the manifest. The Hello class will look like this:
 ```smalltalk
 Object subclass: #Hello
   instanceVariableNames: ''
@@ -107,10 +107,10 @@ require(['amber/devel', 'com_example_hello/HelloApp'], function (smalltalk) {
 });
 ```
 7. Save and refresh again. Now your class Hello is loaded and shows up in the class browser.
-8. Let’s make this class do something. Create a new message in the class browser by navigating to the Hello class, then click on **not yet classified**, which should look like this:<br />
+8. Let’s make this class do something. Create a new _message_ in the class browser by navigating to the Hello class, then click on **not yet classified**, which should look like this:<br />
 ![screen shot 2013-12-08 at 2 11 08 am](https://f.cloud.github.com/assets/325/1699930/f7748916-5fd7-11e3-9fba-bff44678a205.png)
 <br />
-Try filling in a simple message, like this for example:
+You see the message template in code source section. Try filling in a simple message , like this for example:
 ```smalltalk
 begin
   "Makes me say hello to the user."
