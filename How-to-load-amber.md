@@ -27,23 +27,24 @@ To load Amber, you should add these `<script>` tags into your page (placement to
             "biz_corp_clientlib/CorpClient-Baz",
             "biz_corp_app/CorpApp-Model",
             "biz_corp_app/CorpApp-Client"
-        ], function (smalltalk) {
+        ], function (amber) {
             // ---- up to version 0.12.2 use this ----
             // -- 9 --
-            smalltalk.defaultAmdNamespace = 'biz_corp_app';
+            amber.defaultAmdNamespace = 'biz_corp_app';
             // -- 8 --
-            smalltalk.initialize();
+            amber.initialize();
             // ---- since version 0.12.3 use this ----
             // -- 8 --
-            smalltalk.initialize({
+            amber.initialize({
                 // -- 9 --
                 'transport.defaultAmdNamespace': 'biz_corp_app'
             });
             // ---- end of version specific parts ----
 
             // -- 10 --
-            smalltalk.Browser._open();
-            smalltalk.AppLogic._start();
+            amber.globals.Browser._open(); // for legacy IDE, or
+            amber.popupHelios(); // for Helios IDE
+            amber.AppLogic._start();
         });
     </script>
 ```
@@ -88,5 +89,7 @@ Notes:
   * If you want to have a new package in different namespace than the default, just issue `(Package named: 'NewPackageName') transport namespace: 'new_namespace'` in Workspace after the package is created but before it is saved.
 10. _Launching some startup code_
   * You should start your app / etc. by issuing some code here.
-  * In this example, you run the equivalent of `Browser open` and `AppLogic start`. The first just opens the IDE - while you are developing the app, it is convenient to have IDE opened automatically. The second line is just the stereotypical 'start the app' line, expecting you have `AppLogic` class somewhere in the code (probably in `CorpApp-Client` package).
-  * Alternatively, you can open Browser by slightly longer `smalltalk.Browaer._openOn_(smalltalk.AppLogic)` which is compiled version of `Browser openOn: AppLogic`. As it suggests, it opens the Browser on the specific class (as opposed to empty one from the example).
+  * In this example, you see the equivalent of `Browser open` and `AppLogic start`. The first just opens the legacy IDE - while you are developing the app, it is convenient to have IDE opened automatically (the alternative code in the second line opens the new Helios IDE instead). The third line is just the stereotypical 'start the app' line, expecting you have `AppLogic` class somewhere in the code (probably in `CorpApp-Client` package).
+  * Alternatively, you can open legacy Browser by slightly longer
+`smalltalk.Browaer._openOn_(smalltalk.AppLogic)` which is compiled version of `Browser openOn: AppLogic`.
+As it suggests, it opens the Browser on the specific class (as opposed to empty one from the example).
