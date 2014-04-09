@@ -1,5 +1,10 @@
-# Please use the documentation at http://docs.amber-lang.net/ as this page is outdated
+# Please use the documentation at http://docs.amber-lang.net/ first 
 
+This wiki page is outdated and has not been cleaned up yet.
+
+# Outdated 'Get started'
+
+The following 'Get started' text is outdated. It might though still contain some information which is not easily available elsewhere. 
 
 To get started hacking on Amber you can take any of these routes, desribed in short here and explained in more depth later:
 
