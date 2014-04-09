@@ -1,4 +1,4 @@
-The following 'Get started' text is outdated. It might though still contain some information which is not easily available elsewhere. 
+The following 'Get started' text is outdated. It might though still contain some information which is not easily available elsewhere. The new [[Getting started]].
 
 To get started hacking on Amber you can take any of these routes, desribed in short here and explained in more depth later:
 
