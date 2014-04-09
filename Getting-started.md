@@ -6,6 +6,8 @@ For more please use the documentation at http://docs.amber-lang.net/ **first**.
 
 The old version [[Getting started -- version 0.11 and earlier]] might still contain some information not easily available elsewhere.
 
-Question: Where can I contribute to the documentation at http://docs.amber-lang.net/?
+Q: Where can I contribute to the documentation at http://docs.amber-lang.net/?
+
+A: By contributing to https://github.com/amber-smalltalk/amber-documentation repository.
 
 
