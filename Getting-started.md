@@ -1,4 +1,4 @@
-If you have not tried out Amber yet in the browser visit http://www.amber-lang.net an click on the "Class browser" button to play around with the IDE. 
+If you have not tried out Amber yet in the browser visit http://www.amber-lang.net and click on the "Class browser" button to play around with the IDE. 
 
 Note that **you will not be able to save any code you write** and refreshing the page will also revert any changes you have made.
 
