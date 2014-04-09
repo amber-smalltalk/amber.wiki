@@ -1,3 +1,6 @@
+# Please use the documentation at http://docs.amber-lang.net/ as this page is outdated
+
+
 To get started hacking on Amber you can take any of these routes, desribed in short here and explained in more depth later:
 
 * Try it out in the browser, without installing anything by visiting http://www.amber-lang.net and clicking on  the "Class browser" button to play around with the IDE. Note that **you will not be able to save any code you write** and refreshing the page will also revert any changes you have made.
