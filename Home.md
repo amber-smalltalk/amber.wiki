@@ -8,7 +8,7 @@ Welcome to the Amber wiki!
 - [[FAQ]], collection of frequently asked questions and useful tidbits of information.
 - [[Writing my first app]], tutorial describing the steps from A-Z for "Hello Amber".
 - [[Amber Cookbook]], a set of recipes for achieving typical results with Amber
-- [[Writing my first app with AmberOneClick]], tutorial describing the steps from A-Z for "Hello Amber" with AmberOneClick package.
+- [[Writing my first app with AmberOneClick]], tutorial describing the steps from A-Z for "Hello Amber" with AmberOneClick package (needs to be checked)
 - [[Buzz from the net]], links to various tutorials, articles, projects etc around Amber on the net.
 - [[Porting code from other Smalltalk dialects]], how to port code from other Smalltalks to Amber.
 - [[From Smalltalk to JavaScript and back]], how to make amber and JavaScript worlds work together.
