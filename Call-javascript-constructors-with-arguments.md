@@ -14,3 +14,6 @@ Foo newValue: 1 value: 2. "Amber version"
 ```
 
 This recipe was posted to the [Amber mailinglist](https://groups.google.com/forum/#!topic/amber-lang/gtvPdZDSItA) by Andy Bower.
+
+
+More on [Smalltalk and JavaScript](https://github.com/amber-smalltalk/amber/wiki/From-smalltalk-to-javascript-and-back)
