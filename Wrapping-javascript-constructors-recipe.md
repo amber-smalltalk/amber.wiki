@@ -10,4 +10,4 @@ MyClass class >> initialize
 More details can be found in `Behavior >> javascriptConstructor:` and `smalltalk.setClassConstructor` in the file `boot.js`.
 
 
-See also [Call-javascript-constructors-with-arguments]
+See also [[Call-javascript-constructors-with-arguments]]
