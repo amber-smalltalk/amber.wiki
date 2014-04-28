@@ -23,3 +23,6 @@ gives
     a HashedCollection ('fill' -> '#bada55' , 'stroke' -> '#000' , 'strokeWidth' -> 5)    
 
 
+An Amber HashedCollection is a JavaScript object and thus may be directly used in a call to a JavaScript function. [Call JavaScript constructors with arguments](https://github.com/amber-smalltalk/amber/wiki/Call-javascript-constructors-with-arguments)
+
+
