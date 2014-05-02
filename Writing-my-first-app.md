@@ -1,4 +1,4 @@
-Note: This page applies to version 0.12
+Note: This page applies to version 0.12, 0.12.1, 0.12.2, 0.12.3 but *not* to 0.12.4.
 
 Let's make a _Hello World_ program in Amber.
 
