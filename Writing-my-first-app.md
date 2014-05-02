@@ -1,7 +1,6 @@
-Note: This page applies to version 0.12, 0.12.1, 0.12.2, 0.12.3 but *not* to 0.12.4.
+_Note: This page applies to versions 0.12.x. It evolved from the older guide so it inherits some patterns obsolete for 0.12.x (`vendor` directory - use `bower` instead; `js`/`st` directories - from 0.12.4 use lone `src` instead)._
 
-_(Why the note? 0.12.4 does not differ that much from 0.12.x, so this should work fine for 0.12.4 as well.
-There are ancient things like `vendor` directory but they are ancient in all of the 0.12.x family, which included bower from the first version.)_
+_The best way to get up-to-date skeleton of a new project is to use `amber init` command (see README in main github page)._
 
 Let's make a _Hello World_ program in Amber.
 
