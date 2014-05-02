@@ -74,3 +74,12 @@ All Smalltalk instance variables can be accessed as JavaScript properties by add
 
     Counter>>assignTwo
         < self[ "@counter" ] = 2; >
+
+
+###  I have an error "Commit failed... "
+
+I have an error "Commit failed for namespace "test_amber". Do you want to commit to another path? " (I do not use dots in the namespace.)
+
+Directory (\new_test\src\) exists. In the directory there are two files (AmberTest.st & AmberTest.js) created by the wizard initialization (amber init).
+
+Answer: Make sure you have started `amber serve` from **within** the project directory or in case you did that if it is still running.
