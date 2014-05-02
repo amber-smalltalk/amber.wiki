@@ -1,5 +1,8 @@
 Note: This page applies to version 0.12, 0.12.1, 0.12.2, 0.12.3 but *not* to 0.12.4.
 
+_(Why the note? 0.12.4 does not differ that much from 0.12.x, so this should work fine for 0.12.4 as well.
+There are ancient things like `vendor` directory but they are ancient in all of the 0.12.x family, which included bower from the first version.)_
+
 Let's make a _Hello World_ program in Amber.
 
 The instructions are divided into two parts
