@@ -1,5 +1,3 @@
-Note: This page applies to version 0.12.2 and 0.12.3, not 0.12.4. For version 0.12.4 see http://docs.amber-lang.net/
-
 To load Amber, you should add these `<script>` tags into your page (placement to `head` or at the end of `body` at your own discretion; if you want/need to load `amber.js` or both the first two scripts asynchronously, see Note 2):
 
 ```
@@ -10,12 +8,19 @@ To load Amber, you should add these `<script>` tags into your page (placement to
     <!-- 3 -->
     <script>
         require.config({paths:{
+            // ---- up to version 0.12.3 use this ----
             // -- 4 --
             'biz_corp_clientlib': 'path_to_corp_clientlib/js',
             'gh_author_foolib': 'path_to_foolib/js',
             'biz_corp_app': 'code/js',
             // -- 5 --
             'biz_corp_app/_source': 'code/st'
+            // ---- since version 0.12.4 use this ----
+            // -- 4 --
+            'biz_corp_clientlib': 'path_to_corp_clientlib/src',
+            'gh_author_foolib': 'path_to_foolib/src',
+            'biz_corp_app': 'code/src',
+            // ---- end of version specific parts ----
         }});
         require([
             // -- 6 --
@@ -62,16 +67,18 @@ Notes:
 3. _Hand-written script that actually loads Amber including your packages_
   * it is only required that things described later happen, in that order, sometimes after (1) and (2), but you can structure them as you wish; using `<script>` tag with presented structure is just a convention.
 4. _Configuring namespace-to-path mappings for loading packages_
-  * Each package in amber must have a namespace, the part before '/'. There should be _exactly one_ slash in the loader name of package.
+  * Each package in amber must have a namespace, the part before '/'. There should be no dot in namespace.
   * Each namespace represents one physical location to load from, and optionally, to save to; IOW, it represent one URL path; again, it can be relative path (relative to page being loaded), absolute path or full URL path.
-  * You should point 'namespace' to the location of compiled amber files, which have `.js` extension. The convention in lot of projects is to put source (Smalltalk) files into `.../st` and compiled files into `.../js` where `...` is same path. This is why in this example, all three namespaces are mappped into paths that end with `/js`.
+  * You should point 'namespace' to the location of compiled amber files, which have `.js` extension. The convention in lot of projects is to put source (Smalltalk) files into `.../st` and compiled files into `.../js` where `...` is same path. This is why in this example, all three namespaces are mappped into paths that end with `/js`. This convention has changed inside amber itself and for new projects in version 0.12.4: there should be only one folder `src` which holds both `.js` and `.st` files.
   * Namespaces are selected for the library / app (a group of amber packages at the same location) by its developer and are hardcoded into it. For this reason, care must be taken when selecting namespace, so it does not clash with other namespaces. One technique, used in this example as well, is to take the 'path' where the project resides ('corp.biz/clientlib', 'github.com/author/foolib' etc.), revert the domain name ('biz.corp/clientlib', 'com.github/author/foolib' etc.) and replace all separators ('.', '/') with underscores ('biz_corp_clientlib', 'com_github_author_foolib'). One can do some simplifyings if they seem to be safe enough; like shortening `github_com_` into `gh_`.
+  * Changing namespace is hard, or even impossible if your code is already reused (is a library) and is a breaking change. The namespace is world-wide _global_ name for a group of files of your project. Every file of your project needs unique name, to be able to use it in list of dependencies in AMD. That is the role of namespace - to give your files a unique prefix (thus "name space"). Other, more technical, side to namespaces is that they group files that are held together, thus forming a high-level module. You can deploy this module anywhere you wish, since you map the namespace into the physical location for the loader.
   * This example represents complex application that resides at `corp.biz` domain. This page loads the app, which has its own code (namespace `biz_corp_app`), uses some internal library (namespace `biz_corp_clientlib`) and also uses (contrived) third-party library foolib created by author and developed in github (namespace `gh_author_foolib`).
   * As in previous cases, `path_to_corp_clientlib` and `path_to_foolib` can be any URL paths - relative to page being loaded, absolure or full URL paths with protocal, machine etc.
   * You can see the namespace `biz_corp_app` is mapped to relative path `code/ja`, that is, if this page is `http://foo/bar/index.html`, the mapped path of `biz_corp_app` would be `http://foo/bar/code/js`.
 5. _Configuring namespace-to-path mappings for saving package sources_
   * If you map 'namespace/_source' (the special ending `/_source`), you are mapping the URL path into which the page will try to save sources (file with `.st` extension) of amber packages in namespace 'namespace'.
   * When saving, compiled `.js` files are saved as well; these are saved into the same path which is used for loading them.
+  * Since version 0.12.4, it is recommended not to map `.../_source` at all. In that case, `.st` files will be saved to the location of `.js` files.
   * In this example, if you save any package from namespace `corp_biz_app`, its `.st` file is tried to save into `code/st/PackageName.st` and the compiled file is saved into `code/js/PackageName.js`.
 6. _Specifying proper amber subset to load_
   * The first element of an array of modules to load in the require call should be one of the preconfigured amber sets. There are three sets available: `amber/devel` which loads all amber packages including IDE and SUnit support, `amber/helios` which loads all that `amber/devel` does but also adds the new work-in-progress IDE named Helios, and `amber/deploy` which includes only core amber itself and `Canvas` package for working with web page, but no IDEs, no compiler and no testing support is included.
