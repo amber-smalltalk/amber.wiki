@@ -26,14 +26,27 @@ For keyword selectors, only the first keyword matters, all the other keywords wi
 **Note that you can inspect, print, etc javaScript objects from Amber.**
 For example, you can inspect the `window` object.
 
+## Interacting with Smalltalk Objects from JavaScript
 
-## Referencing Smalltalk Objects from JavaScript
+### Accessing Globals
+The `globals` collection is the entry point for accessing Smalltalk objects.
+
+Inside the loader, `globals` can be accessed via the argument to the callback. For example
+```
+require([...], function (amber) {
+        //...
+        amber.globals.Object;
+    });
+```
+
+From anywhere else, use `require("amber/helpers").globals`.
+
+### Sending Messages
 Amber also makes it easy to send messages to Smalltalk objects from JavaScript:
 
 1. Unary messages begin with an underscore: `yourself` becomes `_yourself()`
 2. Binary messages are prefixed with 2 underscores: `3@4` becomes `(3).__at(4)`
 3. Keyword messages follow the same rules as unary messages but with single underscores and a final underscore: `aDictionary at: 3 put: 4` becomes `aDictionary._at_put_(3, 4)`
 
-Smalltalk classes are added to the global `smalltalk` JavaScript object: `Object new` becomes `smalltalk.Object._new();`.
-
+### Instance Variables
 A Smalltalk instance variable is accessed from within JavaScript as `self['@name']`.
