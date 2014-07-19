@@ -4,8 +4,8 @@ Amber maps one to one with the JavaScript equivalent:
 
 - String ⇔ String
 - Number ⇔ Number
+- Boolean ⇔ Boolean
 - BlockClosure ⇔ function
-- Dictionary ⇔ Object
 - Error ⇔ Error
 - etc.
 
