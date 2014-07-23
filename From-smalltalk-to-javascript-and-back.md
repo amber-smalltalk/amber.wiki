@@ -10,8 +10,9 @@ Amber maps one to one with the JavaScript equivalent:
 - etc.
 
 
-## Referencing JavaScript Objects from Smalltalk
+## JavaScript Objects from Smalltalk
 
+### Accessing Existing Objects
 You can easily access JavaScript objects directly from Amber and access their properties or call functions:
 
 1. `someUser.name` becomes `someUser name`
@@ -22,9 +23,19 @@ You can easily access JavaScript objects directly from Amber and access their pr
 
 For keyword selectors, only the first keyword matters, all the other keywords will be ignored. That means our previous example could have been: `(window jQuery: 'foo') css: 'background' set: 'red'`
 
-
 **Note that you can inspect, print, etc javaScript objects from Amber.**
 For example, you can inspect the `window` object.
+
+### Creating Objects
+Sometimes you need to create an inline JS object, for example as an argument to this splitter() function: 
+```
+$("#MySplitter").splitter({
+    splitVertical: true,
+    sizeLeft: true
+});
+```
+In 99% of these cases, you can simulate the object with a HashedCollection like so:
+`{ 'splitVertical' -> true. 'sizeLeft' -> true }`
 
 ## Interacting with Smalltalk Objects from JavaScript
 
