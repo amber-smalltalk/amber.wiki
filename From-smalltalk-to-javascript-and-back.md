@@ -35,7 +35,12 @@ $("#MySplitter").splitter({
 });
 ```
 In 99% of these cases, you can simulate the object with a HashedCollection like so:
-```#{ 'splitVertical' -> true. 'sizeLeft' -> true }```
+```
+'#MySplitter' asJQuery splitter: #{
+  'splitVertical' -> true.
+  'sizeLeft' -> true
+}
+```
 
 ## Interacting with Smalltalk Objects from JavaScript
 
