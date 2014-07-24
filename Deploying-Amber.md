@@ -10,7 +10,7 @@ To deploy an app, I create a single file with the *.deploy.js files generated in
 
 At the end of the JavaScript file, you can set the deployment mode to true to avoid method context creation, and speed up your app - smalltalk.setDeploymentMode(); [1]
 
-+ amber/{devel,deploy,lang} exports ? [2]
+"amber/{devel,deploy,lang} exports" ? [2]
 
 1. http://forum.world.st/Production-Deployment-td3860639.html
 2. http://forum.world.st/ANN-Amber-0-12-6-released-td4765945.html#a4765954
