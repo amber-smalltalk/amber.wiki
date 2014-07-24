@@ -12,6 +12,6 @@ At the end of the JavaScript file, you can set the deployment mode to true to av
 
 + amber/{devel,deploy,lang} exports ? [2]
 
-[1] http://forum.world.st/Production-Deployment-td3860639.html
-[2] http://forum.world.st/ANN-Amber-0-12-6-released-td4765945.html#a4765954
-[3] http://forum.world.st/deploying-an-application-td4570735.html#a4606286
+1. http://forum.world.st/Production-Deployment-td3860639.html
+2. http://forum.world.st/ANN-Amber-0-12-6-released-td4765945.html#a4765954
+3. http://forum.world.st/deploying-an-application-td4570735.html#a4606286
