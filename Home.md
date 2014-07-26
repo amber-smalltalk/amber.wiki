@@ -19,6 +19,7 @@ Welcome to the Amber wiki!
 
 ## Contributors
 - Please read the [[Coding Conventions]] and the [[Contributions]] page.
+- Understand [[Amber Code Relationships]] from a diagram.
 
 ## Misc
 - [[Mindmap on Amber World Domination]], on how to make Amber a success :). Food for thoughts, created at ESUG 2011.
