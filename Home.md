@@ -6,6 +6,7 @@ Welcome to the Amber wiki!
 - [[Tutorials]]
 - [[How to load Amber]] documentation to loading amber in the browser
 - [[FAQ]], collection of frequently asked questions and useful tidbits of information.
+- [[Amber config]], info on `amber config` command, its rationales and related issues.
 - [[Writing my first app]], tutorial describing the steps from A-Z for "Hello Amber".
 - [[Amber Cookbook]], a set of recipes for achieving typical results with Amber
 - [[Writing my first app with AmberOneClick]], tutorial describing the steps from A-Z for "Hello Amber" with AmberOneClick package (needs to be checked)
