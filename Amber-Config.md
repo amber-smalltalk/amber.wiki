@@ -46,8 +46,8 @@ This is because an Amber library is highly likely `amber config` compliant and h
 
 To have namespaces is consequence of:
 
-1. Amber packages being an AMD module;
-1. The way how path mapping works in AMD.
+1. Amber packages being AMD modules;
+1. The way path mappings work in AMD configuration.
 
 AMD is about defining modules in form of `define ([module_name], array_of_dependency_names, factory_fn);`. That is, a file with AMD module calls `define` to register a module, passing list of names for all dependencies, and a function which will instantiate the module once it's needed. No code of the module is actually run until the module is `require`d, either directly, or indirectly as a dependency of some `require`d module. In this way, modules can be loaded asynchronously, and AMD loader can create the modules from their factory methods in dependency order (`require` call is itself also asynchronous: `require(array_of_required_module_names, callback_fn)`).
 
