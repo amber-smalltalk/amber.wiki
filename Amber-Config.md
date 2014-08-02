@@ -13,7 +13,7 @@ To use proven, tested loader / modularization technology which would allow:
 * Amber to cease being in the driver seat and be embeddable to different settings.
 * Amber to use external non-Amber libraries from multiple sources.
 
-Before introducing RequireJS in version 0.12 the Amber code base was monolithic. Amber needed to be in the driver seat and it was hard to write code in separate modules and use libraries located in different stores. You had to have all the Amber code in one place, similarly to image files of classical Smalltalks.
+Before introducing RequireJS in version 0.12 the Amber code base was more monolithic. Amber needed to be in the driver seat and it was hard to write code in separate modules and use libraries located in different stores. You had to have all the Amber code in one place, similarly to image of classical Smalltalks.
 
 The main reason for changing the loader was to allow to load, and possible save, Amber packages from different locations. The goal is to allow create self-contained Amber libraries that are easy to compose.
 This change process started in version 0.11 by adapting the custom loader to multiple locations.  
