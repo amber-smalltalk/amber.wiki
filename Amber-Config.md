@@ -69,7 +69,8 @@ The namespace is this prefix.
 
 Each library should have a manifest file called `local.amd.json` in its root directory, where all the path mappings and other pieces of configuration are placed in JSON notation. Amber itself has one, Helios has one, your new app created by `amber init` (Amber version 0.13) has it.
 
-**The function of `amber config`**
+**The function of `amber config`.**
+
 The `amber config` command takes  `local.amd.json` files, obtains all the mappings and other config infos from them, and merges these configuration parts into one big `require.config` call written into the `config.js` file. All path mappings in `local.amd.json` are interpreted relatively to the directory of the library itself, so no matter where you actually put the library in your app directory layout - if it is there, it's `local.amd.json` is found, and incorporated into `config.js`, with paths *properly* resolved.
 
 Most often, the library's `local.amd.json` is as simple as
@@ -85,9 +86,9 @@ Most often, the library's `local.amd.json` is as simple as
 
 That is, it map `library-namespace` to local `src` directory; this is picked by `amber config` so `library-namespace` is mapped to `path/to/library/src` in `config.js`.
 
-### Do I need to put the libraries into  the `bower_components` directory?
+### Do I need to put the dependency libraries into the `bower_components` directory?
 
-No. As mentioned above you can put the library wherever you want inside you application directory tree. The key requirement is that `amber config` can find its `local.amd.json`. If you want to use any other layout (and ways to get your library code), you can, though `bower` is very convenient and solves dependencies for you automatically.
+No. As mentioned above you can put the library wherever you want inside your application directory tree. The key requirement is that `amber config` can find its `local.amd.json`. If you want to use any other layout (and ways to get your library code), you can, though `bower` is very convenient and solves dependencies for you automatically.
 
 ### What is `bower` ?
 
