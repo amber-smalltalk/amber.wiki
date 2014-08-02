@@ -40,7 +40,7 @@ Whenever you add, update or remove dependencies in your application (including A
 
 This scenario can really work: you find some Amber library you want to use. It is published on bower. You do `bower install library-i-needed --save`, then you run `amber config`. All namespaces that are present in the library as well as all other symbolic names it uses for its dependencies are immediately present in your config.js. You may just start to use the library, by adding it to your `require` call in `index.html` to load it and you can start writing code that uses it.
 
-This is because an Amber library is highly likely `amber config` compliant and have `*.amd.json` manifest file(s). `amber config` uses these files to build `config.js`. If you add a JS library which does not have a manifest file, you will need to add it. This needs to be done externally, you should not a it to the  directory of the library. This is often a one-time task and does not take more than a few minutes (unless you get stuck on petty details like "what name should I use for this library").
+This is because an Amber library is highly likely `amber config` compliant and have `*.amd.json` manifest file(s). `amber config` uses these files to build `config.js`. If you add a JS library which does not have a manifest file, you will need to add it (more in "But `amber config` does not work for JS libraries I use in my app" part of this doc). This is often a one-time task and does not take more than a few minutes (unless you get stuck on petty details like "what name should I use for this library").
 
 ### I don't like namespaces. Why does Amber need them ?
 
