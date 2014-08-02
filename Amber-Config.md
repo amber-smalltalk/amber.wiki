@@ -13,18 +13,20 @@ To use proven, tested loader / modularization technology which would allow:
 * Amber to cease being in the driver seat and be embeddable to different settings.
 * Amber to use external non-Amber libraries from multiple sources.
 
-Before introducing RequireJS in version 0.12 the Amber code base w-s monolithic. Amber needed to be in the driver seat and it was hard to write code in separate modules and use libraries located in different stores. You had to have all the Amber code in one place, similarly to image files of classical Smalltalks.
+Before introducing RequireJS in version 0.12 the Amber code base was monolithic. Amber needed to be in the driver seat and it was hard to write code in separate modules and use libraries located in different stores. You had to have all the Amber code in one place, similarly to image files of classical Smalltalks.
 
-The main reason for changing the loader was to allow to load, and possible save, Amber packages from different locations. The is to have Amber create its own libraries.
-This change process began started in version 0.11 by adapting the custom loader to multiple locations.  
+The main reason for changing the loader was to allow to load, and possible save, Amber packages from different locations. The goal is to allow create self-contained Amber libraries that are easy to compose.
+This change process started in version 0.11 by adapting the custom loader to multiple locations.  
 
 ### What does `amber config` do ?
 
 The `amber config` command creates a summary AMD configuration for your projects. This configuration contains
 
-- all the path mappings, 
-- shim dependencies and 
-- other pieces of configuration are collected for all parts of your project; 
+- the path mappings, 
+- shim dependencies, and 
+- other pieces of configuration;
+
+all of them collected for all parts of your project. 
 
 The configuration is saved in a `config.js` file. This is  more or less just one big `require.config` call with all that configuration data passed in.
 
@@ -38,14 +40,14 @@ Whenever you add, update or remove dependencies in your application (including A
 
 This scenario can really work: you find some Amber library you want to use. It is published on bower. You do `bower install library-i-needed --save`, then you run `amber config`. All namespaces that are present in the library as well as all other symbolic names it uses for its dependencies are immediately present in your config.js. You may just start to use the library, by adding it to your `require` call in `index.html` to load it and you can start writing code that uses it.
 
-This is because an Amber library is highly likely `amber config` compliant and have a `*.amd.json` manifest file. `amber config` uses these files to build `config.js`. If you add a JS library which does not have a manifest file, you will need to add it. This needs to be done externally, you should not a it to the  directory of the library. This is often a one-time task and does not take more than a few minutes (unless you get stuck on petty details like "what name should I use for this library").
+This is because an Amber library is highly likely `amber config` compliant and have `*.amd.json` manifest file(s). `amber config` uses these files to build `config.js`. If you add a JS library which does not have a manifest file, you will need to add it. This needs to be done externally, you should not a it to the  directory of the library. This is often a one-time task and does not take more than a few minutes (unless you get stuck on petty details like "what name should I use for this library").
 
 ### I don't like namespaces. Why does Amber need them ?
 
 To have namespaces is consequence of:
 
-1. Amber packages are AMD module
-1. the way how path mapping works in AMD.
+1. Amber packages being an AMD module;
+1. The way how path mapping works in AMD.
 
 AMD is about defining modules in form of `define ([module_name], array_of_dependency_names, factory_fn);`. That is, a file with AMD module calls `define` to register a module, passing list of names for all dependencies, and a function which will instantiate the module once it's needed. No code of the module is actually run until the module is `require`d, either directly, or indirectly as a dependency of some `require`d module. In this way, modules can be loaded asynchronously, and AMD loader can create the modules from their factory methods in dependency order (`require` call is itself also asynchronous: `require(array_of_required_module_names, callback_fn)`).
 
@@ -68,7 +70,7 @@ The namespace is this prefix.
 Each library should have a manifest file called `local.amd.json` in its root directory, where all the path mappings and other pieces of configuration are placed in JSON notation. Amber itself has one, Helios has one, your new app created by `amber init` (Amber version 0.13) has it.
 
 **The function of `amber config`**
-The `amber config` command takes  `local.amd.json` files, takes all the mappings and other config infos, and merges them into one big `require.config` call written into the `config.js` file. All path mappings in `local.amd.json` are interpreted relatively to the directory of the library itself, so no matter where you actually put the library in your app directory layout - if it is there, it's `local.amd.json` is found, and incorporated into `config.js`, with paths *properly* resolved.
+The `amber config` command takes  `local.amd.json` files, obtains all the mappings and other config infos from them, and merges these configuration parts into one big `require.config` call written into the `config.js` file. All path mappings in `local.amd.json` are interpreted relatively to the directory of the library itself, so no matter where you actually put the library in your app directory layout - if it is there, it's `local.amd.json` is found, and incorporated into `config.js`, with paths *properly* resolved.
 
 Most often, the library's `local.amd.json` is as simple as
 
@@ -107,4 +109,4 @@ You can, but this introduces unnecessary coupling. In essence, this is just smal
 
 ### So `local.amd.json` should only contain the initial mapping of my app namespace ?
 
-Until you create one or more namespaces in your app, yes. You can of course have more namespaces in your app. Each can be mapped to a different directory, but they can also be mapped to the same one and you use the different namespace just for separation of concerns (it later allows you to painlessly move files with the same namespace to a different directory or even to different library).
+Until you create additional namespaces (besides the initial one) in your app, yes. You can of course have more namespaces in your app. Each can be mapped to a different directory, but they can also be mapped to the same one and you use the different namespace just for separation of concerns (it later allows you to painlessly move files with the same namespace to a different directory or even to different library).
