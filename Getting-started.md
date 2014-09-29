@@ -4,7 +4,7 @@ Note that **you will not be able to save any code you write** and refreshing the
 
 For more please use the documentation at http://docs.amber-lang.net/ **first**.
 
-For earlier versions of Amber it was possible to download and unzip the amber github repository to set up the web IDE. The libraries used by the web IDE are no longer included so an installation of ``bower`` is necessary which requires the installation of ``npm` and ``nodejs``. http://docs.amber-lang.net/js-glossary.html
+For earlier versions of Amber it was possible to download and unzip the amber github repository to set up the web IDE. The libraries used by the web IDE are no longer included so an installation of ``bower`` is necessary which requires the installation of ``npm`` and ``nodejs``. http://docs.amber-lang.net/js-glossary.html
 
 The old version [[Getting started -- version 0.11 and earlier]] might still contain some information not easily available elsewhere.
  
