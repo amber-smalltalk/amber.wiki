@@ -10,7 +10,8 @@ It would be nice if someone took this up, I try to outline the main items here:
 --------------------
 
 - ``index.html`` with:
-      
+
+```
     <head>
       <script src="path_to_amber/support/requirejs/require.min.js"></script>
       <script src="path_to_amber/support/amber.js"></script>
@@ -30,6 +31,7 @@ It would be nice if someone took this up, I try to outline the main items here:
       // if code outside needs to call smalltalk, it must be
       // require('amber/helpers').globals.SomeClass._aMethod();
       </body>
+```
 
 - ``src`` directory (or ``js``/``st`` directory if older) with Amber Smalltalk app code
 - libraries in ``bower_components`` (or custom layout)
@@ -44,6 +46,7 @@ It would be nice if someone took this up, I try to outline the main items here:
 
 - ``index.html`` with:
 
+```
       <head>
       <script src="the.js"></script>
       </head>
@@ -57,6 +60,7 @@ It would be nice if someone took this up, I try to outline the main items here:
       // if code outside needs to call smalltalk, it must be
       // require('amber/helpers').globals.SomeClass._aMethod();
       </body>
+```
 
 - ``src`` directory with Amber Smalltalk app code
 - ``devel.js`` and ``deploy.js`` files with sets of packages to load
