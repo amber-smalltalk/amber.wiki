@@ -97,7 +97,7 @@ As can be derived from differences above, migration steps involve:
 
 ----
 
-There is a problem with lists. Hopefully the future will bring a solution where there will only be one list, not three copies 
+There is a two-space problem with listing packages to config files. Hopefully the future will bring a solution where there will only be one place to list, not three ones 
 
 - devel.js / deploy.js 
 - Gruntfile compile task
