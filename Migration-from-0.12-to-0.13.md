@@ -12,25 +12,25 @@ It would be nice if someone took this up, I try to outline the main items here:
 - ``index.html`` with:
 
 ```
-    <head>
-      <script src="path_to_amber/support/requirejs/require.min.js"></script>
-      <script src="path_to_amber/support/amber.js"></script>
-      </head>
-      <body>
-      <script>
-        require.config({paths: {
-          /* project mappings */
-          /* library mappings */
-        });
-        require(["amber/devel|deploy" /*, packages */, function(smalltalk){
-          smalltalk.initialize({/*options*/});
-          smalltalk.globals.SomeClass._someStartMethod();
-          // if older, previous line may lack .globalsk
-        });
-      </script>
-      // if code outside needs to call smalltalk, it must be
-      // require('amber/helpers').globals.SomeClass._aMethod();
-      </body>
+<head>
+  <script src="path_to_amber/support/requirejs/require.min.js"></script>
+  <script src="path_to_amber/support/amber.js"></script>
+</head>
+<body>
+  <script>
+    require.config({paths: {
+      /* project mappings */
+      /* library mappings */
+    });
+    require(["amber/devel|deploy" /*, packages */, function(smalltalk){
+      smalltalk.initialize({/*options*/});
+      smalltalk.globals.SomeClass._someStartMethod();
+      // if older, previous line may lack .globalsk
+     });
+  </script>
+  // if code outside needs to call smalltalk, it must be
+  // require('amber/helpers').globals.SomeClass._aMethod();
+</body>
 ```
 
 - ``src`` directory (or ``js``/``st`` directory if older) with Amber Smalltalk app code
