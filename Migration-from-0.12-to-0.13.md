@@ -97,4 +97,8 @@ As can be derived from differences above, migration steps involve:
 
 ----
 
-I know there's two space problem here. Hopefully future brings a solution where there will only be one place to list, not three copies (devel/deploy.js + Gruntfile compile task + Gruntfile test task).
+There is a problem with lists. Hopefully the future will bring a solution where there will only be one list, not three copies 
+
+- devel/deploy.js 
+- Gruntfile compile task
+- Gruntfile test task
