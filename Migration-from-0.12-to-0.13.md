@@ -92,7 +92,7 @@ As can be derived from differences above, migration steps involve:
    - when new test package added, update devel.js (not index.html) and Gruntfile.js (to include it in compilation and testing)*
    - when new external library added, add its mapping as libdir.amd.json (not into index.html; libdir being name of directory when lib was installed), add it to deploy.js or devel.js (where it belongs), and rerun 'grunt devel' (to regenerate config.js and the.js).
 
- - When developing a library, not an app, there is no need to have two sets and deploy / devel modes, as one is _always_ in devel mode with library (only app then includes it then minifies it into the app all-in-one file). So the above things may be simplifies by having just one load set.
+ - When developing a library, not an app, there is technically no need to have two sets and deploy / devel modes, as one is always in devel mode with library. OTOH, you can have very simple app there that includes the lib, that way you can test how it behaves when deployed in an app.
  - Also, when developing library, it is crucial to select good namespace to be present in local.amd.json, as client of the library will automatically get mappings in library's local.amd.json integrated in their apps.
 
 ----
