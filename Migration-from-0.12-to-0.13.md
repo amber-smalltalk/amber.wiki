@@ -47,19 +47,19 @@ It would be nice if someone took this up, I try to outline the main items here:
 - ``index.html`` with:
 
 ```
-      <head>
-      <script src="the.js"></script>
-      </head>
-      <body>
-      <script>
-        require(["app", function(amber){
-          amber.initialize({/*options*/});
-          amber.globals.SomeClass._someStartMethod();
-        });
-      </script>
-      // if code outside needs to call smalltalk, it must be
-      // require('amber/helpers').globals.SomeClass._aMethod();
-      </body>
+<head>
+  <script src="the.js"></script>
+</head>
+<body>
+  <script>
+    require(["app", function(amber){
+      amber.initialize({/*options*/});
+      amber.globals.SomeClass._someStartMethod();
+    });
+  </script>
+  // if code outside needs to call smalltalk, it must be
+  // require('amber/helpers').globals.SomeClass._aMethod();
+</body>
 ```
 
 - ``src`` directory with Amber Smalltalk app code
