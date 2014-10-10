@@ -63,7 +63,8 @@ src directory with app code
 - ``the.js`` file with generated loader code (just loader in devel mode, whole app packaged in one file in deploy mode)
 - ``local.amd.json`` file with project mappings
 - ``foolib.amd.json`` files with library mappings (per library folder)
-- libraries in bower_components (or custom layout) tooling support libs in node_modules, only needed for development
+- libraries in ``bower_components`` (or custom layout)
+- tooling support libs in ``node_modules``, only needed for development
 
 Gruntfile.js with tasks for:
 
@@ -94,4 +95,6 @@ As can be derived from differences above, migration steps involve:
  - When developing a library, not an app, there is no need to have two sets and deploy / devel modes, as one is _always_ in devel mode with library (only app then includes it then minifies it into the app all-in-one file). So the above things may be simplifies by having just one load set.
  - Also, when developing library, it is crucial to select good namespace to be present in local.amd.json, as client of the library will automatically get mappings in library's local.amd.json integrated in their apps.
 
-* I know there's two space problem here. Hopefully future brings a solution where there will only be one list, not three.
+----
+
+I know there's two space problem here. Hopefully future brings a solution where there will only be one place to list, not three copies (devel/deploy.js + Gruntfile compile task + Gruntfile test task).
