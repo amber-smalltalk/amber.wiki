@@ -107,3 +107,7 @@ There is a two-space problem with listing packages to config files. Hopefully th
 - devel.js / deploy.js 
 - Gruntfile compile task
 - Gruntfile test task
+
+----
+
+More information on ``config.js`` and ``local.amd.json`` see [[Amber-config]]
