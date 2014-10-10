@@ -7,7 +7,7 @@ The migration guide between 0.12 and 0.13 must be written.
 It would be nice if someone took this up, I try to outline the main items here:
 
 0.12 project layout
-----
+--------------------
 
 index.html with:
       
@@ -37,8 +37,14 @@ tooling (if used) support libs in node_modules, only needed for development
 
 Gruntfile.js may be missing, if present, if just contains tasks to recompile / test, written by hand.
 
+
+
+
 0.13 default (`amber init`-created) project layout
-----
+--------------------------------------------------
+
+
+Content of project directory:
 
 index.html with:
 
@@ -56,22 +62,21 @@ index.html with:
       // require('amber/helpers').globals.SomeClass._aMethod();
       </body>
 
-src directory with app code
-
+- ``src`` directory with Amber Smalltalk app code
 - ``devel.js`` and ``deploy.js`` files with sets of packages to load
 - ``config.js`` file with generated amd mappings
-- ``the.js`` file with generated loader code (just loader in devel mode, whole app packaged in one file in deploy mode)
+- ``the.js`` file with generated loader code
+    - just loader in devel mode, 
+    - whole app packaged in one file in deploy mode
 - ``local.amd.json`` file with project mappings
 - ``foolib.amd.json`` files with library mappings (per library folder)
 - libraries in ``bower_components`` (or custom layout)
 - tooling support libs in ``node_modules``, only needed for development
-
-Gruntfile.js with tasks for:
-
-- recompilation
-- running tests
-- computing amd config from *.amd.json (regenerates config.js)
-- switching between devel / deploy mode (regenerates config.js, then the.js)
+- ``Gruntfile.js`` with tasks for:
+    - recompilation
+    - running tests
+    - computing amd config from *.amd.json (regenerates config.js)
+    - switching between devel / deploy mode (regenerates config.js, then the.js)
 
 
 Migration process
