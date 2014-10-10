@@ -21,7 +21,7 @@ It would be nice if someone took this up, I try to outline the main items here:
     require.config({paths: {
       /* project mappings */
       /* library mappings */
-    });
+    }});
     require(["amber/devel|deploy" /*, packages */, function(smalltalk){
       smalltalk.initialize({/*options*/});
       smalltalk.globals.SomeClass._someStartMethod();
