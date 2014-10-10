@@ -9,7 +9,7 @@ It would be nice if someone took this up, I try to outline the main items here:
 0.12 project layout
 --------------------
 
-index.html with:
+- ``index.html`` with:
       
     <head>
       <script src="path_to_amber/support/requirejs/require.min.js"></script>
@@ -31,22 +31,18 @@ index.html with:
       // require('amber/helpers').globals.SomeClass._aMethod();
       </body>
 
-src directory (or js/st directory if older) with app code
-libraries in bower_components (or custom layout)
-tooling (if used) support libs in node_modules, only needed for development
-
-Gruntfile.js may be missing, if present, if just contains tasks to recompile / test, written by hand.
-
-
+- ``src`` directory (or ``js``/``st`` directory if older) with Amber Smalltalk app code
+- libraries in ``bower_components`` (or custom layout)
+- tooling support libs in ``node_modules``, only needed for development
+- ``Gruntfile.js`` (may be missing) with hand-written tasks for:
+    - recompilation
+    - running tests
 
 
 0.13 default (`amber init`-created) project layout
 --------------------------------------------------
 
-
-Content of project directory:
-
-index.html with:
+- ``index.html`` with:
 
       <head>
       <script src="the.js"></script>
