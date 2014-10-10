@@ -41,39 +41,37 @@ Gruntfile.js may be missing, if present, if just contains tasks to recompile / t
 ----
 
 index.html with:
-  <head>
-  <script src="the.js"></script>
-  </head>
-  <body>
-  <script>
-    require(["app", function(amber){
-      amber.initialize({/*options*/});
-      amber.globals.SomeClass._someStartMethod();
-    });
-  </script>
-  // if code outside needs to call smalltalk, it must be
-  // require('amber/helpers').globals.SomeClass._aMethod();
-  </body>
+
+      <head>
+      <script src="the.js"></script>
+      </head>
+      <body>
+      <script>
+        require(["app", function(amber){
+          amber.initialize({/*options*/});
+          amber.globals.SomeClass._someStartMethod();
+        });
+      </script>
+      // if code outside needs to call smalltalk, it must be
+      // require('amber/helpers').globals.SomeClass._aMethod();
+      </body>
 
 src directory with app code
 
-devel.js and deploy.js files with sets of packages to load
-
-config.js file with generated amd mappings
-the.js file with generated loader code (just loader in devel mode, whole app packaged in one file in deploy mode)
-
-local.amd.json file with project mappings
-
-foolib.amd.json files with library mappings (per library folder)
-
-libraries in bower_components (or custom layout)
-tooling support libs in node_modules, only needed for development
+- ``devel.js`` and ``deploy.js`` files with sets of packages to load
+- ``config.js`` file with generated amd mappings
+- ``the.js`` file with generated loader code (just loader in devel mode, whole app packaged in one file in deploy mode)
+- ``local.amd.json`` file with project mappings
+- ``foolib.amd.json`` files with library mappings (per library folder)
+- libraries in bower_components (or custom layout) tooling support libs in node_modules, only needed for development
 
 Gruntfile.js with tasks for:
-  - recompilation
-  - running tests
-  - computing amd config from *.amd.json (regenerates config.js)
-  - switching between devel / deploy mode (regenerates config.js, then the.js)
+
+- recompilation
+- running tests
+- computing amd config from *.amd.json (regenerates config.js)
+- switching between devel / deploy mode (regenerates config.js, then the.js)
+
 
 Migration process
 ----
