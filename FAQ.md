@@ -2,7 +2,7 @@
 
 'Latest' often means the 'latest stable'. If this is the case go for
 
-       npm -g install amber-cli
+      npm -g install amber-cli
 
 If you mean really the prereleases, 
 
@@ -13,27 +13,28 @@ should install the last prerelease (but not the stable version even if it is new
 To install the last one be it prerelease or release is not possible in general, you always must include some version specifier (like ``^0.14.0-0`` to include all 0.14 versions in the pack, but 0.15 or 1.0 are then excluded.
 
 
-### How do I add another package in version 0.13?
+### How do I add another package in version 0.13 (legacy IDE)?
 
-- Click on the MyApp class
+- Click on the any class
 - In the code browser pane change the code to
-    ````
-      Object subclass: #SomeDataOfMyApp
-	    instanceVariableNames: ''
-	    package: 'Myapp-Data'
-    ````
+
+```st
+    Object subclass: #SomeNewClass
+        instanceVariableNames: ''
+        package: 'Myapp-NewPackage'
+```
+
 - Click on *Save*
-- **Select** the package *Myapp-Data*
+- **Select** the package *Myapp-NewPackage*
 - Click on *Commit*
-- Stop ``amber serve``
-- edit ``deploy.js`` (NOT ``devel.js``) to include the new package ``'amber-myapp/Myapp-Data'``
-- run ``grunt devel``
-- start ``amber serve``
+- Edit ``deploy.js`` if this is package with production code (or ``devel.js`` if this package contains tests or other non-production code) to include the new package ``'amber-myapp/Myapp-NewPackage'``
+- Run ``grunt devel``
 - Reload localhost:4000
-- **Result** the new package *Myapp-Data* shows up in the browser.
+- The new package *Myapp-Data* shows up in the Browser.
 
-The new ``deploy.js``  file  
+Example of the new ``deploy.js`` file:
 
+```js
     define([
         'amber/deploy',
         // --- packages to be deployed begin here ---
@@ -43,12 +44,14 @@ The new ``deploy.js``  file
     ], function (amber) {
         return amber;
     });
+```
 
 ### I saved and committed a new class but, it fails to show up on browser reload?
 *Note: this question needs to be updated for 0.13*
 
 The quick answer is you have to edit your index.html so that the script section that loads amber can find your files, here is what it should look like:
 
+```html
     <script type="text/javascript">
       require.config({ paths: {
         'com_example_hello': 'js', //mapping compiled .js files
@@ -59,6 +62,7 @@ The quick answer is you have to edit your index.html so that the script section 
         smalltalk.initialize();
       });
     </script>
+```
 
 #### Use your namespace to tell amber where to find your code.
 
@@ -87,20 +91,27 @@ If you wish to extend core Amber classes with extra methods, and commit those ch
 
 You have to use JQuery for doing that:
 
-`html p asJQuery html: '<p>hello world</p>'`
+```st
+html p asJQuery html: '<p>hello world</p>'
+```
 
 ### How can I insert link in the produced html?
 Following the Seaside convention:
-`html p with: [
-		html a
-			href: 'http://www.google.fr';
-			with: 'Google']`
+
+```st
+    html p with: [
+        html a
+            href: 'http://www.google.fr';
+            with: 'Google' ]
+````
 
 ### How can I fire and receive events?
 
 Events are fired and consumed in Amber via the "Announcements" system. To use announcements, first you need an instance of Announcer. There is already a `SystemAnnouncer` for example, which  can be obtained through:
 
-    announcerInstance := SystemAnnouncer current.
+```st
+    announcerInstance := SystemAnnouncer current
+```
 
 You can also create your own single instance of `Announcer` or a subclass of it.
 
@@ -109,19 +120,24 @@ Announcement classes don't necessarily need any methods.
 
 Sending announcements is as easy as:
 
-    announcerInstance announce: AnnouncementClass new.
+```st
+    announcerInstance announce: AnnouncementClass new
+```
 
 For receiving announcements you have to register a callback for the desired announcement class like the following:
 
-    announcerInstance on: AnnouncementClass do: [:announcement | "do something when announcement occurs"].
+```st
+    announcerInstance on: AnnouncementClass do: [:announcement | "do something when announcement occurs"]
+```
 
 ### How can I access Smalltalk instance variables in inline JavaScript?
 
 All Smalltalk instance variables can be accessed as JavaScript properties by adding an `@` sign in front of their name. For example, to access the `counter` variable of class `Counter` you would do the following:
 
+```st
     Counter>>assignTwo
         < self[ "@counter" ] = 2; >
-
+```
 
 ###  I have an error "Commit failed... "
 
