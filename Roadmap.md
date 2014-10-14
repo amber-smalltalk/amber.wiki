@@ -10,16 +10,27 @@ not released yet.
 - SPEC?
 - Remote debugger and IDE? (for example working on top of nodejs)
 
-0.13.0 release
------------- 
-not released yet.
 
-- Helios IDE, release candidate
-- amber-base (npm packages for node.js (and for browser?), bower package for browser)
-- amber-sdk : IDEs and development tools (grunt, cli)
-- create template project feature
-- compiler enhancements
-    - recompile the whole package command
+0.13.1 release
+--------------
+ 
+* Reworked cleaner DNU handling in core.
+* `amber init` fully embraced as the way to create new project.
+* Helios IDE is extracted and is now a project on its own.
+  * It is included as dev-dependency in any new project by default.
+* Movable data out of index.html:
+  * list of production packages in deploy.js;
+  * list of development packages in devel.js;
+  * project amd mappings in local.amd.json;
+  * libraries' amd mappings in lib_directory.amd.json.
+* 'Batteries included' deployment via `grunt deploy`.
+* 0.13.1 because of technical issues w/ 0.13.0 release process.
+
+
+0.12.6 release
+--------------
+
+....
 
 0.12.1 release, 14. November 2013
 ------------
