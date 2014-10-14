@@ -36,4 +36,5 @@ Welcome to the Amber wiki!
 ## Needs to be updated
 
 - [[Writing my first app with AmberOneClick]], tutorial describing the steps from A-Z for "Hello Amber" with AmberOneClick package (needs to be checked)
+- [[How to load Amber]] documentation to loading amber in the browser
 - [[Buzz from the net]], links to various tutorials, articles, projects etc around Amber on the net.
