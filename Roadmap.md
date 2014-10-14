@@ -22,8 +22,8 @@ not released yet.
 - will include simple sample app created by ``init``
 
 
-0.13.1 release
---------------
+0.13.1 release, 10th October 2014
+---------------------------------
  
 * Reworked cleaner DNU handling in core.
 * `amber init` fully embraced as the way to create new project.
@@ -38,8 +38,8 @@ not released yet.
 * 0.13.1 because of technical issues w/ 0.13.0 release process.
 
 
-0.12.6 release
---------------
+0.12.6 release, 1 July 2014
+---------------------------
 
 ....
 
