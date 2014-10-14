@@ -4,7 +4,6 @@ Welcome to the Amber wiki!
 ## Getting started
 - [[Getting Started]], quick info on how to get up and running.
 - [[Tutorials]]
-- [[How to load Amber]] documentation to loading amber in the browser
 - [[FAQ]], collection of frequently asked questions and useful tidbits of information.
 - [[Amber config]], info on `amber config` command, its rationales and related issues.
 - [[Writing my first app]], tutorial describing the steps from A-Z for "Hello Amber".
