@@ -103,3 +103,6 @@ Notes:
   * Alternatively, you can open legacy Browser by slightly longer
 `smalltalk.Browaer._openOn_(smalltalk.AppLogic)` which is compiled version of `Browser openOn: AppLogic`.
 As it suggests, it opens the Browser on the specific class (as opposed to empty one from the example).
+
+
+[Start page](https://github.com/amber-smalltalk/amber/wiki)
