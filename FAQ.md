@@ -1,3 +1,18 @@
+### How do I install the latest Amber version?
+
+'Latest' often means the 'latest stable'. If this is the case go for
+
+       npm -g install amber-cli
+
+If you mean really the last one including the prereleases, 
+
+      npm -g install amber-cli@bleedingedge 
+
+should install the last prerelease. 
+
+To install the last one be it prerelease or release is not possible in general, you always must include some version specifier (like ``^0.14.0-0`` to include all 0.14 versions in the pack, but 0.15 or 1.0 are then excluded.
+
+
 ### How do I add another package in version 0.13?
 
 - Click on the MyApp class
