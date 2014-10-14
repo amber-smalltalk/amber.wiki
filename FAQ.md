@@ -4,11 +4,11 @@
 
        npm -g install amber-cli
 
-If you mean really the last one including the prereleases, 
+If you mean really the prereleases, 
 
       npm -g install amber-cli@bleedingedge 
 
-should install the last prerelease. 
+should install the last prerelease (but not the stable version even if it is newer).
 
 To install the last one be it prerelease or release is not possible in general, you always must include some version specifier (like ``^0.14.0-0`` to include all 0.14 versions in the pack, but 0.15 or 1.0 are then excluded.
 
