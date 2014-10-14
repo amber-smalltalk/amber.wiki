@@ -73,5 +73,6 @@ From there, you can create new Smalltalk classes and messages to build up your a
 
 ### Navigation
 
-- [[Deploying Amber]]
+- [[The-counter-example]] page explains how to write a counter
+- [[Deploying Amber]] page explains how to generate a JavaScript deployment file which contains all code
 - [Start page](https://github.com/amber-smalltalk/amber/wiki)
