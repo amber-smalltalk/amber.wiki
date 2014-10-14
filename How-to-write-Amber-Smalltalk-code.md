@@ -1,8 +1,11 @@
-###Writing the Amber Smalltalk code
+Assuming you have an inital project which you have got by executing
 
-Let’s get to writing some Amber Smalltalk code:
+    amber init
 
-1. Click the button to open the _class browser_. 
+
+Let’s write some Amber Smalltalk code:
+
+1. Click the button to open the _class browser_ (legacy version, there is a newer browser called **Helios**). 
 2. Take a look at the class browser’s _code source_ section. It should contain a _class manifest_ that looks something like this:<br />
 ![screen shot 2013-12-08 at 1 49 07 am](https://f.cloud.github.com/assets/325/1699915/5ed80914-5fd5-11e3-8718-d4ca8bb5435f.png)
 2. Change the _name_ of the class to `Hello` and its _package_ to `HelloApp`. It should now look like this:<br />
