@@ -27,3 +27,6 @@ With
     grunt develop
 
 you switch back to development mode. You get a short version of ``the.js``
+
+
+[Start page](https://github.com/amber-smalltalk/amber/wiki)
