@@ -1,3 +1,6 @@
+https://github.com/amber-smalltalk/amber/releases
+
+
 1.0 release
 -----------
 not released yet.
