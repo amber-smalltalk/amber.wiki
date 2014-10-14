@@ -18,6 +18,7 @@ not released yet.
 -------------
 
 - planned for end of 2014
+- breaking change: removal of most, if not all, deprecations
 - will include simple sample app created by ``init``
 
 
