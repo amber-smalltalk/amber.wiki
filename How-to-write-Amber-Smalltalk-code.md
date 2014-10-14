@@ -69,3 +69,9 @@ require(['amber/devel', 'com_example_hello/HelloApp'], function (smalltalk) {
 ```
 
 From there, you can create new Smalltalk classes and messages to build up your app. Enjoy!
+
+
+### Navigation
+
+[[Deploying Amber]]
+[Start page](https://github.com/amber-smalltalk/amber/wiki)
