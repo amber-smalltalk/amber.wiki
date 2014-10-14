@@ -11,6 +11,13 @@ not released yet.
 - Remote debugger and IDE? (for example working on top of nodejs)
 
 
+0.14 release
+-------------
+
+- planned for end of 2014
+- will include simple sample app created by ``init``
+
+
 0.13.1 release
 --------------
  
