@@ -1,3 +1,34 @@
+### How do I add another package in version 0.13?
+
+- Click on the MyApp class
+- In the code browser pane change the code to
+    ````
+      Object subclass: #SomeDataOfMyApp
+	    instanceVariableNames: ''
+	    package: 'Myapp-Data'
+    ````
+- Click on *Save*
+- **Select** the package *Myapp-Data*
+- Click on *Commit*
+- Stop ``amber serve``
+- edit ``deploy.js`` (NOT ``devel.js``) to include the new package ``'amber-myapp/Myapp-Data'``
+- run ``grunt devel``
+- start ``amber serve``
+- Reload localhost:4000
+- **Result** the new package *Myapp-Data* shows up in the browser.
+
+The new ``deploy.js``  file  
+
+    define([
+        'amber/deploy',
+        // --- packages to be deployed begin here ---
+        'amber-myapp/Myapp',
+        'amber-myapp/Myapp-Data'
+        // --- packages to be deployed end here ---
+    ], function (amber) {
+        return amber;
+    });
+
 ### I saved and committed a new class but, it fails to show up on browser reload?
 *Note: this question needs to be updated for 0.13*
 
