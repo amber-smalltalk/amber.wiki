@@ -73,5 +73,5 @@ From there, you can create new Smalltalk classes and messages to build up your a
 
 ### Navigation
 
-[[Deploying Amber]]
-[Start page](https://github.com/amber-smalltalk/amber/wiki)
+- [[Deploying Amber]]
+- [Start page](https://github.com/amber-smalltalk/amber/wiki)
