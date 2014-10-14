@@ -46,6 +46,8 @@ Example of the new ``deploy.js`` file:
     });
 ```
 
+_Note: Helios version should be added here as well._
+
 ### I saved and committed a new class but, it fails to show up on browser reload?
 *Note: this question needs to be updated for 0.13*
 
