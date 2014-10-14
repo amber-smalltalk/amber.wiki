@@ -1,4 +1,5 @@
 ### I saved and committed a new class but, it fails to show up on browser reload?
+*Note: this question needs to be updated for 0.13*
 
 The quick answer is you have to edit your index.html so that the script section that loads amber can find your files, here is what it should look like:
 
