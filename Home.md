@@ -5,11 +5,10 @@ Welcome to the Amber wiki!
 - [[Getting Started]], quick info on how to get up and running.
 - [[Tutorials]]
 - [[FAQ]], collection of frequently asked questions and useful tidbits of information.
-- [[Amber config]], info on `amber config` command, its rationales and related issues.
 - [[Writing my first app]], tutorial describing the steps from A-Z for "Hello Amber".
+- [[Deploying-Amber]]
+- [[Amber config]], info on `amber config` command, its rationales and related issues.
 - [[Amber Cookbook]], a set of recipes for achieving typical results with Amber
-- [[Writing my first app with AmberOneClick]], tutorial describing the steps from A-Z for "Hello Amber" with AmberOneClick package (needs to be checked)
-- [[Buzz from the net]], links to various tutorials, articles, projects etc around Amber on the net.
 - [[Porting code from other Smalltalk dialects]], how to port code from other Smalltalks to Amber.
 - [[From Smalltalk to JavaScript and back]], how to make amber and JavaScript worlds work together.
 - [[Roadmap]], the larger picture of our direction. The concrete "todo"-bullets are instead added as issues in the issue tracker.
@@ -33,3 +32,8 @@ Welcome to the Amber wiki!
 - IOS?
 - Chrome Extension?
 - Windows 8 Metro?
+
+## Needs to be updated
+
+- [[Writing my first app with AmberOneClick]], tutorial describing the steps from A-Z for "Hello Amber" with AmberOneClick package (needs to be checked)
+- [[Buzz from the net]], links to various tutorials, articles, projects etc around Amber on the net.
