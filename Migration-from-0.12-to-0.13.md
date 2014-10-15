@@ -9,6 +9,7 @@ Quick migration for a simple project
     - Rename ``smalltalk`` to ``amber`` in loader callback (shift in convention, not crucial).
     - Add ``.globals`` when accessing smalltalk globals.
 
+_Note: this only works for simple project with single package holding all the production code (and optionally another one for tests). If you create more packages, you must do additional steps involving deploy.js / devel.js and Gruntfile.js files._
 
 
 Detailed description
