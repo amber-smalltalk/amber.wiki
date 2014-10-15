@@ -1,6 +1,6 @@
-Note: With Amber 0.13 release this page is obsolete and left here at the moment for historical purposes.
+Amber is available both through the [node](https://www.npmjs.org/)  and the [bower](http://bower.io/) package managers.
 
-Note 2: This page is not obsolete in a sense that every piece described here still happens to exist in 0.13. The difference is, it is contained in different files (devel.js, deploy.js, *.amd.json). So this page should be just rewritten to shows things in 0.13 way and return the link back to Home page.
+Note: This page is not obsolete in a sense that every piece described here still happens to exist in 0.13 but has been moved to different files (devel.js, deploy.js, *.amd.json). So this page should be just rewritten to shows things in 0.13 way and return the link back to Home page.
 
 
 To load Amber, you should add these `<script>` tags into your page (placement to `head` or at the end of `body` at your own discretion; if you want/need to load `amber.js` or both the first two scripts asynchronously, see Note 2):
