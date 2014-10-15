@@ -1,10 +1,15 @@
-copied from a mail Herby Vojčík, 5th Oct 2014 (needs editing)
+copied from a mail Herby Vojčík, 5th Oct 2014 (needs further editing)
+
+Quick migration for a simple project
+====================================
+
+1. Create a new Amber 0.13 project with ``amber init``
+2. [File in the code](../Filing-in-code-recipe) from the previous version.
 
 
-Hello!
 
-The migration guide between 0.12 and 0.13 must be written.
-It would be nice if someone took this up, I try to outline the main items here:
+Detailed description
+====================
 
 0.12 project layout
 --------------------
