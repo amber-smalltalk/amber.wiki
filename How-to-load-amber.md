@@ -1,6 +1,6 @@
 Amber is available both through the [node](https://www.npmjs.org/)  and the [bower](http://bower.io/) package managers.
 
-Note: This page is not obsolete in the sense that every piece described here still happens to exist in version 0.13 but has been moved to different files (``devel.js``, ``deploy.js``, ``*.amd.json``). So this page needs to be rewritten to shows things in for 0.13 version and return the link back to [[Home]] page.
+Note: This page is not obsolete in the sense that every piece described here still happens to exist in version 0.13 but has been moved to different files (``devel.js``, ``deploy.js``, ``*.amd.json``). So this page needs to be rewritten to show things for 0.13 version and return the link back to [[Home]] page.
 
 
 To load Amber, you should add these `<script>` tags into your page (placement to `head` or at the end of `body` at your own discretion; if you want/need to load `amber.js` or both the first two scripts asynchronously, see Note 2):
