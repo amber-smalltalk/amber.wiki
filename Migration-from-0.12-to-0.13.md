@@ -4,7 +4,7 @@ Quick migration for a simple project
 ====================================
 
 1. Create a new Amber 0.13 project with ``amber init``
-2. [File in the code](https://github.com/amber-smalltalk/amber/wiki/Filing-in-code-recipe) from the previous version.
+2. [[File in the code|Filing-in-code-recipe]] from the previous version.
 3. In ``index.html`` 
     - Rename ``smalltalk`` to ``amber`` in loader callback (shift in convention, not crucial).
     - Add ``.globals`` when accessing smalltalk globals.
