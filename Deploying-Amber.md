@@ -1,11 +1,11 @@
 Amber version 0.13
 ------------------
 
-More info about version 0.13 at 
+The command
 
     amber init
 
-creates creates among a lot of other files a Gruntfile.js (http://gruntjs.com/).
+in version 0.13 creates creates among a number of other files a Gruntfile.js (http://gruntjs.com/).
 
 With
 
