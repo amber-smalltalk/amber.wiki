@@ -1,6 +1,6 @@
-Note: This page needs some further corrections to be ready version 0.13 but is mostly correct.
+Note: This page needs some further corrections to be ready for version 0.13 but is mostly correct.
 
-Assuming you have an inital project which you have got by executing
+It is assumed that you have an initial project which you have got by executing
 
     amber init
 
