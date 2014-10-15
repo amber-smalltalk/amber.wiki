@@ -16,7 +16,7 @@ not released yet.
 0.16 release
 -------------
 
-- planned for end of June 2015
+- planned for end of June 2015 ??
 - ...
 - ...
 - ...
@@ -24,7 +24,7 @@ not released yet.
 
 0.15 release
 -------------
-- planned for end of March 2015
+- planned for end of March 2015 ??
 - enhancements for debugger
 - updated examples 
 
@@ -85,7 +85,7 @@ not released yet.
 - Amber now also uses a CI server https://travis-ci.org/amber-smalltalk/amber
 - Grunt.js based build system updated to version 0.4.x
 
-0.10.0 release
+0.10.0 release, 13 March 2013
 ------------
 
 - New compiler toolchain
@@ -97,7 +97,7 @@ not released yet.
 - Async unit tests
 - Grunt.js base build system instead of Makefiles
 
-0.9 release
+0.9 release, 13 Sept 2011
 -----------
 
 - Parser & compiler
