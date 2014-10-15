@@ -13,6 +13,20 @@ not released yet.
 - SPEC?
 - Remote debugger and IDE? (for example working on top of nodejs)
 
+0.16 release
+-------------
+
+- planned for end of June 2015
+- ...
+- ...
+- ...
+
+
+0.15 release
+-------------
+- planned for end of March 2015
+- enhancements for debugger
+- updated examples 
 
 0.14 release
 -------------
@@ -20,6 +34,7 @@ not released yet.
 - planned for end of 2014
 - breaking change: removal of most, if not all, deprecations
 - will include simple sample app created by ``init``
+- updated documentation
 
 
 0.13.1 release, 10th October 2014
