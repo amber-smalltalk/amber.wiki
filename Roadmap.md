@@ -13,26 +13,26 @@ not released yet.
 - SPEC?
 - Remote debugger and IDE? (for example working on top of nodejs)
 
-0.16 release
+0.14++ release (increased right part of version according to semver)
 -------------
 
-- planned for end of June 2015 ??
+- estimated around end of June 2015
 - ...
 - ...
 - ...
 
 
-0.15 release
+0.14+ release (increased right part of version according to semver)
 -------------
-- planned for end of March 2015 ??
+- estimated around end of March 2015
 - enhancements for debugger
-- updated examples 
 
 0.14 release
 -------------
 
 - planned for end of 2014
 - breaking change: removal of most, if not all, deprecations
+- **important:** updated examples [moved from above, they were not up to date for long; and 0.14 will not bring big changes, it will be 0.13-compatible sans deprecations -- @herby] 
 - will include simple sample app created by ``init``
 - updated documentation
 
