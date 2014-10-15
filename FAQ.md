@@ -15,7 +15,7 @@ To install the last one be it prerelease or release is not possible in general, 
 
 ### How do I add another package in version 0.13 (legacy IDE)?
 
-- Click on the any class
+- Click on any class
 - In the code browser pane change the code to
 
 ```st
@@ -30,7 +30,7 @@ To install the last one be it prerelease or release is not possible in general, 
 - Edit ``deploy.js`` if this is package with production code (or ``devel.js`` if this package contains tests or other non-production code) to include the new package ``'amber-myapp/Myapp-NewPackage'``
 - Run ``grunt devel``
 - Reload localhost:4000
-- The new package *Myapp-Data* shows up in the Browser.
+- The new package *Myapp-NewPackage* shows up in the Browser.
 
 Example of the new ``deploy.js`` file:
 
