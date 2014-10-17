@@ -1,6 +1,6 @@
 # List of deprecated stuff
 
-### amber.Global
+### amber.GlobalFoo
 
 One can still access a smalltalk global Foo with `amber.Foo` in loader callback. The right way is to use `amber.globals.Foo`.
 
