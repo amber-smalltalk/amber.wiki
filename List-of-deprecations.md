@@ -45,7 +45,7 @@ _This will likely not be removed in 0.14._
 
 ### html: script src="amber_path/support/require.min.js"
 
-Include requirejs and project dependency via bower or npm.
+Include requirejs as project dependency via bower / npm / ... .
 
 ## Smalltalk deprecations
 
