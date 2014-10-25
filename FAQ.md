@@ -10,7 +10,7 @@ If you mean really the prereleases,
 
 should install the last prerelease (but not the stable version even if it is newer).
 
-To install the last one be it prerelease or release is not possible in general, you always must include some version specifier (like ``^0.14.0-0`` to include all 0.14 versions in the pack, but 0.15 or 1.0 are then excluded.
+Use `npm info amber-cli` to find out which version is latest and which one is bleedingedge, if you are unsure.
 
 
 ### How do I add another package in version 0.13 (legacy IDE)?
