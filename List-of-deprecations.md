@@ -1,42 +1,45 @@
 # List of deprecated stuff
 
+`[x]` is used to mark those that are already present in `deprecations-off` branch.
+
 ## Non-smalltalk deprecations
 
 ### loader callback: amber.GlobalFoo
 
-Use `amber.globals.GlobalFoo`.
+[x] Use `amber.globals.GlobalFoo`.
 
-### loader callback: amber.defaultAmdNamespace = "foo"; amber.initialize();
+### loader callback: amber.defaultAmdNamespace = "foo"; amber.initialize(); [x]
 
-Use `amber.initialize({"transport.defaultAmdNamespace": "foo"});`.
+[x] Use `amber.initialize({"transport.defaultAmdNamespace": "foo"});`.
 
-### loader callback: amber.smalltalk / amber.vm
+### loader callback: amber.smalltalk / amber.vm [x]
 
-Use `amber.core`.
+[x] Use `amber.core`.
 
 ### core api: .method({..., category: "foo", ...})
 
-Use `.method({..., protocol: "foo", ...})`.
+[x] Use `.method({..., protocol: "foo", ...})`.
 
 ### core api: .selector(...)
 
-Use `.st2js(...)`.
+[x] Use `.st2js(...)`.
 
 ### core api: .convertSelector(...)
 
-Use `.js2st(...)`.
+[x] Use `.js2st(...)`.
 
 ### core export: .vm
 
-Use `.api`.
+[x] Use `.api`.
 
 ### inlinejs: smalltalk / globals / _st
 
-Use `$vm` / `$globals` / `$recv`.
+[x] Use `$vm` / `$globals` / `$recv`.
 
 ### amd: modules "amber_vm/foo"
 
-Use "amber/boot" and use `boot.exportedFoo`.
+[x] Use "amber/boot" and use `boot.exportedFoo`.
+_Note: removed only from amber core. Needs to be removed from amberc code._
 
 ### amd: mapping "namespace/_source" to point to .st storage
 
@@ -45,7 +48,7 @@ _This will likely not be removed in 0.14._
 
 ### html: script src="amber_path/support/require.min.js"
 
-Include requirejs as project dependency via bower / npm / ... .
+[x] Include requirejs as project dependency via bower / npm / ... .
 
 ## Smalltalk deprecations
 
