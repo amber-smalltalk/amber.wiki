@@ -54,39 +54,39 @@ _This will likely not be removed in 0.14._
 
 ### annoucementSubscription block
 
-Use `announcementSubscription valuable`.
+[x] Use `announcementSubscription valuable`.
 
 ### annoucementSubscription block: foo
 
-Use `announcementSubscription valuable: foo`.
+[x] Use `announcementSubscription valuable: foo`.
 
 ### aCollection contains: [ :each | ... ]
 
-Use `aCollection anySatisfy: [ :each | ... ]`.
+[x] Use `aCollection anySatisfy: [ :each | ... ]`.
 
 ### aString asSelector
 
-Use `aString asJavaScriptMethodName`
+[x] Use `aString asJavaScriptMethodName`
 
 ### aString asJavascriptSelector
 
-Use `aString asJavaScriptPropertyName`
+[x] Use `aString asJavaScriptPropertyName`
 
 ### Smalltalk at: / at:ifAbsent: / at:put:
 
-Use `Smalltalk globals at:` etc.
+[x] Use `Smalltalk globals at:` etc.
 
 ### Smalltalk current
 
-Use `Smalltalk`.
+[x] Use `Smalltalk`.
 
 ### Smalltalk vm
 
-Use `Smalltalk core`.
+[x] Use `Smalltalk core`.
 
 ### Smalltalk createPackage: 'Foo' properties: bar
 
-Use `Smalltalk createPackage: 'Foo'`. No way to set properties.
+[x] Use `Smalltalk createPackage: 'Foo'`. No way to set properties.
 
 ### SmalltalkImage current
 
@@ -95,11 +95,11 @@ _This will likely not be removed in 0.14._
 
 ### aMethodContext temps
 
-Use `aMethodContext locals`.
+[x] Use `aMethodContext locals`.
 
 ### self try: [ code ] catch: [ handler ]
 
-Use `[code] tryCatch: [ handler ]`.
+[x] Use `[code] tryCatch: [ handler ]`.
 
 ----
 This list is work in progress. Add a deprecation which is still missing in it.
