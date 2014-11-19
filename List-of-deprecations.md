@@ -91,6 +91,7 @@ Use `Smalltalk createPackage: 'Foo'`. No way to set properties.
 ### SmalltalkImage current
 
 Use `Smalltalk`.
+_This will likely not be removed in 0.14._
 
 ### aMethodContext temps
 
