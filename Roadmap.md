@@ -35,7 +35,7 @@ not released yet.
 - **important:** updated examples [moved from above, they were not up to date for long; and 0.14 will not bring big changes, it will be 0.13-compatible sans deprecations -- @herby] 
 - will include simple sample app created by ``init``
 - updated documentation
-- compatibility with IE8 by using jquery 1.x ``bower install "jquery#^1"``
+- re-establish IE8 compatibility (jquery 1.x ``bower install "jquery#^1"``)
 
 0.13.1 release, 10th October 2014
 ---------------------------------
