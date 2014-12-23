@@ -171,3 +171,19 @@ Multi parameter functions are then mapped like:
     aQuery sampleFunc: a and: b and: c.
 
 The ``and:`` can be whatever. The only thing that matters is the first part of the keyword selector which has to match the function name.
+
+
+### What is the receiver object for a global function?
+
+
+What would the receiver be in the case of a global JavaScript function like this?
+
+    btoa(aValue)
+
+Answer in Amber Smalltalk:
+
+     btoa value: aValue
+
+more see https://github.com/amber-smalltalk/amber/wiki/From-smalltalk-to-javascript-and-back
+
+
