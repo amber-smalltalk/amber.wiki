@@ -182,7 +182,7 @@ What would the receiver be in the case of a global JavaScript function like this
 
 Answer in Amber Smalltalk:
 
-     window btoa value: aValue
+     btoa value: aValue
 
 more see https://github.com/amber-smalltalk/amber/wiki/From-smalltalk-to-javascript-and-back
 
