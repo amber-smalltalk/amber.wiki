@@ -39,7 +39,6 @@
 ### amd: modules "amber_vm/foo"
 
 [x] Use "amber/boot" and use `boot.exportedFoo`.
-_Note: removed only from amber core. Needs to be removed from amberc code._
 
 ### amd: mapping "namespace/_source" to point to .st storage
 
