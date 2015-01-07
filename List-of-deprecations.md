@@ -34,7 +34,7 @@
 
 ### inlinejs: smalltalk / globals / _st
 
-[x] Use `$vm` / `$globals` / `$recv`.
+[x] Use `$core` / `$globals` / `$recv`.
 
 ### amd: modules "amber_vm/foo"
 
