@@ -8,7 +8,7 @@
 
 [x] Use `amber.globals.GlobalFoo`.
 
-### loader callback: amber.defaultAmdNamespace = "foo"; amber.initialize(); [x]
+### loader callback: amber.defaultAmdNamespace = "foo"; amber.initialize();
 
 [x] Use `amber.initialize({"transport.defaultAmdNamespace": "foo"});`.
 
