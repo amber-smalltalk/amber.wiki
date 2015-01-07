@@ -14,8 +14,9 @@ Welcome to the Amber wiki!
 - [[Roadmap]], the larger picture of our direction. The concrete "todo"-bullets are instead added as issues in the issue tracker.
 
 ## Migration
-- Migration from [Amber 0.11 to 0.12](Migration-from-0.11-to-0.12)
-- Migration from [Amber 0.12 to 0.13](Migration-from-0.12-to-0.13)
+- Migration from [[Amber 0.11 to 0.12|Migration from 0.11 to 0.12]]
+- Migration from [[Amber 0.12 to 0.13|Migration from 0.12 to 0.13]]
+- Migration from [[Amber 0.13 to 0.14|Migration from 0.13 to 0.14]]
 
 ## Contributors
 - Please read the [[Coding Conventions]] and the [[Contributions]] page.
