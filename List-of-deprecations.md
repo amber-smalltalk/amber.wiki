@@ -1,6 +1,6 @@
 # List of deprecated stuff
 
-`[x]` is used to mark those that are already present in `deprecations-off` branch.
+`[x]` is used to mark those that were removed in 0.14 version.
 
 ## Non-smalltalk deprecations
 
