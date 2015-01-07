@@ -22,6 +22,7 @@ Welcome to the Amber wiki!
 - Understand [[Amber Code Relationships]] from a diagram.
 
 ## Misc
+- News about Smalltalk - [planet Smalltalk](http://planet.smalltalk.org/)
 - [[Mindmap on Amber World Domination]], on how to make Amber a success :). Food for thoughts, created at ESUG 2011.
 - [[Contributions]] ideas for practical improvements to Amber, for example to improve the IDE and Debugger, which can be done by (beginning) contributors
 
