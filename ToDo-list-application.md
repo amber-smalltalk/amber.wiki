@@ -1,10 +1,12 @@
 ## Stub of a tutorial
 
-
 There is a ToDo list application done for Amber version 0.12
 
 https://github.com/hhzl/Amber-ToDo-List
 
+This is not a tutorail yet but a page which will contain some notes about the ToDo list application.
+
+Watch out for more details to be added in the upcoming days, hhzl, 7th Jan 2015
 
 ### Rendering of the GUI
 
