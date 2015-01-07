@@ -12,7 +12,7 @@
 
 [x] Use `amber.initialize({"transport.defaultAmdNamespace": "foo"});`.
 
-### loader callback: amber.smalltalk / amber.vm [x]
+### loader callback: amber.smalltalk / amber.vm
 
 [x] Use `amber.core`.
 
