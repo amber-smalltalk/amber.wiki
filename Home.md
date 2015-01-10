@@ -24,6 +24,7 @@ Welcome to the Amber wiki!
 - Understand [[Amber Code Relationships]] from a diagram.
 
 ## Misc
+- [[Building blocks of Amber application (and library)]]
 - [[Amber project being application and library at once]]
 - News about Smalltalk - [planet Smalltalk](http://planet.smalltalk.org/)
 - [[Mindmap on Amber World Domination]], on how to make Amber a success :). Food for thoughts, created at ESUG 2011.
