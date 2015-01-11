@@ -18,7 +18,7 @@ Why is this main building block called _library_? Well, for the default case (us
 
 In the picture above, the base is the Amber project, and the 2x4 blue brick with some small blocks on top of it represents a library. The 2x4 blue brick itself is the payload - the actual code of the library. The small skyblue block with a pin is the list of dependencies - it points to other libraries that should be fetched and put into project (that is, on the board).
 
-**Definition 2**: _Library_ is a bunch of files and/or directories, coming from one source, put into Amber project. A _library_ contains the payload (the code and the resources) and metainformation. Metainformation can provide a list of dependencies, which also also _libraries_.
+**Definition 2**: _Library_ is a bunch of files and/or directories, coming from one source, put into Amber project. A _library_ contains the payload (the code and the resources) and metainformation. Metainformation can provide a list of dependencies, which are also _libraries_.
 
 As was already told, the key point here is composability. You can put many libraries (2x4 blue blocks, some of them with additional small blocks on top of them) to the board. Just as the base of the Lego model is flat, so are libraries residing in an Amber project. For an Amber application, there is just a bunch of blue blocks there with some helper blocks here and there. Neither of the blue blocks is "master" or "slave", in the end they are just there, side-by-side, all pinned on the ground level.
 
@@ -78,7 +78,7 @@ Now we can finally run `grunt devel` and succeed:
 
 Nice! A silo has been built on top of the yellow brick! True, and that silo contains everything that is needed to actually run the libraries, inside `index.html` (on top of yellow brick).
 
-The bottom purple half of the silo is generated into the `config.js` file. It just takes all the purple access keys and pours them into common container. Thus, a keychain to access all of the blue pieces is created (in more implementation point of view, `config.js` is the complete configuration on the RequireJS AMD loader).
+The bottom purple half of the silo is generated into the `config.js` file. It just takes all the purple access keys and pours them into common container. Thus, a keychain to access all of the blue pieces is created (in more implementation point of view, `config.js` is the complete configuration of the RequireJS AMD loader).
 
 The complete silo tower (include the bottom purple part) is then generated in `the.js`: the code that actually allows to run all the code in blue bricks, in one file (`the.js` is the only script loaded directly in `index.html`). The flat green middle part is the proper mapping of the application entry point `'app'`, using information from the green blocks. The upper blue part is anything that enables blue blocks to load and run. In devel mode, it's just the loader that loads those files directly; in deploy mode not just the loader but all the contents of all blue blocks is included so everything is inlined.
 
