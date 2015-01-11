@@ -78,11 +78,13 @@ Now we can finally run `grunt devel` and succeed:
 
 Nice! A silo has been built on top of the yellow brick! True, and that silo contains everything that is needed to actually run the libraries, inside `index.html` (on top of yellow brick).
 
-The bottom purple half of the silo with the green cap is `config.js`. It just takes all the purple access keys and pours them into common container, adding a grain of green salt (proper mapping of `'app'` based on green pieces). Thus, a keychain to access all of the pieces as well as the main entry point ('app') is created.
+The bottom purple half of the silo is generated into the `config.js` file. It just takes all the purple access keys and pours them into common container. Thus, a keychain to access all of the blue pieces is created (in more implementation point of view, `config.js` is the complete configuration on the RequireJS AMD loader).
 
-The top blue part of the silo is `the.js`: the code that actually allows to run all the code in blue bricks. In devel mode, it's just the loader that loads those files directly, in deploy mode all the contents of all blue blocks is put in it. 
+The complete silo tower (include the bottom purple part) is then generated in `the.js`: the code that actually allows to run all the code in blue bricks, in one file (`the.js` is the only script loaded directly in `index.html`). The flat green middle part is the proper mapping of the application entry point `'app'`, using information from the green blocks. The upper blue part is anything that enables blue blocks to load and run. In devel mode, it's just the loader that loads those files directly; in deploy mode not just the loader but all the contents of all blue blocks is included so everything is inlined.
 
-So, after running `grunt deploy`, just take the yellow brick off the board (taking the silo attached to it with it), and you have everything you need to run the deployed app: `index.html` and `the.js` (`config.js` gets blended  into `the.js`, so it is really a silo for all things purple, green and blue that are needed from the yellow one).
+That said, `config.js` is not needed to run the app, as everything is in `the.js`, but `config.js` being overall access keychain to all blue blocks helps external pieces of code to work as well. In particular, when in devel mode, Helios IDE needs it to load correctly.
+
+In deployment mode, after running `grunt deploy`, it suffices to just take the yellow brick off the board (with the silo attached to it), and you have everything you need to run the deployed app: `index.html` and `the.js`.
 
 ## Lessons
 
