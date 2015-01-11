@@ -3,7 +3,7 @@
 In case your project is aimed at modern browsers only, you need no shims are you are fine with simple
 
 ```
-bower install amber --save
+bower install "amber@^0.14.2" --save
 ```
 
 in your project. In case you want your project to load es5-shim and es5-sham, that is, you want to be loadable in older browsers, do this additionally:
