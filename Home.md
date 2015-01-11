@@ -18,6 +18,7 @@ Welcome to the Amber wiki!
 - Migration from [[Amber 0.12 to 0.13|Migration from 0.12 to 0.13]]
 - Migration from [[Amber 0.13 to 0.14.0|Migration from 0.13 to 0.14]]
 - Migration from [[Amber 0.14.0 to 0.14.1|Migration from 0.14.0 to 0.14.1]]
+- Migration from [[Amber 0.14.1 to 0.14.2|Migration from 0.14.1 to 0.14.2]]
 
 ## Contributors
 - Please read the [[Coding Conventions]] and the [[Contributions]] page.
