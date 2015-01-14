@@ -1,4 +1,7 @@
 # amber config
+
+Since version 0.12 there is an ``amber config`` command.
+
 ## Whys, whats and hows of Amber modularization and loading
 
 ### Why `amber config` ?
