@@ -58,4 +58,4 @@ Done, without errors.
  
 ````
 
-see: https://github.com/amber-smalltalk/amber-examples/issues/55
+For another example see https://github.com/hhzl/Amber-snapsvg-demo (Amber version 0.14.1)
