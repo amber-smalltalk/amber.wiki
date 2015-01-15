@@ -158,7 +158,7 @@ more see https://github.com/amber-smalltalk/amber/wiki/From-smalltalk-to-javascr
 1. each library needs its own ``local.amd.json`` file in the root directory of the library.
 2. the path used in ``local.amd.json`` is relative to the library directory. Every single mapping is always resolved from the directory of the library.
 3. the *.amd.json files are used by ``grunt devel`` to construct a ``config.js`` file.
-4. some libraries do not provide a ``local.amd.json``. In that case you have to provide an ``*.amd.json`` file named ``librarydirectoryname.amd.json`` and keep it in the root directory of your project, the project which uses the library.
+4. some libraries do not provide a ``local.amd.json``. In that case you have to provide an ``*.amd.json`` file named ``librarydirectoryname.amd.json`` and keep it in the root directory of your project, the project which uses the library. But the path to be used is still relative to the library directory as it would be in a ``local.amd.json`` file.
 
 Some examples of *.amd.json files
 - https://github.com/herby/amd-config-builder
