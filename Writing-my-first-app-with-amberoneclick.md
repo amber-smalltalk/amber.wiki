@@ -1,3 +1,6 @@
+No longer valid for Amber versions 0.12 and later. 
+
+
 # Pre-requisite
 
 * Pharo is installed and launched
