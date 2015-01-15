@@ -152,3 +152,14 @@ Answer in Amber Smalltalk:
 more see https://github.com/amber-smalltalk/amber/wiki/From-smalltalk-to-javascript-and-back
 
 
+### I am integrating a JavaScript library and I need to add it's *.amd.json file, what should I use as path there?
+
+
+1. each library needs its own ``local.amd.json`` file in the root directory of the library.
+2. the path used in ``local.amd.json`` is relative to the library directory. Every single mapping is always resolved from the directory of the library.
+3. the *.amd.json files are used by ``grunt devel`` to construct a ``config.js`` file.
+4. some libraries do not provide a ``local.amd.json``. In that case you have to provide an ``*.amd.json`` file named ``librarydirectoryname.amd.json`` and keep it in the root directory of your project, the project which uses the library.
+
+Some examples of *.amd.json files
+- https://github.com/herby/amd-config-builder
+- http://stackoverflow.com/questions/27374889/how-to-add-a-non-amber-library-with-bower-for-example-processing-js
