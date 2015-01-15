@@ -2,6 +2,10 @@
 
 Since version 0.12 there is an ``amber config`` command.
 
+Since version 0.13 the command itself is deprecated in favour of
+using the `grunt devel` and `grunt deploy` infrastructure commands,
+both of which include `amber config` functionality.
+
 ## Whys, whats and hows of Amber modularization and loading
 
 ### Why `amber config` ?
