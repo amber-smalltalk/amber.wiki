@@ -12,7 +12,7 @@ not released yet.
 - Stepping debugger
 - Fully commented classes across all Amber codebase
 - New package framework and commit strategies
-- ObjectSpaces?
+- ObjectSpaces, or Environments ?
 - SPEC?
 - Remote debugger and IDE? (for example working on top of nodejs) ?
 
