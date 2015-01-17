@@ -29,18 +29,19 @@ not released yet.
 -------------
 (increased right part of version according to semver)
 - estimated around end of March 2015
-- legacy IDE removed from core (shift to "amber-attic")
 - updated documentation
-- re-establish IE8 compatibility (``bower install amber-compat-ie8 --save``)
-- will include simple sample app created by ``init``
+- package / library / load list management made easier and from within IDE
 - updated and some more amber-examples for 0.14 (using an external library, Amber Form?)
 
 
-0.14.1 release, 9th January 2015
+0.14.2 release, 11th January 2015
 -------------
 
 - breaking change: removal of most, if not all, deprecations
-- **important:** updated examples [moved from above, they were not up to date for long; and 0.14 will not bring big changes, it will be 0.13-compatible sans deprecations -- @herby] 
+- includes simple sample app created by ``init``
+- legacy IDE removed from core (shift to "amber-attic")
+- optional compatibility packs (``bower install amber-compat-es5 --save``, ``bower install amber-compat-ie8 --save``)
+- **important:** updated examples 
 
 
 0.13.1 release, 10th October 2014
