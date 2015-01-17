@@ -32,10 +32,9 @@ not released yet.
 - legacy IDE removed from core (shift to "amber-attic")
 - enhancements for debugger
 
-0.14 release
+0.14.1 release, 9th January 2015
 -------------
 
-- planned for end of 2014
 - breaking change: removal of most, if not all, deprecations
 - **important:** updated examples [moved from above, they were not up to date for long; and 0.14 will not bring big changes, it will be 0.13-compatible sans deprecations -- @herby] 
 - will include simple sample app created by ``init``
