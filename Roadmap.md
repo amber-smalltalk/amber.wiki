@@ -28,6 +28,7 @@ not released yet.
 0.14+ release (increased right part of version according to semver)
 -------------
 - estimated around end of March 2015
+- legacy IDE removed from core (shift to "amber-attic")
 - enhancements for debugger
 
 0.14 release
