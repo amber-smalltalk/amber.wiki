@@ -31,7 +31,7 @@ not released yet.
 - estimated around end of March 2015
 - legacy IDE removed from core (shift to "amber-attic")
 - updated documentation
-- re-establish IE8 compatibility (bower install amber-compat-ie8 --save)
+- re-establish IE8 compatibility (``bower install amber-compat-ie8 --save``)
 - will include simple sample app created by ``init``
 - updated and some more amber-examples for 0.14 (using an external library, Amber Form?)
 
