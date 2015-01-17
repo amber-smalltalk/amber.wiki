@@ -20,7 +20,7 @@ not released yet.
 -------------
 (increased right part of version according to semver)
 - estimated around end of June 2015
-- ...
+- enhancements for debugger
 - ...
 - ...
 
@@ -30,16 +30,18 @@ not released yet.
 (increased right part of version according to semver)
 - estimated around end of March 2015
 - legacy IDE removed from core (shift to "amber-attic")
-- enhancements for debugger
+- updated documentation
+- re-establish IE8 compatibility (jquery 1.x ``bower install "jquery#^1"``)
+- will include simple sample app created by ``init``
+- updated amber-examples for 0.14
+
 
 0.14.1 release, 9th January 2015
 -------------
 
 - breaking change: removal of most, if not all, deprecations
 - **important:** updated examples [moved from above, they were not up to date for long; and 0.14 will not bring big changes, it will be 0.13-compatible sans deprecations -- @herby] 
-- will include simple sample app created by ``init``
-- updated documentation
-- re-establish IE8 compatibility (jquery 1.x ``bower install "jquery#^1"``)
+
 
 0.13.1 release, 10th October 2014
 ---------------------------------
