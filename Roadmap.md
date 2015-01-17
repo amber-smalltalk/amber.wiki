@@ -12,21 +12,22 @@ not released yet.
 - Stepping debugger
 - Fully commented classes across all Amber codebase
 - New package framework and commit strategies
-- ObjectSpaces
+- ObjectSpaces?
 - SPEC?
-- Remote debugger and IDE? (for example working on top of nodejs)
+- Remote debugger and IDE? (for example working on top of nodejs) ?
 
-0.14++ release (increased right part of version according to semver)
+0.14++ release 
 -------------
-
+(increased right part of version according to semver)
 - estimated around end of June 2015
 - ...
 - ...
 - ...
 
 
-0.14+ release (increased right part of version according to semver)
+0.14+ release 
 -------------
+(increased right part of version according to semver)
 - estimated around end of March 2015
 - legacy IDE removed from core (shift to "amber-attic")
 - enhancements for debugger
