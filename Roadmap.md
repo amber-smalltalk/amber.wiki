@@ -34,7 +34,7 @@ not released yet.
 - updated and some more amber-examples for 0.14 (using an external library, Amber Form?)
 
 
-0.14.2 release, 11th January 2015
+0.14.2 release, 11 January 2015
 -------------
 
 - breaking change: removal of most, if not all, deprecations
@@ -44,7 +44,7 @@ not released yet.
 - **important:** updated examples 
 
 
-0.13.1 release, 10th October 2014
+0.13.1 release, 10 October 2014
 ---------------------------------
  
 * Reworked cleaner DNU handling in core.
@@ -65,12 +65,12 @@ not released yet.
 
 ....
 
-0.12.1 release, 14. November 2013
+0.12.1 release, 14 November 2013
 ------------
 
 - fix an issue in Helios which prevents class definitions from being compiled
 
-0.12.0 release, 12. November 2013
+0.12.0 release, 12 November 2013
 ------------
 
 - Helios IDE, beta version
@@ -104,7 +104,7 @@ not released yet.
 - Async unit tests
 - Grunt.js base build system instead of Makefiles
 
-0.9 release, 13 Sept 2011
+0.9 release, 13 September 2011
 -----------
 
 - Parser & compiler
