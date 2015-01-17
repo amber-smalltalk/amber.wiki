@@ -33,7 +33,7 @@ not released yet.
 - updated documentation
 - re-establish IE8 compatibility (jquery 1.x ``bower install "jquery#^1"``)
 - will include simple sample app created by ``init``
-- updated amber-examples for 0.14
+- updated and some more amber-examples for 0.14 (using an external library, Amber Form?)
 
 
 0.14.1 release, 9th January 2015
