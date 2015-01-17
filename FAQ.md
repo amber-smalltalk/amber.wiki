@@ -163,3 +163,10 @@ more see https://github.com/amber-smalltalk/amber/wiki/From-smalltalk-to-javascr
 Some examples of *.amd.json files
 - https://github.com/herby/amd-config-builder
 - http://stackoverflow.com/questions/27374889/how-to-add-a-non-amber-library-with-bower-for-example-processing-js
+
+
+### Why should I not refer to .min files in *.amd.json files?
+
+`.min.js` files are already minified, thus not readable / debuggable. But you develop an app (or lib), and during development (set by `grunt devel`) it is much better to have all files in non-minified human-readable form. Once you want to deploy an app, you do `grunt deploy` which minifies every file your app uses, including libraries. So, in deployed form, you don't lose the minifier advantage.
+
+Source: [47](https://github.com/amber-smalltalk/amber-documentation/issues/47)
