@@ -1,11 +1,14 @@
 https://github.com/amber-smalltalk/amber/releases
 
+Nicolas Petton -- Towards Amber 1.0
+http://esug.org/data/ESUG2013/5-Fri/01-Amber/#/home
+
 
 1.0 release
 -----------
 not released yet.
 
-- New IDE (Helios)
+- Complete new IDE (Helios)
 - Stepping debugger
 - Fully commented classes across all Amber codebase
 - New package framework and commit strategies
