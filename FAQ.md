@@ -12,6 +12,17 @@ should install the last prerelease (but not the stable version even if it is new
 
 Use `npm info amber-cli` to find out which version is latest and which one is bleedingedge, if you are unsure.
 
+### What version is the amber website running?
+
+
+1.    Open IDE at http://amber-lang.net/
+
+2.    Navigate to packages Kernel-Infrastructure
+
+3.    Have a look at   ``SmalltalkImage version``
+
+Source: [#51](https://github.com/amber-smalltalk/amber-documentation/issues/51)
+
 
 ### How do I add another package in version 0.13 (legacy IDE)?
 
@@ -170,3 +181,5 @@ Some examples of *.amd.json files
 `.min.js` files are already minified, thus not readable / debuggable. But you develop an app (or lib), and during development (set by `grunt devel`) it is much better to have all files in non-minified human-readable form. Once you want to deploy an app, you do `grunt deploy` which minifies every file your app uses, including libraries. So, in deployed form, you don't lose the minifier advantage.
 
 Source: [47](https://github.com/amber-smalltalk/amber-documentation/issues/47)
+
+
