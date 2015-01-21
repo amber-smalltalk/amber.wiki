@@ -1,29 +1,3 @@
-### How do I install the latest Amber version?
-
-'Latest' often means the 'latest stable'. If this is the case go for
-
-      npm -g install amber-cli
-
-If you mean really the prereleases, 
-
-      npm -g install amber-cli@bleedingedge 
-
-should install the last prerelease (but not the stable version even if it is newer).
-
-Use `npm info amber-cli` to find out which version is latest and which one is bleedingedge, if you are unsure.
-
-### What version is the amber website running?
-
-
-1.    Open IDE at http://amber-lang.net/
-
-2.    Navigate to packages Kernel-Infrastructure
-
-3.    Have a look at   ``SmalltalkImage version``
-
-Source: [#51](https://github.com/amber-smalltalk/amber-documentation/issues/51)
-
-
 ### How do I add another package in version 0.13 (legacy IDE)?
 
 - Click on any class
