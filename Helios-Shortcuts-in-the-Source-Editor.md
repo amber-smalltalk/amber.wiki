@@ -1,5 +1,4 @@
-´´´
-pcKeyMap
+    pcKeyMap
 	^ #{
 		'Alt-Left' -> 		'goLineStart'. 
 		'Alt-Right' -> 		'goLineEnd'.
