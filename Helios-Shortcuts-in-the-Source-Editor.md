@@ -27,8 +27,7 @@
 		'Shift-Ctrl-R' -> 	'replaceAll'.
 		'Shift-Ctrl-Z' -> 	'redo'. 
 		'fallthrough' -> 	#('basic')
-}
-´´´
+    }
 They do not all work properly but are useful to know still.
 
 These are the PC keys, Mac Keys with Cmd.
