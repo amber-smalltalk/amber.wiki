@@ -25,5 +25,12 @@ With
 
 you switch back to development mode. You get a short version of ``the.js``
 
+Attention, js, css, and images are inlined in the js but not webfonts.
+Those must be copied over to the deployment.
+You must deploy them to identical path.
+You can search the.js in case you need to see where the.js will look.
+
+This actually happens when using fontawesome.
+
 
 [Start page](https://github.com/amber-smalltalk/amber/wiki)
