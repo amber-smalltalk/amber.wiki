@@ -10,8 +10,10 @@ With 27 commits done by 2 contributors since 0.14.2, this release brings several
 Commits: https://github.com/amber-smalltalk/amber/compare/0.14.2...0.14.3
 Issues: https://github.com/amber-smalltalk/amber/issues?q=milestone%3A0.14.3+is%3Aclosed
 
+From the previous 0.13.1 release, this makes it 143 commits by 4 contributors. And even more issues closed.
 
-Highlights:
+
+Highlights of 0.14.3 vs 0.14.2:
 
 * Package can specify external dependencies and import them as package-global vars. This allows for less fuss with dependencies in deploy.js and devel.js
 
@@ -43,6 +45,18 @@ API changes:
   + importsString
 
 ```
+
+Other highlights from 0.13.1 up to 0.14.2 are:
+
+* Slimmed core - es5-shim and IE8 compatibilty tweaks in amber-compat-* repos.
+* Slimmed core - legacy IDE, Examples and Benchfib in own repo.
+* Smalltalk optOut: used instead allowJavaScriptCalls to make jQuery work.
+* Removed deprecated stuff and backward compatibility support code.
+* You can wrap any object using #asJQuery.
+* CodeMirror upgrade for Amber and Helios.
+* Cleaned of all (as far as findable) uses of deprecated code.
+* Recompile using `grunt` in Windows now does not add cr characters.
+
 
 We would like to thank the contributors who made this release possible.
 
