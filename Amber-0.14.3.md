@@ -5,7 +5,7 @@ Hi!
 We are happy to announce the release of Amber 0.14.3.
 The team has once again been busy improving Amber to make it rock more than ever!
 
-With 27 commits done by 2 contributors, this release brings several important improvements as well as the usual bug fixes (9 total).
+With 27 commits done by 2 contributors since 0.14.2, this release brings several important improvements as well as the usual bug fixes (9 total).
 
 Commits: https://github.com/amber-smalltalk/amber/compare/0.14.2...0.14.3
 Issues: https://github.com/amber-smalltalk/amber/issues?q=milestone%3A0.14.3+is%3Aclosed
