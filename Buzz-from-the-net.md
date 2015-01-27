@@ -15,6 +15,7 @@
 * An [interview of Nicolas Petton on Amber - May 2013](https://soundcloud.com/philippeback/nicolas_petton_on_amber_smalltalk).
 * An [interview of Herby on Amber - December 2014]
 (https://soundcloud.com/philippeback/philippe-back-interviews-herby-on-amber-smalltalk)
+* An [interview of Sebastian Sastre on Amber - January 2015] (https://soundcloud.com/philippeback/philippe-back-interviews-sebastian-sastre-on-amber-smalltalk)
 
 # Articles
 * [Jtalk is now Amber](http://joachimtuchel.wordpress.com/2011/09/14/your-browser-on-steroids-jtalk-is-now-amber)
