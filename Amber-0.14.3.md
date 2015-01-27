@@ -13,11 +13,11 @@ Issues: https://github.com/amber-smalltalk/amber/issues?q=milestone%3A0.14.3+is%
 From the previous 0.13.1 release, this makes it 143 commits by 4 contributors. And even more issues closed.
 
 
-Highlights of 0.14.3 vs 0.14.2:
+## Highlights of 0.14.3 vs 0.14.2:
 
 * Package can specify external dependencies and import them as package-global vars. This allows for less fuss with dependencies in deploy.js and devel.js
 
-API changes:
+## API changes:
 
 ```
 #heliosClass is now #classTag
@@ -46,7 +46,7 @@ API changes:
 
 ```
 
-Other highlights from 0.13.1 up to 0.14.2 are:
+## Other highlights from 0.13.1 up to 0.14.2 are:
 
 * Slimmed core - es5-shim and IE8 compatibilty tweaks in amber-compat-* repos.
 * Slimmed core - legacy IDE, Examples and Benchfib in own repo.
@@ -57,6 +57,78 @@ Other highlights from 0.13.1 up to 0.14.2 are:
 * Cleaned of all (as far as findable) uses of deprecated code.
 * Recompile using `grunt` in Windows now does not add cr characters.
 
+## API Changes
+
+```
+0.14.1:
+
+* NativeFunction class >> constructor:[value:...] deprecated
+
++ NativeFunction class >>
+  + constructorNamed:
+  + constructorNamed:value:
+  + constructorNamed:value:value:
+  + constructorNamed:value:value:value:
+  + constructorOf:
+  + constructorOf:value:
+  + constructorOf:value:value:
+  + constructorOf:value:value:value:
+  + functionNamed:
+  + functionNamed:value:
+  + functionNamed:value:value:
+  + functionNamed:value:value:value:
+  + functionNamed:valueWithArgs:
+  + functionOf:
+  + functionOf:value:
+  + functionOf:value:value:
+  + functionOf:value:value:value:
+  + functionOf:valueWithArgs:
+  + methodOf:this:
+  + methodOf:this:value:
+  + methodOf:this:value:value:
+  + methodOf:this:value:value:value:
+  + methodOf:this:valueWithArgs:
++ SmalltalkImage >>
+  + optOut:
+  + cancelOptOut:
+
+
+0.14.0:
+
++ Object >>
+  + asJQuery
+  + asJQueryInContext:
++ BlockClosure >>
+  + asJQuery
+  + asJQueryInContext:
+
+- AnnouncementSubscription >>
+  - block
+  - block:
+- Collection >>
+  - contains:
+- String >>
+  - asSelector
+  - asJavaScriptSelector
+- SmalltalkImage >>
+  - at:
+  - at:ifAbsent:
+  - at:put:
+  - current
+  - vm
+  - createPackage:properties:
+- MethodContext >>
+  - temps
+- Object >>
+  - try:catch:
+
+
+0.13.2:
+
++ SourceArea class >>
+  + codeMirror
+
+```
 
 We would like to thank the contributors who made this release possible.
 
