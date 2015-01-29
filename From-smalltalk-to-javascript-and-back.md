@@ -49,10 +49,10 @@ The `globals` collection is the entry point for accessing Smalltalk objects.
 
 Inside the loader, `globals` can be accessed via the argument to the callback. For example
 ```
-require([...], function (amber) {
-        //...
-        amber.globals.Object;
-    });
+require(['app'], function (amber) {
+    //...
+    amber.globals.Object;
+});
 ```
 
 From anywhere else, use `require("amber/helpers").globals`.
