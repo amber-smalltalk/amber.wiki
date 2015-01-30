@@ -29,6 +29,7 @@ not released yet.
 -------------
 (increased right part of version according to semver)
 - estimated around end of March 2015
+- officially stop supporting node 0.8 and stopping 0.8 tests on Travis
 - updated documentation
 - package / library / load list management made easier and from within IDE
 - updated and some more amber-examples for 0.14 (using an external library, Amber Form?)
