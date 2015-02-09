@@ -10,7 +10,7 @@ Then add code to the inital class and add code to the ``index.html`` file.
 
 ## Notes about Amber version 0.12
 
-_Note: This section applies to versions 0.12.x. It evolved from the older guide so it inherits some patterns obsolete for 0.12.x (`vendor` directory - use `bower` instead; `js`/`st` directories - from 0.12.4 use lone `src` instead)._
+_Note: This section applies to versions 0.12.x. It evolved from the older guide so it inherits some patterns obsolete for 0.12.x (`vendor` directory - use `bower_components` instead; `js`/`st` directories - from 0.12.4 use lone `src` instead)._
 
 _The best way to get up-to-date skeleton of a new project is to use `amber init` command (see README in main github page)._
 
