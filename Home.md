@@ -25,6 +25,7 @@ Welcome to the Amber wiki!
 ## Contributors
 - Please read the [[Coding Conventions]] and the [[Contributions]] page.
 - Understand [[Amber Code Relationships]] from a diagram.
+- [[Module Naming Conventions]].
 
 ## Misc
 - [[Building blocks of Amber application (and library)]]
