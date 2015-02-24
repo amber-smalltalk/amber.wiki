@@ -16,18 +16,17 @@ not released yet.
 - SPEC?
 - Remote debugger and IDE? (for example working on top of nodejs) ?
 
-0.14++ release 
+0.15+ release 
 -------------
 (increased right part of version according to semver)
-- estimated around end of June 2015
+- estimated around end of Aug 2015
 - enhancements for debugger
 - ...
 - ...
 
 
-0.14+ release 
+0.15.0 release 
 -------------
-(increased right part of version according to semver)
 - estimated around end of April 2015
 - officially stop supporting node 0.8 and stopping 0.8 tests on Travis
 - officially start supporting node 0.12 and stopping 0.12 tests on Travis
