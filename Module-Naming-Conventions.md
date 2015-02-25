@@ -32,7 +32,7 @@ The status quo is chaotic for contrib modules. None of them are in bower outside
 This is a proposal for a consistent naming of contrib modules.
 
  - **bower name**: if not part of `amber`, use `amber-contrib-foo`
- - **repo**: if not part of `amber-smalltalk/amber`, use `amber-smalltalk/contrib-foo`
+ - **repo**: if not part of `amber-smalltalk/amber`, use `amber-smalltalk/amber-contrib-foo`
  - **namespace(s)**: `amber/foo`
  - **package(s)**: See below in userland modules.
 
