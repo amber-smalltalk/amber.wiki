@@ -2,20 +2,20 @@
 
 Def. 1: An _Amber Module_ is a collection of one or more Amber packages (each in its .st and .js file), located in one repository.
 
-Conclusion 1: If an _Amber Module_ is published in bower, the whole contents is accessible via single bower name.
+Conclusion 1: If an _Amber Module_ is published in bower, the whole content is accessible via single bower name.
 
 Note 1: Conclusion 1 is unidirectional. There can be a repo that hosts more modules.
 
-In majority of cases, an Amber Module contains one namespace, though it can contains more if desired. Amber core itself is such an Amber Module (it contains `amber` and `amber_core` namespaces). Having more namespace should be rare in bite-sized modules, it may be not so rare for big frameworks, though they are also encouraged to split to more distinct pieces.
+In the majority of cases, an Amber Module contains one namespace, though it can contain more if desired. Amber core itself is such an Amber Module (it contains the `amber` and `amber_core` namespaces). Having more namespaces should be rare in bite-sized modules, it may be not so rare for large frameworks, though they are also encouraged to split to more distinct pieces.
 
-This document tries to make some clear recommendations on how to approach naming of module bower names, namespaces and packages. It will only cover one-namespace modules.
+This document gives recommendations on how to choose module bower names, namespaces and packages. It will only cover one-namespace modules.
 
 ## Categories
 
 There are three categories of Amber modules:
 
-1. **Amber core** itself - this is `amber` repository itself. 
-1. **Amber-contrib** modules - these are _library_ modules that are maintained by Amber team itself, as part of the basic Amber ecosystem. If Amber team maintains an _app_ (Helios is an example), it should be treated as userland module.
+1. **Amber core** itself - this is the `amber` repository itself. 
+1. **Amber-contrib** modules - these are _library_ modules that are maintained by the Amber team as part of the basic Amber system. If the Amber team maintains an _app_ (Helios is an example), it should be treated as a userland module.
 1. **Userland** modules - the rest, not part of the contrib nor the core, governed by their respective contributors,
 
 ## Amber core naming
@@ -27,16 +27,16 @@ There are three categories of Amber modules:
 
 ## Amber contrib modules naming
 
-Status quo is chaotic for contrib modules. None of them are in bower outside the incubator space in Amber repo itself, in `contrib` directory. Namespaces are too long atm, like `amber-contrib-web`. Some other candidates for contrib, iike `domite` have one-word namespace.
+The status quo is chaotic for contrib modules. None of them are in bower outside the incubator space in Amber repo itself, in the `contrib` directory. Namespaces are too long atm, like `amber-contrib-web`. Some other candidates for contrib, like `domite` have one-word namespace.
 
-This is proposal for consistent naming for contrib modules.
+This is a proposal for a consistent naming of contrib modules.
 
  - **bower name**: if not part of `amber`, use `amber-contrib-foo`
  - **repo**: if not part of `amber-smalltalk/amber`, use `amber-smalltalk/contrib-foo`
  - **namespace(s)**: `amber/foo`
  - **package(s)**: See below in userland modules.
 
-_Note: `amber-compat-xxx` modules are also forming distinct group, similar to contrib modules. But these are often not the typical package containers, they are more infrastructure hacks. For these, the the status quo should be preserved: `amber-compat-bar` as bower name, repo name and namespace, should they need one, at the same time._
+_Note: `amber-compat-xxx` modules are also forming a distinct group, similar to contrib modules. But these are often not the typical package containers, they are more infrastructure hacks. For these, the the status quo should be preserved: `amber-compat-bar` as bower name, repo name and namespace, should they need one, at the same time._
 
 ## Userland modules naming
 
