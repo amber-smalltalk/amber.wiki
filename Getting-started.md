@@ -2,22 +2,9 @@ If you have not tried out Amber yet in the browser visit http://www.amber-lang.n
 
 Note that **you will not be able to save any code you write** and refreshing the page will also revert any changes you have made.
 
-## Quick start
+## Quick start for versions 0.12 and later
 
-(applies for versions 0.12 and 0.13)
-
-Assuming git and [nodejs](http://www.nodejs.org/) have been installed 
-
-       npm install --global amber-cli bower grunt-cli
-
-       mkdir myAmberProject
-       cd myAmberProject
-       amber init
-       amber serve
-
-point your browser to
-
-      http://localhost:4000/
+Follow the README file on https://github.com/amber-smalltalk/amber
 
 ## More information
 
