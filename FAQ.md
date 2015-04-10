@@ -137,3 +137,10 @@ Some examples of *.amd.json files
 Source: [47](https://github.com/amber-smalltalk/amber-documentation/issues/47)
 
 
+### My `imports:` is invalid and my app fails to load so I cannot get to IDE. How to recover?
+
+`imports:` specifies dependencies of a package that it needs to load before it can be loaded itself. If such dependencies cannot be found, load fails. Imports are defined at two places: first, as actual dependencies of compiled `.js` module; second, as metadata for the Smalltalk level, so IDE can show / modify them.
+
+Recovering from invalid `imports:` not allowing app to load is two-stage: first remove the invalid dependency from the `define([...list of dependencies...], function(...import varnames...) {...code of package...});` call in the `.js` file itself. The `define` call is the first and only things in the .js file (as the function with code of the package span the while file). Just edit out the wrong dependency from `[...list of dependencies...]` and if it was bound to import variable, remove its name from `...import varnames...` as well.
+
+The app now should load, even if it will probably have errors from the fact that the dependency is missing. Now, the second stage is to actually fix the `imports:` line itself in the IDE (as the metadata are still with the old values), putting correct values there, save, commit and if the fix was correct, successfully reload with correct dependencies loaded.
