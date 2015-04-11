@@ -117,6 +117,12 @@ Answer in Amber Smalltalk:
 more see https://github.com/amber-smalltalk/amber/wiki/From-smalltalk-to-javascript-and-back
 
 
+
+### How do a use a third party JavaScript library in an Amber project?
+
+This is the place to develop the answer using the material from here https://github.com/amber-smalltalk/amber-documentation/issues/55 before moving it to the web site.
+
+
 ### I am integrating a JavaScript library and I need to add it's *.amd.json file, what should I use as path there?
 
 
