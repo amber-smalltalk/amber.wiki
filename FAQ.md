@@ -118,7 +118,7 @@ more see https://github.com/amber-smalltalk/amber/wiki/From-smalltalk-to-javascr
 
 
 
-### How do a use a third party JavaScript library in an Amber project?
+### How do I use a third party JavaScript library in an Amber project?
 
 This is the place to develop the answer using the material from here https://github.com/amber-smalltalk/amber-documentation/issues/55 before moving it to the web site.
 
