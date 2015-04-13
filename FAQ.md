@@ -122,11 +122,9 @@ more see https://github.com/amber-smalltalk/amber/wiki/From-smalltalk-to-javascr
 
 This is the place to develop the answer using the material from here https://github.com/amber-smalltalk/amber-documentation/issues/55 before moving it to the web site.
 
-There seems to be a distinction between
+In case the external library is not a proper AMD module, some more work must be done to make it properly loadable by AMD - to shim dependencies; and to shim exports - so module can load itself after its own dependencies; and so it is known when it is loaded so it could itself be used as a dependency of other modules.
 
-- Third party JavaScript libraries which are registered in bower.io and those which are not.
-- And then there is a distinction if the external library is an AMD module or not.
-
+Contrary to popular belief, it _does not matter_ at all how the module was installed - bower, npm, by hand, otherwise. Bower is just very convenient because it manages all the dependencies, version clashes and upgrades gracefully.
 
 ### I am integrating a JavaScript library and I need to add it's *.amd.json file, what should I use as path there?
 
