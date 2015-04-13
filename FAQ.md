@@ -122,6 +122,11 @@ more see https://github.com/amber-smalltalk/amber/wiki/From-smalltalk-to-javascr
 
 This is the place to develop the answer using the material from here https://github.com/amber-smalltalk/amber-documentation/issues/55 before moving it to the web site.
 
+There seems to be a distinction between
+
+- Third party JavaScript libraries which are registered in bower.io and those which are not.
+- And then there is a distinction if the external library is an AMD module or not.
+
 
 ### I am integrating a JavaScript library and I need to add it's *.amd.json file, what should I use as path there?
 
