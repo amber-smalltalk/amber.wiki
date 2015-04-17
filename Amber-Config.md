@@ -9,11 +9,11 @@ do the configuration now. The notes below explain how configuration is done.
 
 ## Whys, whats and hows of Amber modularization and loading
 
-### Why `amber config` ?
+### Aim of configuration in Amber
 
 To easily assemble AMD mapping for a loader, such as RequireJS.
 
-### Why AMD / RequireJS ?
+### Why is AMD / RequireJS used?
 
 To use proven, tested loader / modularization technology which would allow:
 
@@ -26,9 +26,9 @@ Before introducing RequireJS in version 0.12 the Amber code base was more monoli
 The main reason for changing the loader was to allow to load, and possible save, Amber packages from different locations. The goal is to allow create self-contained Amber libraries that are easy to compose.
 This change process started in version 0.11 by adapting the custom loader to multiple locations.  
 
-### What does `amber config` do ?
+### How is the configuration done in Amber ?
 
-The `amber config` command creates a summary AMD configuration for your projects. This configuration contains
+When running ``grunt devel`` or ``grunt deploy`` a summary AMD configuration for your projects is generated. This configuration contains
 
 - the path mappings, 
 - shim dependencies, and 
@@ -48,11 +48,11 @@ The commandline `amber config` still does the job. But since version 0.13, if yo
 
 ### What's so good about it ?
 
-Whenever you add, update or remove dependencies in your application (including Amber), or you change some piece of local configuration (move your files around), you basically do not need to do much more than just issuing `amber config` from CLI. It recreates your configuration. You just have to reload your page.
+Whenever you add, update or remove dependencies in your application (including Amber), or you change some piece of local configuration (move your files around), you basically do not need to do much more than just issue `grunt devel` from CLI. It recreates your configuration. You just have to reload your page.
 
-This scenario can really work: you find some Amber library you want to use. It is published on bower. You do `bower install library-i-needed --save`, then you run `amber config`. All namespaces that are present in the library as well as all other symbolic names it uses for its dependencies are immediately present in your config.js. You may just start to use the library, by adding it to your `require` call in `index.html` to load it and you can start writing code that uses it.
+This scenario can really work: you find some Amber library you want to use. It is published on bower. You do `bower install library-i-needed --save`, then you run `grunt devel`. All namespaces that are present in the library as well as all other symbolic names it uses for its dependencies are immediately present in your config.js. You may just start to use the library, by adding it to your `require` call in `index.html` to load it and you can start writing code that uses it.
 
-This is because an Amber library is highly likely `amber config` compliant and have `*.amd.json` manifest file(s). `amber config` uses these files to build `config.js`. If you add a JS library which does not have a manifest file, you will need to add it (more in "But `amber config` does not work for JS libraries I use in my app" part of this doc). This is often a one-time task and does not take more than a few minutes (unless you get stuck on petty details like "what name should I use for this library").
+This is because an Amber library is highly likely `grunt devel` compliant and have `*.amd.json` manifest file(s). `grunt devel` uses these files to build `config.js`. If you add a JS library which does not have a manifest file, you will need to add it (more in "But `grunt devel` does not work for JS libraries I use in my app" part of this doc). This is often a one-time task and does not take more than a few minutes (unless you get stuck on petty details like "what name should I use for this library").
 
 ### I don't like namespaces. Why does Amber need them ?
 
@@ -77,13 +77,13 @@ For this to work, each Amber library (a set of packages developed and deployed a
 
 The namespace is this prefix.
 
-### So what is the role of `amber config` in this again ?
+### So what is the role of configuration in Amber in this again ?
 
 Each library should have a manifest file called `local.amd.json` in its root directory, where all the path mappings and other pieces of configuration are placed in JSON notation. Amber itself has one, Helios has one, your new app created by `amber init` (Amber version 0.13) has it.
 
-**The function of `amber config`.**
+**The function of the configuration process in Amber**
 
-The `amber config` command takes  `local.amd.json` files, obtains all the mappings and other config infos from them, and merges these configuration parts into one big `require.config` call written into the `config.js` file. All path mappings in `local.amd.json` are interpreted relatively to the directory of the library itself, so no matter where you actually put the library in your app directory layout - if it is there, it's `local.amd.json` is found, and incorporated into `config.js`, with paths *properly* resolved.
+The `grunt devel` command takes  `local.amd.json` files, obtains all the mappings and other config infos from them, and merges these configuration parts into one big `require.config` call written into the `config.js` file. All path mappings in `local.amd.json` are interpreted relatively to the directory of the library itself, so no matter where you actually put the library in your app directory layout - if it is there, it's `local.amd.json` is found, and incorporated into `config.js`, with paths *properly* resolved.
 
 Most often, the library's `local.amd.json` is as simple as
 
@@ -108,7 +108,7 @@ Look at [bower.io](http://bower.io/) for more. In essence, it is the repository 
 
 Amber itself and Helios IDE are both bower packages. Any new application / library you create using `amber init` has its bower manifest created already, so you can register it as a bower package as well.
 
-### But `amber config` does not work for JS libraries I use in my app
+### But `grunt devel` does not work for JS libraries I use in my app
 
 Well, I have a dream: jQuery will include `local.amd.json` in its distribution which will map 'jquery' to the appropriate file.
 
@@ -118,7 +118,7 @@ You can check out how Amber and Helios use external JS libraries. They also defi
 
 ### Why not put JS library config into `local.amd.json` itself ?
 
-You can, but this introduces unnecessary coupling. In essence, this is just smaller instance of the same problem `amber config` tries to solve in big picture - assembling configuration from its local pieces. Putting info on JS library dependency into `local.amd.json` itself is an easier way, but makes thing more entangled in the long run. For example, if you remove the library, you should find its setting all over `local.amd.json` - in `paths`, in `shim`, etc. With `libdir.amd.json`, you just remove the file and run `amber config`.
+You can, but this introduces unnecessary coupling. In essence, this is just smaller instance of the same problem `grunt devel` tries to solve in big picture - assembling configuration from its local pieces. Putting info on JS library dependency into `local.amd.json` itself is an easier way, but makes thing more entangled in the long run. For example, if you remove the library, you should find its setting all over `local.amd.json` - in `paths`, in `shim`, etc. With `libdir.amd.json`, you just remove the file and run `grunt devel`.
 
 ### So `local.amd.json` should only contain the initial mapping of my app namespace ?
 
