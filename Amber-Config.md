@@ -1,11 +1,12 @@
 # amber config
 
-In version 0.12 an ``amber config`` command was introduced.
+In version 0.12 an ``amber config`` command was introduced to generate the ..... files.
 
-But in version 0.13 the command itself was deprecated in favour of
-using the `grunt devel` and `grunt deploy` infrastructure commands.
-Both commands now include the `amber config` functionality. 
-The notes below explain how the configuration of libraries is done in Amber.
+Since version 0.13 there are the ``grunt devel`` and the ``grunt deploy`` commands. They call ``amber config``.
+
+The notes below explain what the ``amber config`` command (or thus ``grunt devel``)  does.
+
+
 
 ## Whys, whats and hows of Amber modularization and loading
 
