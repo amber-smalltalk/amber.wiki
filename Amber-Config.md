@@ -2,7 +2,7 @@
 
 In version 0.12 an ``amber config`` command was introduced to generate the ``config.js`` file.
 
-Since version 0.13 there are the ``grunt devel`` and the ``grunt deploy`` commands. They and other commands call now ``amber config``.
+Since version 0.13 there are the ``grunt devel`` and the ``grunt deploy`` commands. They and other commands now call ``amber config``.
 
 The notes below explain what ``amber config`` does.
 
