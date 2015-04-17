@@ -1,6 +1,6 @@
 # amber config
 
-In version 0.12 an ``amber config`` command was introduced to generate the ``config.js`` and other ..... files.
+In version 0.12 an ``amber config`` command was introduced to generate the ``config.js`` file.
 
 Since version 0.13 there are the ``grunt devel`` and the ``grunt deploy`` commands. They call ``amber config``.
 
