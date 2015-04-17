@@ -4,7 +4,7 @@ In version 0.12 an ``amber config`` command was introduced.
 
 But in version 0.13 the command itself was deprecated in favour of
 using the `grunt devel` and `grunt deploy` infrastructure commands.
-Both commands now include `amber config` the functionality. 
+Both commands now include the `amber config` functionality. 
 The notes below explain how the configuration of libraries is done in Amber.
 
 ## Whys, whats and hows of Amber modularization and loading
