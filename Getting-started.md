@@ -18,7 +18,7 @@ Follow the README file on https://github.com/amber-smalltalk/amber
 For earlier versions of Amber it was possible to download and unzip the amber github repository to set up the web IDE. The libraries used by the web IDE are no longer included so an installation of ``bower`` is necessary which requires the installation of ``npm`` and ``nodejs``. http://docs.amber-lang.net/js-glossary.html
 
 ### 0.11
-The old version [[Getting started -- version 0.11 and earlier]] might still contain some information not easily available elsewhere.
+[[Getting started -- version 0.11 and earlier]] 
 
 ## Contributions to the documentation
  
