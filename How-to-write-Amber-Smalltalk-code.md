@@ -2,11 +2,11 @@ Note: As for version 0.14 (April 2015) this page is outdated. No need to edit `i
 
 Use 
 
-    `grunt devel`
+     grunt devel
 
 and 
 
-   `grunt deploy`
+     grunt deploy
 
 to change between development and deployment mode.
 
