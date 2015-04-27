@@ -1,4 +1,16 @@
-Note: This page needs some further corrections to be ready for version 0.13 but is mostly correct.
+Note: As for version 0.14 (April 2015) this page is outdated. No need to edit `index.html` and change a `require` command.
+
+Use 
+
+    `grunt devel`
+
+and 
+
+   `grunt deploy`
+
+to change between development and deployment mode.
+
+* * *
 
 It is assumed that you have an initial project which you have got by executing
 
