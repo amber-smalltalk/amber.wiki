@@ -1,6 +1,6 @@
 _Note: This is outdated. Go to http://docs.amber-lang.net/ instead._
 
-After you have installed nodejs and the most recent Amber version (0.13 as of October 2014) call 
+After you have installed nodejs and the most recent Amber version (0.14 as of April 2015) call 
 
     mkdir myApp
     cd myApp
@@ -9,6 +9,8 @@ After you have installed nodejs and the most recent Amber version (0.13 as of Oc
 Then add code to the inital class and add code to the ``index.html`` file.
 
 [[How to write Amber Smalltalk code]]    
+
+* * *
 
 ## Notes about Amber version 0.12
 
