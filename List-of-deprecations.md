@@ -14,9 +14,29 @@ _(none at the moment)_
 
 ## Smalltalk deprecations
 
-### PlatformInterface ajax: opt, aBrowserInterface ajax: opt, anInterfacingObject ajax: opt
+### PlatformInterface ajax: opt, anInterfacingObject ajax: opt
 
 - [ ] Include `Wrappers-JQuery` package from `amber-contrib-jquery` bower package and use `JQuery current ajax: opt`, or use any other AJAX library / HTTP client library of your own choice.
+
+### BrowserInterface class
+
+- [x] Use `Terminal` or `PlatformInterface`. This class was never meant to use directly.
+
+### PlatformInterface alert: anObject
+
+- [ ] Use `Terminal alert: anObject`
+
+### PlatformInterface confirm: anObject
+
+- [ ] Use `Terminal confirm: anObject`
+
+### PlatformInterface prompt: anObject
+
+- [ ] Use `Terminal prompt: anObject`
+
+### PlatformInterface prompt: anObject default: anotherObject
+
+- [ ] Use `Terminal prompt: anObject default: anotherObject`
 
 
 # 0.14 deprecations (nearly all removed)
