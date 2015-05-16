@@ -1,104 +1,121 @@
-# List of deprecated stuff
+# 0.16 deprecations (scheduled)
 
-`[x]` is used to mark those that were removed in 0.14 version.
+List of deprecations that are pending to remove in 0.16 version follows.
+To see list of deprecations removed in 0.14, scroll down to "0.14 deprecations".
+
+Deprecation that are already removed are checked.
+
+_Note: This list is work in progress. Add a deprecation which is still missing in it._
+
+
+## Non-smalltalk deprecations
+
+_(none at the moment)_
+
+## Smalltalk deprecations
+
+### PlatformInterface ajax: opt, aBrowserInterface ajax: opt, anInterfacingObject ajax: opt
+
+- [ ] Include `Wrappers-JQuery` package from `amber-contrib-jquery` bower package and use `JQuery current ajax: opt`, or use any other AJAX library / HTTP client library of your own choice.
+
+
+# 0.14 deprecations (nearly all removed)
 
 ## Non-smalltalk deprecations
 
 ### loader callback: amber.GlobalFoo
 
-[x] Use `amber.globals.GlobalFoo`.
+- [x] Use `amber.globals.GlobalFoo`.
 
 ### loader callback: amber.defaultAmdNamespace = "foo"; amber.initialize();
 
-[x] Use `amber.initialize({"transport.defaultAmdNamespace": "foo"});`.
+- [x] Use `amber.initialize({"transport.defaultAmdNamespace": "foo"});`.
 
 ### loader callback: amber.smalltalk / amber.vm
 
-[x] Use `amber.core`.
+- [x] Use `amber.core`.
 
 ### core api: .method({..., category: "foo", ...})
 
-[x] Use `.method({..., protocol: "foo", ...})`.
+- [x] Use `.method({..., protocol: "foo", ...})`.
 
 ### core api: .selector(...)
 
-[x] Use `.st2js(...)`.
+- [x] Use `.st2js(...)`.
 
 ### core api: .convertSelector(...)
 
-[x] Use `.js2st(...)`.
+- [x] Use `.js2st(...)`.
 
 ### core export: .vm
 
-[x] Use `.api`.
+- [x] Use `.api`.
 
 ### inlinejs: smalltalk / globals / _st
 
-[x] Use `$core` / `$globals` / `$recv`.
+- [x] Use `$core` / `$globals` / `$recv`.
 
 ### amd: modules "amber_vm/foo"
 
-[x] Use "amber/boot" and use `boot.exportedFoo`.
+- [x] Use "amber/boot" and use `boot.exportedFoo`.
 
 ### amd: mapping "namespace/_source" to point to .st storage
 
-Just do not map it and `.st` is stored to same location as `.js`.
-_This will likely not be removed in 0.14._
+- [ ] Just do not map it and `.st` is stored to same location as `.js`.
+_Retained, not recommended._
 
 ### html: script src="amber_path/support/require.min.js"
 
-[x] Include requirejs as project dependency via bower / npm / ... .
+- [x] Include requirejs as project dependency via bower / npm / ... .
 
 ## Smalltalk deprecations
 
 ### annoucementSubscription block
 
-[x] Use `announcementSubscription valuable`.
+- [x] Use `announcementSubscription valuable`.
 
 ### annoucementSubscription block: foo
 
-[x] Use `announcementSubscription valuable: foo`.
+- [x] Use `announcementSubscription valuable: foo`.
 
 ### aCollection contains: [ :each | ... ]
 
-[x] Use `aCollection anySatisfy: [ :each | ... ]`.
+- [x] Use `aCollection anySatisfy: [ :each | ... ]`.
 
 ### aString asSelector
 
-[x] Use `aString asJavaScriptMethodName`
+- [x] Use `aString asJavaScriptMethodName`
 
 ### aString asJavascriptSelector
 
-[x] Use `aString asJavaScriptPropertyName`
+- [x] Use `aString asJavaScriptPropertyName`
 
 ### Smalltalk at: / at:ifAbsent: / at:put:
 
-[x] Use `Smalltalk globals at:` etc.
+- [x] Use `Smalltalk globals at:` etc.
 
 ### Smalltalk current
 
-[x] Use `Smalltalk`.
+- [x] Use `Smalltalk`.
 
 ### Smalltalk vm
 
-[x] Use `Smalltalk core`.
+- [x] Use `Smalltalk core`.
 
 ### Smalltalk createPackage: 'Foo' properties: bar
 
-[x] Use `Smalltalk createPackage: 'Foo'`. No way to set properties.
+- [x] Use `Smalltalk createPackage: 'Foo'`. No way to set properties.
 
 ### SmalltalkImage current
 
-Use `Smalltalk`.
-_This will likely not be removed in 0.14._
+- [ ] Use `Smalltalk`.
+_Retained to comply with use of `current` as singleton instantiator elsewhere._
 
 ### aMethodContext temps
 
-[x] Use `aMethodContext locals`.
+- [x] Use `aMethodContext locals`.
 
 ### self try: [ code ] catch: [ handler ]
 
-[x] Use `[code] tryCatch: [ handler ]`.
+- [x] Use `[code] tryCatch: [ handler ]`.
 
-----
-This list is work in progress. Add a deprecation which is still missing in it.
