@@ -20,13 +20,12 @@ Installing Git is as you would expect:
 
 ### Now to install Amber...
 
-`npm config set prefix=~/npm`
-
-`export PATH="$PATH:$HOME/npm/bin"`
+    npm config set prefix=~/npm
+    export PATH="$PATH:$HOME/npm/bin" # add this to your .bashrc
 
 `npm install -g amber-cli bower grunt-cli`
 
-And voila, you may proceed to create your first Amber project:
+And voilà, you may proceed to create your first Amber project:
 
     mkdir myProject
     cd myProject
