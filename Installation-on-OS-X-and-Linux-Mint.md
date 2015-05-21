@@ -28,9 +28,9 @@ Installing Git is as you would expect:
 
 And voila, you may proceed to create your first Amber project:
 
-`mkdir myProject`
-`cd myProject`
-`amber init`
+`mkdir myProject
+cd myProject
+amber init`
 
 Start your application:
 
