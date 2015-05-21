@@ -1,6 +1,6 @@
 Installing Amber on OS X (10.10 Yosemite) and Linux Mint (17.1 Rebecca) is relatively straightforward. You need to install Node.js (0.12) and Git as precursors.
 
-Installing Node.js is very simple for OS X and Windows; they provide handy installers. However, Linux Mint needs a bit of special treatment.
+Installing Node.js and Git is very simple for OS X and Windows; they provide handy installers. However, Linux Mint needs a bit of special treatment.
 
 First, you have to install curl:
 
@@ -28,11 +28,9 @@ Installing Git is as you would expect:
 
 And voila, you may proceed to create your first Amber project:
 
-`mkdir myProject`
-
-`cd myProject`
-
-`amber init`
+    mkdir myProject
+    cd myProject
+    amber init
 
 Start your application:
 
