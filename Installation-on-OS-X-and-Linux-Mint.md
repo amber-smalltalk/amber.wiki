@@ -4,26 +4,25 @@ Installing Node.js and Git is very simple for OS X and Windows; they provide han
 
 First, you have to install curl:
 
-sudo apt-get install curl
+    sudo apt-get install curl
 
 Then, following the instructions [here](https://www.google.com/url?q=https%3A%2F%2Fnodesource.com%2Fblog%2Fnodejs-v012-iojs-and-the-nodesource-linux-repositories&sa=D&sntz=1&usg=AFQjCNEWBB3C7JGT6EFUYU22C38vzNrQKg):
 
-`curl -sL https://deb.nodesource.com/setup_0.12 | sudo bash -`
-
-`sudo apt-get install -y nodejs`
+    curl -sL https://deb.nodesource.com/setup_0.12 | sudo bash -
+    sudo apt-get install -y nodejs
 
 You get Node 0.12.3.
 
 Installing Git is as you would expect:
 
-`sudo apt-get install git`
+    sudo apt-get install git
 
 ### Now to install Amber...
 
     npm config set prefix=~/npm
     export PATH="$PATH:$HOME/npm/bin" # add this to your .bashrc
 
-`npm install -g amber-cli bower grunt-cli`
+    npm install -g amber-cli bower grunt-cli
 
 And voilà, you may proceed to create your first Amber project:
 
@@ -33,6 +32,6 @@ And voilà, you may proceed to create your first Amber project:
 
 Start your application:
 
-`amber serve`
+    amber serve
 
-And visit http://localhost:4000 in your browser.
+And visit [http://localhost:4000](http://localhost:4000) in your browser.
