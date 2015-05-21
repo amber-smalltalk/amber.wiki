@@ -14,14 +14,16 @@ Then, following the instructions [here](https://www.google.com/url?q=https%3A%2F
 
 You get Node 0.12.3.
 
-Then I installed Git:
+Installing Git is as you would expect:
 
-sudo apt-get install git
+`sudo apt-get install git`
 
-Now to install Amber...
+### Now to install Amber...
+## Now to install Amber...
+# Now to install Amber...
 
-npm config set prefix=~/npm
+`npm config set prefix=~/npm`
 
-export PATH="$PATH:$HOME/npm/bin"
+`export PATH="$PATH:$HOME/npm/bin"`
 
-npm install -g amber-cli bower grunt-cli
+`npm install -g amber-cli bower grunt-cli`
