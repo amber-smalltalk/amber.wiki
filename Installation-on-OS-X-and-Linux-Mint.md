@@ -19,11 +19,21 @@ Installing Git is as you would expect:
 `sudo apt-get install git`
 
 ### Now to install Amber...
-## Now to install Amber...
-# Now to install Amber...
 
 `npm config set prefix=~/npm`
 
 `export PATH="$PATH:$HOME/npm/bin"`
 
 `npm install -g amber-cli bower grunt-cli`
+
+And voila, you may proceed to create your first Amber project:
+
+`mkdir myProject`
+`cd myProject`
+`amber init`
+
+Start your application:
+
+`amber serve`
+
+And visit http://localhost:4000 in your browser.
