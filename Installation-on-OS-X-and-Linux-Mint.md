@@ -17,6 +17,10 @@ Installing Git is as you would expect:
 
     sudo apt-get install git
 
+### Git on OS X
+
+I found that if you have Xcode installed, then you already have Git (likely an older version). To use the latest version after you've installed it, you need to adjust your path to include /usr/local/git/bin _before_ the location of Xcode's Git.
+
 ### Now to install Amber...
 
     npm config set prefix=~/npm
