@@ -1,0 +1,27 @@
+Installing Amber on OS X (10.10 Yosemite) and Linux Mint (17.1 Rebecca) is relatively straightforward. You need to install Node.js (0.12) and Git as precursors.
+
+Installing Node.js is very simple for OS X and Windows; they provide handy installers. However, Linux Mint needs a bit of special treatment.
+
+First, you have to install curl:
+
+sudo apt-get install curl
+
+Then, following the instructions [here](https://www.google.com/url?q=https%3A%2F%2Fnodesource.com%2Fblog%2Fnodejs-v012-iojs-and-the-nodesource-linux-repositories&sa=D&sntz=1&usg=AFQjCNEWBB3C7JGT6EFUYU22C38vzNrQKg):
+
+`curl -sL https://deb.nodesource.com/setup_0.12 | sudo bash -`
+
+`sudo apt-get install -y nodejs`
+
+You get Node 0.12.3.
+
+Then I installed Git:
+
+sudo apt-get install git
+
+Now to install Amber...
+
+npm config set prefix=~/npm
+
+export PATH="$PATH:$HOME/npm/bin"
+
+npm install -g amber-cli bower grunt-cli
