@@ -2,6 +2,8 @@ Installing Amber on OS X (10.10 Yosemite) and Linux Mint (17.1 Rebecca) is relat
 
 Installing Node.js and Git is very simple for OS X and Windows; they provide handy installers. However, Linux Mint needs a bit of special treatment.
 
+_---- Linux-Mint-specific section begin ----_
+
 First, you have to install curl:
 
     sudo apt-get install curl
@@ -17,9 +19,13 @@ Installing Git is as you would expect:
 
     sudo apt-get install git
 
-### Git on OS X
+_---- Linux-Mint-specific section end ----_
 
-I found that if you have Xcode installed, then you already have Git (likely an older version). To use the latest version after you've installed it, you need to adjust your path to include `/usr/local/git/bin` _before_ the location of Xcode's Git.
+_---- OSX-specific section begin ----_
+
+If you have Xcode installed, then you already have Git (likely an older version). To use the latest version after you've installed it, you need to adjust your path to include `/usr/local/git/bin` _before_ the location of Xcode's Git.
+
+_---- OSX-specific section end ----_
 
 ### Now to install Amber...
 
