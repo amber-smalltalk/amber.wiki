@@ -24,7 +24,7 @@ I found that if you have Xcode installed, then you already have Git (likely an o
 ### Now to install Amber...
 
     npm config set prefix=~/npm
-    export PATH="$PATH:$HOME/npm/bin" # add this to your .bashrc
+    export PATH="$PATH:$HOME/npm/bin" # add this to your .bashrc in Linux
 
     npm install -g amber-cli bower grunt-cli
 
