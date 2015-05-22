@@ -4,7 +4,9 @@ Note that **you will not be able to save any code you write** and refreshing the
 
 ## Quick start for versions 0.12 and later
 
-Follow the README file on https://github.com/amber-smalltalk/amber
+For installing Amber on OS X or Linux, read "[Installation on OS X and Linux Mint](https://github.com/amber-smalltalk/amber/wiki/Installation-on-OS-X-and-Linux-Mint)".
+
+Otherwise, follow the README file on https://github.com/amber-smalltalk/amber
 
 ## More information
 
