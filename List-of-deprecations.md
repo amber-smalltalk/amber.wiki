@@ -16,11 +16,11 @@ _(none at the moment)_
 
 ### PlatformInterface ajax: opt, anInterfacingObject ajax: opt
 
-- [ ] Include `Wrappers-JQuery` package from `amber-contrib-jquery` bower package and use `JQuery current ajax: opt`, or use any other AJAX library / HTTP client library of your own choice.
+- [ ] Include `Wrappers-JQuery` package from `amber-contrib-jquery` bower package and use `JQuery current ajax: opt`, or use any other AJAX library / HTTP client library of your own choice. You may also change your code to use `XMLHttpInterface` API and get an instance of one with `Platform newXhr`.
 
 ### BrowserInterface class
 
-- [x] Use `Terminal` or `PlatformInterface`. This class was never meant to use directly.
+- [x] Use `Terminal` or `Platform`. This class was never meant to use directly.
 
 ### PlatformInterface alert: anObject
 
@@ -37,6 +37,14 @@ _(none at the moment)_
 ### PlatformInterface prompt: anObject default: anotherObject
 
 - [ ] Use `Terminal prompt: anObject default: anotherObject`
+
+### PlatformInterface globals
+
+- [ ] Use `Platform globals`
+
+### PlatformInterface existsGlobal: aString
+
+- [ ] Use `Smalltalk existsJsGlobal: aString`
 
 
 # 0.14 deprecations (nearly all removed)
