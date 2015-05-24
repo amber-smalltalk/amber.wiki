@@ -23,6 +23,7 @@ Welcome to the Amber wiki!
 - Migration from [[Amber 0.14.2 to 0.14.3|Migration from 0.14.2 to 0.14.3]]
 - Migration from [[Amber 0.14.4 to 0.14.10|Migration from 0.14.4 to 0.14.10]]
 - Migration from [[Amber 0.14.12 to 0.14.13|Migration from 0.14.12 to 0.14.13]]
+- Migration from [[Amber 0.14.13 to 0.14.14|Migration from 0.14.13 to 0.14.14]]
 
 ## Contributors
 - Please read the [[Coding Conventions]] and the [[Contributions]] page.
