@@ -33,7 +33,7 @@ bower install amber-contrib-jquery --save
 grunt devel
 ```
 
-You don't need to install `amber-contrib-jquery` if you installed `amber-contrib-web`, as the former is the dependency of the latter.
+You don't need to install `amber-contrib-jquery` if you installed `amber-contrib-web`, as the former is the dependency of the latter. If you used `Web` package somewhere in your app, you likely have `'bower_components/amber/contrib/src'` in `Gruntfile.js` library directories section. You must change it to new place where `Web` package is located now: `'bower_components/amber-contrib-web/src'`.
 
 Things that were extracted:
 
