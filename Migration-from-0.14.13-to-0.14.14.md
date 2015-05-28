@@ -1,4 +1,4 @@
-`0.14.13` release extracted a few things.
+`0.14.14` release extracted a few things.
 
 To update cli, do
 
@@ -7,6 +7,18 @@ npm install -g amber-cli
 ```
 
 This should reinstall `amber-cli` with the newest project template.
+
+Packages `Web` and `Wrappers-JQuery` are no longer automatic dependencies
+of the newly created projects; it is recommended to remove them form `deploy.js`
+of legacy projects as well and using imports instead:
+
+  - for a package that subclasses `Widget`, you need not to do anything (as it has
+`Web` as implicit dependency via subclassing), this package can use all of `Web` as well as all of
+jQuery wrapper API, as it is dependency of `Web`;
+  - in Helios, in a template of a package that uses `Web` (maybe along with jQuery wrapper API), but does not subclass `Widget`, you should add `'amber/web/Web'` into `imports: {...}` dynamic array argument;
+  - in Helios, in a template of a package that does not use `Web` but uses `asJQuery` selector and/or 'JQuery current' to get to `jQuery` object to do other API, like `ajax:`, you should add `'amber/jquery/Wrappers-JQuery'` into `imports: {...}` dynamic array argument.
+
+Do the above changes in your previous version, before upgrading[1]. When updating `imports:` line, don't forget to save _and commit_, even if the package does not appear to be dirty (it is known bug in Helios).
 
 To update your projects, do
 ```
@@ -31,3 +43,5 @@ Things that were extracted:
  - JS platform bridge from `PlatformInterface` to `Platform` class.
 
 The whole `PlatformInterface` class is deprecated, look at [[List of deprecations]] or JS console with deprecation messages to learn what to use instead.
+
+[1] You can change imports after you alredy upgraded to 0.14.14, but problems may arise from suddenly missing `Web` and/or `Wrappers-JQuery` while loading an app. You can overcome this by adding `'amber/web/Web'` into `deploy.js` temporarily, load an app gracefully, edit the `imports:` lines and removing `'amber/web/Web`' from `deploy.js`.
