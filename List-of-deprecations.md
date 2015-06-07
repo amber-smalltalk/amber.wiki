@@ -10,7 +10,9 @@ _Note: This list is work in progress. Add a deprecation which is still missing i
 
 ## Non-smalltalk deprecations
 
-_(none at the moment)_
+### amber-dev/lib/Test.st
+
+- [ ] Use amber-dev/lib/NodeTestRunner.st/.js instead
 
 ## Smalltalk deprecations
 
