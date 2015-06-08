@@ -14,6 +14,16 @@ _Note: This list is work in progress. Add a deprecation which is still missing i
 
 - [ ] Use amber-dev/lib/NodeTestRunner.st/.js instead
 
+### cli amberc -m / -M / Program (generating node executable)
+
+- [ ] Use `r.js` / `r.js.cmd` or `requirejs` grunt task (you can start with
+existing one for the test runner in `amber init`-generated project).
+
+### amberc grunt task main_class / main_file / output_name (generating node executable)
+
+- [ ] Use `r.js` / `r.js.cmd` or `requirejs` grunt task (you can start with
+existing one for the test runner in `amber init`-generated project).
+
 ## Smalltalk deprecations
 
 ### PlatformInterface ajax: opt, anInterfacingObject ajax: opt
