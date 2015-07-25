@@ -1,6 +1,6 @@
-# 0.16 deprecations (scheduled)
+# 0.17 deprecations (scheduled)
 
-List of deprecations that are pending to remove in 0.16 version follows.
+List of deprecations that are pending to remove in 0.17 version follows.
 To see list of deprecations removed in 0.14, scroll down to "0.14 deprecations".
 
 Deprecation that are already removed are checked.
@@ -16,12 +16,12 @@ _Note: This list is work in progress. Add a deprecation which is still missing i
 
 ### cli amberc -m / -M / Program (generating node executable)
 
-- [ ] Use `r.js` / `r.js.cmd` or `requirejs` grunt task (you can start with
+- [x] Use `r.js` / `r.js.cmd` or `requirejs` grunt task (you can start with
 existing one for the test runner in `amber init`-generated project).
 
 ### amberc grunt task main_class / main_file / output_name (generating node executable)
 
-- [ ] Use `r.js` / `r.js.cmd` or `requirejs` grunt task (you can start with
+- [x] Use `r.js` / `r.js.cmd` or `requirejs` grunt task (you can start with
 existing one for the test runner in `amber init`-generated project).
 
 ## Smalltalk deprecations
