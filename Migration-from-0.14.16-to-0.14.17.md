@@ -2,6 +2,8 @@
 
 One of them is starting to use "virtual" module `amber/Platform` that needs to be mapped / to be wrapping either `amber_core/Platform-Browser` or `amber_core/Platform-Node` externally, based on the context.
 
+The second is removal of package `Compiler-Exceptions`.
+
 Coupled with this release are all the others to make things working and allow creating new projects up-to-date: Helios 0.5.3, grunt-init-amber 0.14.20 and grunt-dev 0.8.0.
 
 To have newest template for `amber init`, update the cli:
