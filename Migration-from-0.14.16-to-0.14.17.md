@@ -4,7 +4,7 @@ One of them is starting to use "virtual" module `amber/Platform` that needs to b
 
 The second is removal of package `Compiler-Exceptions`.
 
-Coupled with this release are all the others to make things working and allow creating new projects up-to-date: Helios 0.5.3, grunt-init-amber 0.14.21 and grunt-dev 0.8.0.
+Coupled with this release are all the others to make things working and allow creating new projects up-to-date: Helios 0.5.3, grunt-init-amber 0.14.22 and grunt-dev 0.8.0.
 
 To have newest template for `amber init`, update the cli:
 
@@ -31,8 +31,10 @@ and replace Gruntfile's requirejs/deploy and requirejs/devel sections with:
             deploy: {
                 options: {
                     mainConfigFile: "config.js",
-                    rawText: {"app": 'define("amber/Platform",["amber_core/Platform-Browser"],{});define(["deploy"],function(x){return x});'},
-                    bundles: {"app": ["amber/Platform"]},
+                    rawText: {
+                        "amber/Platform": 'define(["amber_core/Platform-Browser"],{});',
+                        "app": 'define(["deploy"],function(x){return x});'
+                    },
                     pragmas: {
                         excludeIdeData: true,
                         excludeDebugContexts: true
@@ -44,8 +46,10 @@ and replace Gruntfile's requirejs/deploy and requirejs/devel sections with:
             devel: {
                 options: {
                     mainConfigFile: "config.js",
-                    rawText: {"app": 'define("amber/Platform",["amber_core/Platform-Browser"],{});define(["devel"],function(x){return x});'},
-                    bundles: {"app": ["amber/Platform"]},
+                    rawText: {
+                        "amber/Platform": 'define(["amber_core/Platform-Browser"],{});',
+                        "app": 'define(["devel"],function(x){return x});'
+                    },
                     include: ['config', 'node_modules/requirejs/require', 'app'],
                     exclude: ['devel'],
                     out: "the.js"
