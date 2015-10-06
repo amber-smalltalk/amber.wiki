@@ -4,7 +4,7 @@ One of them is starting to use "virtual" module `amber/Platform` that needs to b
 
 The second is removal of package `Compiler-Exceptions`.
 
-Coupled with this release are all the others to make things working and allow creating new projects up-to-date: Helios 0.5.3, grunt-init-amber 0.14.20 and grunt-dev 0.8.0.
+Coupled with this release are all the others to make things working and allow creating new projects up-to-date: Helios 0.5.3, grunt-init-amber 0.14.21 and grunt-dev 0.8.0.
 
 To have newest template for `amber init`, update the cli:
 
@@ -52,3 +52,17 @@ and replace Gruntfile's requirejs/deploy and requirejs/devel sections with:
                 }
             },
 ```
+
+The file `config-node.js` also needs to change line:
+
+```js
+define("amber_core/Platform-Browser", ["amber_core/Platform-Node"], {});
+```
+
+to
+
+```js
+define("amber/Platform", ["amber_core/Platform-Node"], {});
+```
+
+If you do not have `config-node.js`, your project has pretty old infrastructure and maybe it's better to go for jumping `amber init` + copy solution.
