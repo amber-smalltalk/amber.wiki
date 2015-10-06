@@ -22,7 +22,7 @@ grunt devel
 Most of the updates in recent time were in infrastructure of the project, not coupled to amber releases itself, so to get up to date with those, you can either (bullet-proof but maybe a bit more work) create brand new project with `amber init` and bring all files and settings back; or, if your setup is not that old, just do
 
 ```
-npm install "amber-dev@*" --save-dev
+npm install "amber-dev@^0.8.0" --save-dev
 ```
 
 and replace Gruntfile's requirejs/deploy and requirejs/devel sections with:
