@@ -5,9 +5,11 @@
 * A really nice [tutorial from Raimon Grau](http://puntoblogspot.blogspot.com/2011/09/jtalk-tutorial-valid-until-end-of-this.html)
 * A great tutorial that shows how to use Amber with common JS libraries [A Gentle Introduction to Amber](https://medium.com/@richardeng/a-gentle-introduction-to-amber-8c532631e9ab)
 * Our own [port of ProfStef](http://amber-lang.net/learn.html). NOTE: This one can be run locally from your github clone!
+* Tutorial with [IRC Bot example using node.js](http://puntoblogspot.blogspot.com/2011/09/amber-language-former-jtalk-digging.html)
+
+The following have now slipped away
 * [Getting started with Jtalk (2)](http://nicolas-petton.fr/2011/04/08/jtalk-getting-started-2.html)
 * [Getting started with Jtalk (1)](http://nicolas-petton.fr/2011/04/05/jtalk-getting-started.html)
-* Tutorial with [IRC Bot example using node.js](http://puntoblogspot.blogspot.com/2011/09/amber-language-former-jtalk-digging.html)
 
 # Presentations
 * Presentation at [Esug 2011](http://nicolas-petton.fr/2011/08/29/Jtalk-presentation-at-ESUG.html). NOTE: This one can be run locally from your github clone!
