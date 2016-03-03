@@ -2,7 +2,7 @@
 
 _Note: In this article, we only take into account browser-based Amber projects._
 
-**Definition 1**: _Amber application_ is a piece of a code written in Amber, possibly using pieces of non-amber code, then can be run in the browser when properly served.
+**Definition 1**: _Amber application_ is a piece of a code written in Amber, possibly using pieces of non-amber code, that can be run in the browser when properly served.
 
 **Fact 1**: In best tradition of Smalltalk, you must _run_ your project to be able to convey an IDE on top of it.
 
