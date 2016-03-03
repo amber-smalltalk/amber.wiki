@@ -114,7 +114,7 @@ Answer in Amber Smalltalk:
 
      btoa value: aValue
 
-Also note that for console.log('text') the equivalent Amber statement is: console log: "text".
+Also note that for console.log('text') the equivalent Amber statement is: console log: 'text'.
 
 more see https://github.com/amber-smalltalk/amber/wiki/From-smalltalk-to-javascript-and-back
 
